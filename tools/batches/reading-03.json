@@ -1,0 +1,791 @@
+{
+ "file": "reading",
+ "passages": [
+  {
+   "id": "rc-09",
+   "title": "The Hidden Costs of Clean Cars",
+   "topic": "technology",
+   "paragraphs": [
+    "Electric vehicles are often presented as a simple solution to climate change: replace gasoline engines with batteries, and the problem of exhaust emissions disappears. It is true that, over its lifetime, an electric car typically produces significantly less carbon dioxide than a conventional one, even when the electricity that charges it comes partly from fossil fuels. But the batteries that power these cars depend on materials that must be dug out of the ground, and their extraction carries costs of its own.",
+    "Lithium, a key ingredient in most batteries, is a good example. Much of the world's supply comes from salt flats in South America, where it is extracted by pumping underground salt water to the surface and letting it evaporate in vast pools. The process uses enormous quantities of water in some of the driest regions on Earth, and local farming communities have complained that it lowers the water table and threatens their livelihoods. Other battery metals, such as cobalt, have been linked to dangerous working conditions in poorly regulated mines.",
+    "None of this means that electric cars are no better than gasoline ones. Rather, it suggests that \"clean\" technology is never entirely free of environmental and social costs; those costs are simply moved from one place to another—often from the cities where the cars are driven to the distant regions where their materials are mined. Recognizing this shift is the first step toward reducing it.",
+    "Several approaches are being explored. Engineers are developing batteries that require less cobalt or none at all, and new methods of extracting lithium that use far less water. Recycling could also play a major role: the materials in a used battery can, in principle, be recovered and used again, although only a small fraction of batteries are recycled today. Finally, some experts argue that the most effective solution is not simply to replace every gasoline car with an electric one, but to reduce the number of cars altogether through better public transportation."
+   ]
+  },
+  {
+   "id": "rc-10",
+   "title": "Helping Corals Adapt",
+   "topic": "science",
+   "paragraphs": [
+    "Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all marine species. They are also among the ecosystems most threatened by rising ocean temperatures. When the water becomes too warm, corals expel the tiny algae that live inside their tissues and provide them with most of their food. Without the algae, the corals turn white—a process known as bleaching—and if high temperatures persist, they starve and die.",
+    "Large-scale bleaching events, once rare, have become alarmingly frequent. Some reefs have bleached several times in a single decade, leaving the corals too little time to recover between events. Reducing greenhouse gas emissions is the only long-term solution, but even under optimistic scenarios, ocean temperatures will continue to rise for decades. This has led some scientists to propose a more controversial strategy: helping corals adapt faster than they would on their own.",
+    "The approach, sometimes called \"assisted evolution,\" takes several forms. Researchers have identified individual corals that survive heat waves better than their neighbors and are breeding them in laboratories, hoping to produce heat-tolerant offspring that can be planted on damaged reefs. Others are exposing young corals to gradually increasing temperatures, much as an athlete trains for a marathon, or experimenting with heat-resistant strains of the algae that corals depend on.",
+    "Critics raise several concerns. Reefs are vast, and it is unclear whether laboratory-raised corals could ever be produced in numbers large enough to matter. Moreover, corals bred for heat tolerance might prove vulnerable to other threats, such as disease, and introducing them could reduce the genetic diversity of wild populations. Supporters acknowledge these risks but argue that, given the speed of the crisis, doing nothing is the greater gamble. Most agree on one point: assisted evolution can at best buy time; it cannot replace action on climate change."
+   ]
+  },
+  {
+   "id": "rc-11",
+   "title": "Working Less, Achieving More?",
+   "topic": "society",
+   "paragraphs": [
+    "The five-day, forty-hour working week is so familiar that it is easy to forget it is a relatively recent invention. In the early twentieth century, factory workers in many countries routinely worked sixty hours or more over six days. The shorter week was won through decades of labor struggles, and it was adopted by some employers who discovered that rested workers made fewer mistakes. Today, a growing number of companies are asking whether it is time for another reduction: a four-day week with no loss of pay.",
+    "Several large trials have produced encouraging results. In one, involving about sixty companies, employees worked roughly twenty percent fewer hours for six months while receiving their full salaries. Most firms reported that productivity and revenue remained stable, while employees reported less stress, better sleep and fewer days off sick. At the end of the trial, the great majority of participating companies chose to continue with the shorter week.",
+    "Skeptics, however, warn against drawing broad conclusions. The companies that volunteered for the trials were mostly small offices in sectors such as marketing and software, where work can often be reorganized by cutting unnecessary meetings. It is far less clear how a hospital, a school or a factory could cut hours without hiring more staff or reducing service. Moreover, participants knew they were part of an experiment, and the enthusiasm of the early months may not last.",
+    "The debate echoes earlier ones. When the forty-hour week was first proposed, critics predicted economic disaster; instead, productivity rose. That history does not prove that the four-day week will succeed everywhere, but it suggests that the length of the working week is not fixed by nature. It is a choice—one that each generation may have to make again in light of its own technology and values."
+   ]
+  },
+  {
+   "id": "rc-12",
+   "title": "Were the Dark Ages Really Dark?",
+   "topic": "history",
+   "paragraphs": [
+    "The period between the fall of the Western Roman Empire in the fifth century and the beginning of the Renaissance has long been labeled the \"Dark Ages.\" The term suggests a thousand years of ignorance and stagnation, in which the achievements of the ancient world were forgotten until Italian scholars of the fourteenth and fifteenth centuries rediscovered them. Most historians today regard this picture as seriously distorted.",
+    "The label itself reveals its origins. It was popularized by Renaissance writers who wished to present their own age as a glorious rebirth, and who therefore had every reason to portray the preceding centuries as backward. Later, eighteenth-century thinkers, who were often hostile to the medieval Church, reinforced the image of an era dominated by superstition.",
+    "The evidence tells a more complicated story. Monasteries across Europe copied and preserved classical texts, many of which would otherwise have been lost. The medieval period saw the founding of the first universities, at Bologna, Paris and Oxford, as well as important technical innovations such as the heavy plow, the water mill and the mechanical clock. Meanwhile, scholars in the Islamic world translated, studied and expanded upon Greek works in mathematics, medicine and astronomy, and many of these works later reached Europe through Arabic translations.",
+    "This is not to say that the period lacked hardship. The collapse of Roman administration in the West led to a decline in trade, urban life and literacy in many regions, at least for several centuries. But a decline in some areas is not the same as a thousand years of darkness. For this reason, many historians now avoid the term \"Dark Ages\" altogether, preferring the more neutral \"Middle Ages\"—or, for the early part of the period, \"Early Middle Ages.\""
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "rc-09-q1",
+   "passageId": "rc-09",
+   "subtype": "detail",
+   "difficulty": 2,
+   "question": "According to paragraph 2, farming communities near the salt flats are concerned that lithium extraction",
+   "options": [
+    "reduces the amount of water available to them",
+    "pollutes the air with exhaust",
+    "creates dangerous conditions in cobalt mines",
+    "requires too much electricity"
+   ],
+   "answer": 0,
+   "explanations": [
+    "פסקה 2: התהליך צורך כמויות עצומות של מים, והקהילות מתלוננות שהוא lowers the water table (מוריד את מפלס מי התהום) ומאיים על פרנסתן.",
+    "פליטות (exhaust) מוזכרות בפסקה 1 בהקשר של מכוניות בנזין, לא של כריית ליתיום. מלכודת מילה מוכרת.",
+    "תנאי עבודה מסוכנים מוזכרים לגבי מכרות קובלט – לא כדאגה של החקלאים ליד מישורי המלח.",
+    "צריכת חשמל לא מוזכרת בהקשר הזה."
+   ],
+   "traps": [
+    null,
+    "keyword",
+    "distortion",
+    "not_mentioned"
+   ],
+   "kw": [
+    [
+     "extract",
+     "להפיק, לחלץ"
+    ],
+    [
+     "evaporate",
+     "להתאדות"
+    ],
+    [
+     "livelihood",
+     "פרנסה, מקור מחיה"
+    ]
+   ]
+  },
+  {
+   "id": "rc-09-q2",
+   "passageId": "rc-09",
+   "subtype": "inference",
+   "difficulty": 3,
+   "question": "It can be inferred from paragraph 3 that the environmental and social costs of electric cars",
+   "options": [
+    "are often borne by people who live far from where the cars are used",
+    "are greater than those of gasoline cars",
+    "fall mainly on the cities where the cars are driven",
+    "have already been eliminated by new technology"
+   ],
+   "answer": 0,
+   "explanations": [
+    "העלויות \"עוברות\" מהערים שבהן נוהגים במכוניות לאזורים רחוקים שבהם כורים את החומרים. מכאן: מי שנושא בהן חי לרוב רחוק מהמשתמשים.",
+    "הפוך: None of this means that electric cars are no better than gasoline ones.",
+    "הפוך: העלויות עוברות מהערים אל האזורים הרחוקים.",
+    "הפסקה אומרת שזיהוי הבעיה הוא רק הצעד הראשון – אין טענה שהעלויות כבר בוטלו."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "opposite",
+    "not_mentioned"
+   ],
+   "kw": [
+    [
+     "bear (borne)",
+     "לשאת (בנטל)"
+    ],
+    [
+     "shift",
+     "מעבר, שינוי"
+    ]
+   ]
+  },
+  {
+   "id": "rc-09-q3",
+   "passageId": "rc-09",
+   "subtype": "vocab",
+   "difficulty": 3,
+   "highlight": {
+    "p": 2,
+    "text": "livelihoods"
+   },
+   "question": "The word \"livelihoods\" in paragraph 2 is closest in meaning to",
+   "options": [
+    "means of earning a living",
+    "lively traditions",
+    "health",
+    "homes"
+   ],
+   "answer": 0,
+   "explanations": [
+    "livelihood = פרנסה. מדובר בקהילות חקלאיות, והמים שנעלמים מאיימים על החקלאות שממנה הן מתפרנסות.",
+    "lively = תוסס. המילה דומה בצורה, אבל אין לה קשר למשמעות.",
+    "בריאות לא מוזכרת בהקשר של מחסור במים לחקלאות.",
+    "בתים לא מוזכרים – האיום הוא על החקלאות ועל הפרנסה."
+   ],
+   "traps": [
+    null,
+    "similar_form",
+    "wrong_meaning",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "livelihood",
+     "פרנסה"
+    ],
+    [
+     "water table",
+     "מפלס מי התהום"
+    ]
+   ]
+  },
+  {
+   "id": "rc-09-q4",
+   "passageId": "rc-09",
+   "subtype": "not_mentioned",
+   "difficulty": 2,
+   "question": "Which of the following is NOT mentioned in paragraph 4 as a way to reduce the costs described in the passage?",
+   "options": [
+    "Taxing companies that mine lithium",
+    "Using less cobalt in batteries",
+    "Recycling used batteries",
+    "Improving public transportation"
+   ],
+   "answer": 0,
+   "explanations": [
+    "מיסוי חברות כרייה לא מוזכר בשום מקום – זו התשובה.",
+    "מוזכר: batteries that require less cobalt or none at all.",
+    "מוזכר: Recycling could also play a major role.",
+    "מוזכר: better public transportation."
+   ],
+   "traps": [
+    null,
+    "mentioned",
+    "mentioned",
+    "mentioned"
+   ],
+   "kw": [
+    [
+     "recover",
+     "להשיב, למחזר; להחלים"
+    ],
+    [
+     "in principle",
+     "עקרונית"
+    ]
+   ]
+  },
+  {
+   "id": "rc-09-q5",
+   "passageId": "rc-09",
+   "subtype": "title",
+   "difficulty": 3,
+   "question": "The main point of the passage is that electric cars",
+   "options": [
+    "reduce some environmental harms but create other costs that must be addressed",
+    "are no better for the environment than gasoline cars",
+    "depend on lithium that comes mainly from South America",
+    "should all be replaced by public transportation"
+   ],
+   "answer": 0,
+   "explanations": [
+    "פסקה 1: פחות פחמן דו-חמצני, אבל יש עלויות. פסקאות 2-3: העלויות ומה המשמעות. פסקה 4: דרכים לצמצם. התשובה מכסה את כל המהלך.",
+    "הפוך לנאמר בפסקה 3.",
+    "פרט מפסקה 2. צר מדי.",
+    "קיצוני: התחבורה הציבורית מוזכרת כהצעה של חלק מהמומחים, והקטע לא טוען שצריך להחליף את כל המכוניות."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "too_narrow",
+    "extreme"
+   ],
+   "kw": [
+    [
+     "emission",
+     "פליטה"
+    ],
+    [
+     "conventional",
+     "רגיל, מקובל"
+    ]
+   ]
+  },
+  {
+   "id": "rc-10-q1",
+   "passageId": "rc-10",
+   "subtype": "detail",
+   "difficulty": 2,
+   "question": "According to paragraph 1, corals become bleached when they",
+   "options": [
+    "lose the algae that supply most of their food",
+    "are covered by too many algae",
+    "are abandoned by other marine species",
+    "sink to deeper parts of the ocean floor"
+   ],
+   "answer": 0,
+   "explanations": [
+    "כשהמים חמים מדי האלמוגים פולטים (expel) את האצות שמספקות להם את רוב המזון, ובלעדיהן הם מלבינים.",
+    "הפוך: הבעיה היא היעדר אצות, לא עודף.",
+    "הקטע אומר שהשוניות תומכות במינים רבים, אבל לא שעזיבה שלהם גורמת להלבנה.",
+    "לא נאמר."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "distortion",
+    "not_mentioned"
+   ],
+   "kw": [
+    [
+     "expel",
+     "לגרש, לפלוט"
+    ],
+    [
+     "persist",
+     "להימשך, להתמיד"
+    ],
+    [
+     "starve",
+     "לרעוב"
+    ]
+   ]
+  },
+  {
+   "id": "rc-10-q2",
+   "passageId": "rc-10",
+   "subtype": "purpose",
+   "difficulty": 3,
+   "question": "The author compares young corals to an athlete training for a marathon in order to",
+   "options": [
+    "clarify the idea of gradually increasing their tolerance to heat",
+    "suggest that corals compete with one another",
+    "show that the method exhausts the corals",
+    "argue that laboratory-raised corals grow faster"
+   ],
+   "answer": 0,
+   "explanations": [
+    "כמו אתלט שמגדיל עומס בהדרגה, החוקרים חושפים את האלמוגים לטמפרטורות עולות בהדרגה – ההשוואה מבהירה את השיטה.",
+    "ההשוואה לא עוסקת בתחרות. עיוות.",
+    "קריאה מילולית של \"מרתון\" כמתיש. הקטע לא אומר דבר כזה.",
+    "קצב גדילה לא מוזכר."
+   ],
+   "traps": [
+    null,
+    "distortion",
+    "literal",
+    "not_mentioned"
+   ],
+   "kw": [
+    [
+     "tolerance",
+     "סבילות, עמידות"
+    ],
+    [
+     "gradually",
+     "בהדרגה"
+    ]
+   ]
+  },
+  {
+   "id": "rc-10-q3",
+   "passageId": "rc-10",
+   "subtype": "inference",
+   "difficulty": 3,
+   "question": "It can be inferred from paragraph 2 that reducing greenhouse gas emissions",
+   "options": [
+    "will not prevent ocean temperatures from rising in the coming decades",
+    "is unnecessary if assisted evolution succeeds",
+    "will stop bleaching events within ten years",
+    "is more controversial than assisted evolution"
+   ],
+   "answer": 0,
+   "explanations": [
+    "גם בתרחישים אופטימיים הטמפרטורות ימשיכו לעלות עשרות שנים. כלומר הפחתת פליטות לא תמנע את העלייה בטווח הקרוב.",
+    "הפוך לסוף הקטע: assisted evolution… cannot replace action on climate change.",
+    "הפוך: הטמפרטורות ימשיכו לעלות עשרות שנים.",
+    "הקטע מכנה דווקא את ה-assisted evolution אסטרטגיה more controversial. עיוות."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "opposite",
+    "distortion"
+   ],
+   "kw": [
+    [
+     "scenario",
+     "תרחיש"
+    ],
+    [
+     "alarmingly",
+     "באופן מדאיג"
+    ]
+   ]
+  },
+  {
+   "id": "rc-10-q4",
+   "passageId": "rc-10",
+   "subtype": "attitude",
+   "difficulty": 3,
+   "question": "Which of the following best describes the position of the supporters of assisted evolution, as presented in paragraph 4?",
+   "options": [
+    "They admit the risks but believe that inaction is more dangerous.",
+    "They deny that the method has any risks.",
+    "They believe the method can replace action on climate change.",
+    "They think the method should be abandoned."
+   ],
+   "answer": 0,
+   "explanations": [
+    "Supporters acknowledge these risks but argue that… doing nothing is the greater gamble. מכירים בסיכון, אבל רואים בחוסר מעש סיכון גדול יותר.",
+    "הפוך: acknowledge = מכירים, מודים.",
+    "הפוך: Most agree… it cannot replace action on climate change.",
+    "הפוך: אלה התומכים בשיטה."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "opposite",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "acknowledge",
+     "להכיר ב-, להודות"
+    ],
+    [
+     "gamble",
+     "הימור"
+    ]
+   ]
+  },
+  {
+   "id": "rc-10-q5",
+   "passageId": "rc-10",
+   "subtype": "title",
+   "difficulty": 2,
+   "question": "Which of the following is the most suitable title for the passage?",
+   "options": [
+    "Can Science Help Coral Reefs Survive a Warming Ocean?",
+    "The Role of Algae in Marine Food Chains",
+    "How Athletes Prepare for a Marathon",
+    "The Many Threats Facing the World's Oceans"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הקטע: האיום (פסקה 1-2) ← השיטה המדעית (פסקה 3) ← ביקורת ומגבלות (פסקה 4). כותרת בצורת שאלה מתאימה לדיון הפתוח.",
+    "האצות מוזכרות כחלק מהסבר ההלבנה בלבד. צר מדי ומלכודת מילה.",
+    "המרתון הוא רק השוואה. מלכודת מילת מפתח.",
+    "כל האיומים על האוקיינוסים – רחב מדי."
+   ],
+   "traps": [
+    null,
+    "too_narrow",
+    "keyword",
+    "too_broad"
+   ],
+   "kw": [
+    [
+     "reef",
+     "שונית"
+    ],
+    [
+     "bleaching",
+     "הלבנה"
+    ]
+   ]
+  },
+  {
+   "id": "rc-11-q1",
+   "passageId": "rc-11",
+   "subtype": "purpose",
+   "difficulty": 2,
+   "question": "The main purpose of paragraph 1 is to",
+   "options": [
+    "provide historical background for the current debate about the working week",
+    "argue that factory workers today work sixty hours a week",
+    "describe the results of recent trials of the four-day week",
+    "criticize employers of the early twentieth century"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הפסקה מזכירה שהשבוע של 40 שעות הוא המצאה חדשה יחסית, ומגיעה לשאלה של היום (ארבעה ימים). רקע היסטורי לוויכוח.",
+    "60 שעות מתארות את תחילת המאה ה-20, לא את היום.",
+    "תוצאות הניסויים מופיעות בפסקה 2.",
+    "הפסקה מתארת, לא מבקרת, ואף מציינת מעסיקים שאימצו שבוע קצר יותר."
+   ],
+   "traps": [
+    null,
+    "time_change",
+    "true_irrelevant",
+    "tone"
+   ],
+   "kw": [
+    [
+     "routinely",
+     "באופן שגרתי"
+    ],
+    [
+     "labor struggle",
+     "מאבק עובדים"
+    ]
+   ]
+  },
+  {
+   "id": "rc-11-q2",
+   "passageId": "rc-11",
+   "subtype": "detail",
+   "difficulty": 2,
+   "question": "According to paragraph 2, during the trial the employees",
+   "options": [
+    "worked fewer hours without any reduction in pay",
+    "worked longer hours for higher pay",
+    "were paid twenty percent less",
+    "took more days off sick"
+   ],
+   "answer": 0,
+   "explanations": [
+    "worked roughly twenty percent fewer hours… while receiving their full salaries.",
+    "הפוך.",
+    "עיוות: ה-20% מתייחסים לשעות, והשכר היה מלא.",
+    "הפוך: fewer days off sick."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "distortion",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "productivity",
+     "פריון"
+    ],
+    [
+     "revenue",
+     "הכנסות"
+    ]
+   ]
+  },
+  {
+   "id": "rc-11-q3",
+   "passageId": "rc-11",
+   "subtype": "inference",
+   "difficulty": 3,
+   "question": "The skeptics described in paragraph 3 would most likely agree that",
+   "options": [
+    "the trial results may not apply to all types of workplaces",
+    "the four-day week is harmful to every business",
+    "hospitals are well suited to a four-day week",
+    "the trials included a representative range of industries"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הספקנים מזהירים מהכללה: החברות היו בעיקר משרדים קטנים, ולא ברור איך בית חולים או מפעל יקצרו שעות.",
+    "every business – קיצוני. הם לא טוענים שזה מזיק, רק שאי אפשר להכליל.",
+    "הפוך: בית חולים הוא דוגמה למקום שבו זה לא ברור.",
+    "הפוך: החברות היו בעיקר מסקטורים מסוימים."
+   ],
+   "traps": [
+    null,
+    "extreme",
+    "opposite",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "skeptic",
+     "ספקן"
+    ],
+    [
+     "sector",
+     "מגזר, ענף"
+    ]
+   ]
+  },
+  {
+   "id": "rc-11-q4",
+   "passageId": "rc-11",
+   "subtype": "vocab",
+   "difficulty": 3,
+   "highlight": {
+    "p": 4,
+    "text": "echoes"
+   },
+   "question": "The word \"echoes\" in paragraph 4 is closest in meaning to",
+   "options": [
+    "resembles",
+    "repeats loudly",
+    "ends",
+    "contradicts"
+   ],
+   "answer": 0,
+   "explanations": [
+    "The debate echoes earlier ones = הוויכוח מזכיר ויכוחים קודמים. ההמשך מראה את הדמיון לוויכוח על שבוע 40 השעות.",
+    "המשמעות המילולית של הד (חזרה על קול) – לא מתאימה לוויכוח.",
+    "לא נאמר שהוויכוח מסתיים.",
+    "הפוך: הפסקה מראה דמיון, לא סתירה."
+   ],
+   "traps": [
+    null,
+    "literal",
+    "wrong_meaning",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "echo",
+     "הד; להזכיר, להדהד"
+    ],
+    [
+     "fixed",
+     "קבוע"
+    ]
+   ]
+  },
+  {
+   "id": "rc-11-q5",
+   "passageId": "rc-11",
+   "subtype": "attitude",
+   "difficulty": 3,
+   "question": "The author's attitude toward the four-day week can best be described as",
+   "options": [
+    "open-minded but careful not to overstate the evidence",
+    "enthusiastic and certain of its success",
+    "firmly opposed",
+    "indifferent"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הכותב מציג תוצאות מעודדות ותקדים היסטורי, אבל כותב: That history does not prove… – פתוח לרעיון וזהיר.",
+    "certain – קיצוני וסותר את does not prove.",
+    "הכותב לא מתנגד, הוא מציג את היתרונות ברצינות.",
+    "כותב שמשקיע פסקה שלמה במסקנה על \"בחירה של כל דור\" אינו אדיש."
+   ],
+   "traps": [
+    null,
+    "extreme",
+    "opposite",
+    "tone"
+   ],
+   "kw": [
+    [
+     "overstate",
+     "להפריז"
+    ],
+    [
+     "enthusiasm",
+     "התלהבות"
+    ]
+   ]
+  },
+  {
+   "id": "rc-12-q1",
+   "passageId": "rc-12",
+   "subtype": "purpose",
+   "difficulty": 3,
+   "question": "Paragraph 2 mainly serves to",
+   "options": [
+    "explain why the term \"Dark Ages\" may reflect bias rather than fact",
+    "describe the achievements of Renaissance writers",
+    "argue that the medieval Church opposed all learning",
+    "present evidence of technical progress in the Middle Ages"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הפסקה מראה שהמונח הופץ ע\"י כותבי הרנסנס, שהיה להם אינטרס להציג את התקופה הקודמת כנחשלת, ושנתמך ע\"י הוגים עוינים לכנסייה. כלומר המונח משקף הטיה.",
+    "כותבי הרנסנס מוזכרים, אבל לא ההישגים שלהם. מלכודת מילה.",
+    "זו דעתם של הוגי המאה ה-18 כפי שהכותב מתאר אותה, לא טענה של הכותב. ובפסקה 3 נאמר שהמנזרים דווקא שימרו ידע.",
+    "ההתקדמות הטכנית מוצגת בפסקה 3."
+   ],
+   "traps": [
+    null,
+    "keyword",
+    "distortion",
+    "true_irrelevant"
+   ],
+   "kw": [
+    [
+     "portray",
+     "לתאר, להציג"
+    ],
+    [
+     "superstition",
+     "אמונה טפלה"
+    ],
+    [
+     "hostile",
+     "עוין"
+    ]
+   ]
+  },
+  {
+   "id": "rc-12-q2",
+   "passageId": "rc-12",
+   "subtype": "detail",
+   "difficulty": 2,
+   "question": "According to paragraph 3, many Greek works reached Europe",
+   "options": [
+    "through translations from Arabic",
+    "only after the Renaissance had ended",
+    "because they had been kept in Roman universities",
+    "through the efforts of eighteenth-century thinkers"
+   ],
+   "answer": 0,
+   "explanations": [
+    "many of these works later reached Europe through Arabic translations.",
+    "לא נאמר.",
+    "האוניברסיטאות שמוזכרות הן ימי-ביניימיות (בולוניה, פריז, אוקספורד), לא רומיות. עיוות.",
+    "הוגי המאה ה-18 מוזכרים בהקשר אחר לגמרי (פסקה 2)."
+   ],
+   "traps": [
+    null,
+    "not_mentioned",
+    "distortion",
+    "distortion"
+   ],
+   "kw": [
+    [
+     "expand upon",
+     "להרחיב את"
+    ],
+    [
+     "preserve",
+     "לשמר"
+    ]
+   ]
+  },
+  {
+   "id": "rc-12-q3",
+   "passageId": "rc-12",
+   "subtype": "not_mentioned",
+   "difficulty": 2,
+   "question": "Which of the following is NOT mentioned in paragraph 3 as a development of the medieval period?",
+   "options": [
+    "The printing press",
+    "The mechanical clock",
+    "The first universities",
+    "The water mill"
+   ],
+   "answer": 0,
+   "explanations": [
+    "מכונת הדפוס לא מוזכרת בפסקה – זו התשובה.",
+    "מוזכר: the mechanical clock.",
+    "מוזכר: the founding of the first universities.",
+    "מוזכר: the water mill."
+   ],
+   "traps": [
+    null,
+    "mentioned",
+    "mentioned",
+    "mentioned"
+   ],
+   "kw": [
+    [
+     "monastery",
+     "מנזר"
+    ],
+    [
+     "plow",
+     "מחרשה"
+    ]
+   ]
+  },
+  {
+   "id": "rc-12-q4",
+   "passageId": "rc-12",
+   "subtype": "inference",
+   "difficulty": 3,
+   "question": "It can be inferred from paragraph 4 that the author",
+   "options": [
+    "accepts that the period had real difficulties but rejects the idea of total decline",
+    "believes the Middle Ages were more advanced than the Roman Empire",
+    "considers the term \"Middle Ages\" just as misleading as \"Dark Ages\"",
+    "denies that trade declined after the fall of Rome"
+   ],
+   "answer": 0,
+   "explanations": [
+    "This is not to say that the period lacked hardship (מודה בקשיים), But a decline in some areas is not the same as a thousand years of darkness (דוחה \"חושך מוחלט\").",
+    "הקטע לא משווה לאימפריה הרומית. קיצוני ולא נאמר.",
+    "הפוך: \"Middle Ages\" מתואר כמונח more neutral.",
+    "הפוך: הכותב מודה שהייתה ירידה בסחר."
+   ],
+   "traps": [
+    null,
+    "extreme",
+    "opposite",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "hardship",
+     "קושי, מצוקה"
+    ],
+    [
+     "neutral",
+     "ניטרלי"
+    ]
+   ]
+  },
+  {
+   "id": "rc-12-q5",
+   "passageId": "rc-12",
+   "subtype": "title",
+   "difficulty": 2,
+   "question": "Which of the following is the most suitable title for the passage?",
+   "options": [
+    "Rethinking the \"Dark Ages\"",
+    "The Rise of the First European Universities",
+    "A History of Europe from Ancient Rome to the Present",
+    "How Renaissance Scholars Rescued Ancient Learning"
+   ],
+   "answer": 0,
+   "explanations": [
+    "כל הקטע בוחן מחדש את המונח: מה הוא טוען (פסקה 1), מאיפה בא (פסקה 2), מה הראיות (פסקה 3), ולמה מוותרים עליו (פסקה 4).",
+    "האוניברסיטאות הן פרט אחד בפסקה 3. צר מדי.",
+    "רחב מדי – כל ההיסטוריה של אירופה.",
+    "זו בדיוק התפיסה שהכותב מערער עליה (הידע נשמר במנזרים ובעולם האסלאמי). עיוות."
+   ],
+   "traps": [
+    null,
+    "too_narrow",
+    "too_broad",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "stagnation",
+     "קיפאון"
+    ],
+    [
+     "distorted",
+     "מעוות"
+    ]
+   ]
+  }
+ ]
+}

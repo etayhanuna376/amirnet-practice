@@ -1,0 +1,379 @@
+{
+ "questions": [
+  {
+   "id": "gr-001",
+   "subtype": "tense",
+   "difficulty": 2,
+   "question": "By the time the firefighters arrived, the building ______ to the ground.",
+   "options": [
+    "had burned",
+    "will burn",
+    "has burned",
+    "burns"
+   ],
+   "answer": 0,
+   "explanations": [
+    "By the time + עבר (arrived) → פעולה שהסתיימה לפני כן: Past Perfect (had + V3). קודם נשרף, אחר כך הגיעו.",
+    "עתיד – לא מתאים לאירוע שכבר קרה.",
+    "Present Perfect מחבר להווה. כאן כל הסיפור בעבר ויש פעולה שקדמה לפעולה אחרת בעבר.",
+    "Present Simple לא מתאים לסיפור בעבר."
+   ],
+   "traps": [
+    null,
+    "grammar",
+    "grammar",
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-002",
+   "subtype": "tense",
+   "difficulty": 2,
+   "question": "She ______ in this laboratory since she completed her doctorate in 2019.",
+   "options": [
+    "works",
+    "worked",
+    "is working",
+    "has worked"
+   ],
+   "answer": 3,
+   "explanations": [
+    "Present Simple לא מתחבר ל-since.",
+    "Past Simple מתאר פעולה שהסתיימה, ואילו since מסמן שהיא נמשכת עד עכשיו.",
+    "Present Progressive לא משמש עם since לתיאור משך עד עכשיו (צריך has been working או has worked).",
+    "since + נקודת זמן בעבר → פעולה שהתחילה בעבר ונמשכת עד היום: Present Perfect."
+   ],
+   "traps": [
+    "grammar",
+    "grammar",
+    "grammar",
+    null
+   ]
+  },
+  {
+   "id": "gr-003",
+   "subtype": "conditional",
+   "difficulty": 3,
+   "question": "If the government ______ action sooner, the crisis could have been avoided.",
+   "options": [
+    "would take",
+    "took",
+    "had taken",
+    "takes"
+   ],
+   "answer": 2,
+   "explanations": [
+    "would לא בא בחלק של if במשפטי תנאי רגילים.",
+    "took שייך לתנאי השני (If + past, would + V), שלא מתאים ל-could have been.",
+    "החלק השני could have been avoided = תנאי שלישי (עבר דמיוני). בחלק של if בא Past Perfect: had taken.",
+    "takes שייך לתנאי ראשון (אפשרות בעתיד)."
+   ],
+   "traps": [
+    "grammar",
+    "grammar",
+    null,
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-004",
+   "subtype": "conditional",
+   "difficulty": 4,
+   "question": "______ more time, the researchers would have repeated the experiment.",
+   "options": [
+    "They had had",
+    "Had they had",
+    "If they have",
+    "Did they have"
+   ],
+   "answer": 1,
+   "explanations": [
+    "בלי if ובלי היפוך זה משפט עצמאי, ולא ניתן לחבר אותו כך לחלק השני.",
+    "היפוך בתנאי שלישי: Had they had = If they had had. מתאים ל-would have repeated.",
+    "If they have = תנאי ראשון. לא מתאים ל-would have.",
+    "Did they have זו צורת שאלה. היפוך עם did לא משמש בתנאי."
+   ],
+   "traps": [
+    "grammar",
+    null,
+    "grammar",
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-005",
+   "subtype": "passive",
+   "difficulty": 2,
+   "question": "The results of the study ______ in a leading medical journal next month.",
+   "options": [
+    "have published",
+    "will be published",
+    "will publish",
+    "are publishing"
+   ],
+   "answer": 1,
+   "explanations": [
+    "פעיל, וגם Present Perfect לא מתאים ל-next month.",
+    "התוצאות לא מפרסמות – מפרסמים אותן. לכן סביל: will be + V3. next month = עתיד.",
+    "פעיל: התוצאות יפרסמו (משהו). לא הגיוני.",
+    "פעיל, ולא הגיוני שהתוצאות מפרסמות."
+   ],
+   "traps": [
+    "grammar",
+    null,
+    "grammar",
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-006",
+   "subtype": "passive",
+   "difficulty": 3,
+   "question": "The ancient manuscripts, which ______ in a cave in 1947, are now kept in a museum.",
+   "options": [
+    "had discovering",
+    "have been discovered",
+    "discovered",
+    "were discovered"
+   ],
+   "answer": 3,
+   "explanations": [
+    "צורה לא דקדוקית.",
+    "Present Perfect לא מתחבר לזמן מוגדר בעבר כמו in 1947.",
+    "פעיל: כתבי היד גילו (משהו). לא הגיוני.",
+    "כתבי היד לא גילו – גילו אותם: סביל. in 1947 = זמן מוגדר בעבר → Past Simple סביל: were discovered."
+   ],
+   "traps": [
+    "grammar",
+    "grammar",
+    "grammar",
+    null
+   ]
+  },
+  {
+   "id": "gr-007",
+   "subtype": "clauses",
+   "difficulty": 2,
+   "question": "The scientist ______ discovery changed our understanding of the disease received an international award.",
+   "options": [
+    "whom",
+    "which",
+    "whose",
+    "who"
+   ],
+   "answer": 2,
+   "explanations": [
+    "whom משמש כמושא, ולא מבטא שייכות.",
+    "which משמש לדברים, ולא מבטא שייכות לפני שם עצם.",
+    "whose = ש…שלו. \"המדען שהתגלית שלו…\". אחרי החסר בא שם עצם (discovery) – סימן מובהק ל-whose.",
+    "who discovery – לא דקדוקי. who לא יכול לבוא לפני שם עצם כשייכות."
+   ],
+   "traps": [
+    "grammar",
+    "grammar",
+    null,
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-008",
+   "subtype": "clauses",
+   "difficulty": 4,
+   "question": "Not only ______ the deadline, but they also exceeded the budget.",
+   "options": [
+    "did they miss",
+    "they did miss",
+    "missed they",
+    "they missed"
+   ],
+   "answer": 0,
+   "explanations": [
+    "Not only בתחילת משפט מחייב היפוך: פועל עזר + נושא + פועל: did they miss.",
+    "סדר רגיל (נושא לפני פועל העזר) – אין היפוך.",
+    "בהיפוך באנגלית מודרנית מקדימים פועל עזר, לא את הפועל הראשי.",
+    "אין היפוך – לא דקדוקי אחרי Not only בתחילת המשפט."
+   ],
+   "traps": [
+    null,
+    "grammar",
+    "grammar",
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-009",
+   "subtype": "clauses",
+   "difficulty": 4,
+   "question": "The committee recommended that every employee ______ the safety course.",
+   "options": [
+    "completing",
+    "complete",
+    "to complete",
+    "has completed"
+   ],
+   "answer": 1,
+   "explanations": [
+    "צורת ing לא יכולה לשמש כפועל של המשפט אחרי that.",
+    "אחרי recommend / suggest / insist that בא פועל בצורת בסיס (subjunctive), גם עם נושא ביחיד: complete.",
+    "אחרי that בא משפט עם נושא ופועל נטוי, לא צורת to.",
+    "Present Perfect לא מתאים להמלצה על פעולה עתידית."
+   ],
+   "traps": [
+    "grammar",
+    null,
+    "grammar",
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-010",
+   "subtype": "connectors",
+   "difficulty": 3,
+   "question": "The number of students applying to medical schools ______ risen sharply this year.",
+   "options": [
+    "has",
+    "have",
+    "were",
+    "are"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הנושא הוא The number (יחיד), לא students. לכן has risen.",
+    "have מתאים לרבים – מלכודת של שם העצם הקרוב (students).",
+    "were risen לא דקדוקי, וגם ברבים.",
+    "are risen לא דקדוקי (צריך has + V3)."
+   ],
+   "traps": [
+    null,
+    "grammar",
+    "grammar",
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-011",
+   "subtype": "connectors",
+   "difficulty": 2,
+   "question": "______ the heavy rain, the outdoor concert went ahead as planned.",
+   "options": [
+    "Although",
+    "Unless",
+    "Because of",
+    "Despite"
+   ],
+   "answer": 3,
+   "explanations": [
+    "Although מבטא ניגוד, אבל אחריו חייב לבוא משפט עם פועל (Although it rained heavily).",
+    "Unless = אלא אם כן – מחייב משפט ולא מתאים במשמעות.",
+    "Because of יוצר סיבה: הקונצרט התקיים בגלל הגשם – לא הגיוני.",
+    "ניגוד (גשם כבד, ובכל זאת הקונצרט התקיים) + אחרי החסר בא שם עצם (the heavy rain) → Despite."
+   ],
+   "traps": [
+    "grammar",
+    "wrong_logic",
+    "wrong_logic",
+    null
+   ]
+  },
+  {
+   "id": "gr-012",
+   "subtype": "tense",
+   "difficulty": 2,
+   "question": "While I ______ the report, the computer suddenly crashed.",
+   "options": [
+    "have written",
+    "had been written",
+    "was writing",
+    "am writing"
+   ],
+   "answer": 2,
+   "explanations": [
+    "Present Perfect לא מתאים לסיפור בעבר שנקטע.",
+    "סביל – \"אני נכתבתי\". לא הגיוני.",
+    "While + פעולה מתמשכת בעבר שנקטעה ע\"י פעולה קצרה (crashed): Past Progressive.",
+    "Present Progressive – הזמן לא תואם (crashed בעבר)."
+   ],
+   "traps": [
+    "grammar",
+    "grammar",
+    null,
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-013",
+   "subtype": "clauses",
+   "difficulty": 2,
+   "question": "The village ______ my grandparents were born no longer exists.",
+   "options": [
+    "which",
+    "where",
+    "when",
+    "who"
+   ],
+   "answer": 1,
+   "explanations": [
+    "which דורש מילת יחס (in which) או משפט שחסר בו מושא. כאן המשפט שלם.",
+    "where למקום, כשאחריו משפט שלם (my grandparents were born): הכפר שבו נולדו.",
+    "when לזמן, לא למקום.",
+    "who לאנשים."
+   ],
+   "traps": [
+    "grammar",
+    null,
+    "grammar",
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr-014",
+   "subtype": "connectors",
+   "difficulty": 3,
+   "question": "The company is considering ______ a new branch in the north.",
+   "options": [
+    "open",
+    "to open",
+    "opened",
+    "opening"
+   ],
+   "answer": 3,
+   "explanations": [
+    "צורת בסיס לא יכולה לבוא אחרי considering.",
+    "consider לא מקבל to + פועל במשמעות הזו.",
+    "צורת עבר לא מתאימה כאן.",
+    "אחרי consider בא gerund (ing): considering opening. כך גם avoid, suggest, enjoy, deny."
+   ],
+   "traps": [
+    "grammar",
+    "grammar",
+    "grammar",
+    null
+   ]
+  },
+  {
+   "id": "gr-015",
+   "subtype": "conditional",
+   "difficulty": 2,
+   "question": "Unless it ______ tomorrow, we will go hiking.",
+   "options": [
+    "rained",
+    "would rain",
+    "rains",
+    "will rain"
+   ],
+   "answer": 2,
+   "explanations": [
+    "rained שייך לתנאי שני, ולא מתאים ל-will go.",
+    "would שייך לתנאי שני, ולא מתאים ל-will go.",
+    "בתנאי ראשון, אחרי if / unless בא Present Simple גם כשמדובר בעתיד: Unless it rains.",
+    "will לא בא אחרי unless / if בתנאי רגיל."
+   ],
+   "traps": [
+    "grammar",
+    "grammar",
+    null,
+    "grammar"
+   ]
+  }
+ ]
+}

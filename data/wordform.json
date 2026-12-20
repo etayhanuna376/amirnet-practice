@@ -1,0 +1,379 @@
+{
+ "questions": [
+  {
+   "id": "wf-001",
+   "subtype": "noun",
+   "difficulty": 2,
+   "question": "The ______ of the new vaccine took less than a year.",
+   "options": [
+    "development",
+    "develop",
+    "developmental",
+    "developed"
+   ],
+   "answer": 0,
+   "explanations": [
+    "אחרי The ולפני of צריך שם עצם. development (-ment) = פיתוח.",
+    "develop הוא פועל. The develop of לא דקדוקי.",
+    "developmental (-al) הוא שם תואר: התפתחותי.",
+    "developed הוא פועל בעבר או שם תואר."
+   ],
+   "traps": [
+    null,
+    "wrong_pos",
+    "wrong_pos",
+    "wrong_pos"
+   ]
+  },
+  {
+   "id": "wf-002",
+   "subtype": "adjective",
+   "difficulty": 2,
+   "question": "It is ______ that all passengers wear seat belts.",
+   "options": [
+    "essentially",
+    "essence",
+    "essentials",
+    "essential"
+   ],
+   "answer": 3,
+   "explanations": [
+    "essentially = בעיקרו של דבר – תואר הפועל.",
+    "essence = מהות – שם עצם. It is essence that לא דקדוקי.",
+    "essentials = הדברים החיוניים – שם עצם ברבים.",
+    "אחרי It is צריך שם תואר: essential (-al) = חיוני."
+   ],
+   "traps": [
+    "wrong_pos",
+    "wrong_pos",
+    "wrong_pos",
+    null
+   ]
+  },
+  {
+   "id": "wf-003",
+   "subtype": "adverb",
+   "difficulty": 2,
+   "question": "Prices have increased ______ over the past decade.",
+   "options": [
+    "drama",
+    "dramatically",
+    "dramatic",
+    "dramatize"
+   ],
+   "answer": 1,
+   "explanations": [
+    "drama הוא שם עצם.",
+    "המילה מתארת את הפועל increased (איך עלו?) → תואר הפועל: dramatically (-ly).",
+    "dramatic הוא שם תואר – מתאר שם עצם, לא פועל.",
+    "dramatize הוא פועל."
+   ],
+   "traps": [
+    "wrong_pos",
+    null,
+    "wrong_pos",
+    "wrong_pos"
+   ]
+  },
+  {
+   "id": "wf-004",
+   "subtype": "verb",
+   "difficulty": 2,
+   "question": "The government plans to ______ the old railway system.",
+   "options": [
+    "modernity",
+    "modern",
+    "modernize",
+    "modernization"
+   ],
+   "answer": 2,
+   "explanations": [
+    "modernity (-ity) = מודרניות – שם עצם.",
+    "modern הוא שם תואר.",
+    "אחרי to (plans to) צריך פועל: modernize (-ize) = לחדש, למודרן.",
+    "modernization (-tion) = מודרניזציה – שם עצם."
+   ],
+   "traps": [
+    "wrong_pos",
+    "wrong_pos",
+    null,
+    "wrong_pos"
+   ]
+  },
+  {
+   "id": "wf-005",
+   "subtype": "noun",
+   "difficulty": 2,
+   "question": "Her careful ______ to detail made her an excellent editor.",
+   "options": [
+    "attentive",
+    "attention",
+    "attentively",
+    "attend"
+   ],
+   "answer": 1,
+   "explanations": [
+    "attentive (-ive) = קשוב – שם תואר.",
+    "אחרי Her careful (כינוי + שם תואר) צריך שם עצם: attention. attention to detail = תשומת לב לפרטים.",
+    "attentively הוא תואר הפועל.",
+    "attend הוא פועל."
+   ],
+   "traps": [
+    "wrong_pos",
+    null,
+    "wrong_pos",
+    "wrong_pos"
+   ]
+  },
+  {
+   "id": "wf-006",
+   "subtype": "adjective",
+   "difficulty": 3,
+   "question": "Buying in bulk is often more ______: you pay less for each item.",
+   "options": [
+    "economic",
+    "economically",
+    "economy",
+    "economical"
+   ],
+   "answer": 3,
+   "explanations": [
+    "economic = כלכלי (של הכלכלה, כמו economic growth). שם תואר, אבל משמעות לא נכונה – מילה דומה בצורה.",
+    "economically – תואר הפועל.",
+    "economy = כלכלה – שם עצם.",
+    "צריך שם תואר במשמעות \"חסכוני\" (משלמים פחות): economical."
+   ],
+   "traps": [
+    "similar_form",
+    "wrong_pos",
+    "wrong_pos",
+    null
+   ]
+  },
+  {
+   "id": "wf-007",
+   "subtype": "adjective",
+   "difficulty": 2,
+   "question": "The results were ______ with the earlier findings.",
+   "options": [
+    "consistent",
+    "consistency",
+    "consist",
+    "consistently"
+   ],
+   "answer": 0,
+   "explanations": [
+    "אחרי were צריך שם תואר: consistent with = תואם ל-.",
+    "consistency = עקביות – שם עצם.",
+    "consist – פועל (consist of = מורכב מ-).",
+    "consistently – תואר הפועל."
+   ],
+   "traps": [
+    null,
+    "wrong_pos",
+    "wrong_pos",
+    "wrong_pos"
+   ]
+  },
+  {
+   "id": "wf-008",
+   "subtype": "adjective",
+   "difficulty": 3,
+   "question": "Because the witness kept changing his story, the court found his testimony ______.",
+   "options": [
+    "rely",
+    "reliance",
+    "unreliable",
+    "reliable"
+   ],
+   "answer": 2,
+   "explanations": [
+    "rely – פועל.",
+    "reliance = הסתמכות – שם עצם.",
+    "found + מושא + שם תואר. המשמעות: שינה את סיפורו → לא אמין. התחילית un- הופכת: unreliable.",
+    "reliable = אמין. חלק הדיבר נכון, אבל המשמעות הפוכה להקשר."
+   ],
+   "traps": [
+    "wrong_pos",
+    "wrong_pos",
+    null,
+    "opposite"
+   ]
+  },
+  {
+   "id": "wf-009",
+   "subtype": "noun",
+   "difficulty": 3,
+   "question": "There is a growing ______ that the policy has failed.",
+   "options": [
+    "perceive",
+    "perceptively",
+    "perceptive",
+    "perception"
+   ],
+   "answer": 3,
+   "explanations": [
+    "perceive – פועל.",
+    "perceptively – תואר הפועל.",
+    "perceptive = בעל תובנה, חד-אבחנה – שם תואר.",
+    "אחרי a growing (a + שם תואר) צריך שם עצם: perception = תפיסה, הרגשה."
+   ],
+   "traps": [
+    "wrong_pos",
+    "wrong_pos",
+    "wrong_pos",
+    null
+   ]
+  },
+  {
+   "id": "wf-010",
+   "subtype": "adverb",
+   "difficulty": 3,
+   "question": "The two experiments produced ______ different results.",
+   "options": [
+    "significantly",
+    "signify",
+    "significant",
+    "significance"
+   ],
+   "answer": 0,
+   "explanations": [
+    "המילה מתארת את שם התואר different (עד כמה שונות?) → תואר הפועל: significantly.",
+    "signify = לסמן, להצביע על – פועל.",
+    "significant different – שני שמות תואר ברצף בלי פסיק; לא דקדוקי כאן.",
+    "significance = משמעות – שם עצם."
+   ],
+   "traps": [
+    null,
+    "wrong_pos",
+    "wrong_pos",
+    "wrong_pos"
+   ]
+  },
+  {
+   "id": "wf-011",
+   "subtype": "verb",
+   "difficulty": 2,
+   "question": "The new rules aim to ______ the application process.",
+   "options": [
+    "simply",
+    "simple",
+    "simplify",
+    "simplicity"
+   ],
+   "answer": 2,
+   "explanations": [
+    "simply – פשוט (תואר הפועל).",
+    "simple – שם תואר.",
+    "אחרי aim to צריך פועל: simplify (-ify) = לפשט.",
+    "simplicity – פשטות, שם עצם."
+   ],
+   "traps": [
+    "wrong_pos",
+    "wrong_pos",
+    null,
+    "wrong_pos"
+   ]
+  },
+  {
+   "id": "wf-012",
+   "subtype": "noun",
+   "difficulty": 3,
+   "question": "The lead ______ of the study, a young biologist, presented her findings at the conference.",
+   "options": [
+    "researched",
+    "researcher",
+    "researching",
+    "research"
+   ],
+   "answer": 1,
+   "explanations": [
+    "researched – פועל בעבר או שם תואר.",
+    "צריך שם עצם שמתאר אדם (a young biologist): researcher (-er) = חוקר/ת.",
+    "researching – צורת ing, לא מתאימה אחרי The lead.",
+    "research = מחקר – שם עצם, אבל לא אדם. מחקר לא יכול להיות \"ביולוגית צעירה\" שהציגה ממצאים."
+   ],
+   "traps": [
+    "wrong_pos",
+    null,
+    "wrong_pos",
+    "wrong_meaning"
+   ]
+  },
+  {
+   "id": "wf-013",
+   "subtype": "adjective",
+   "difficulty": 2,
+   "question": "The medicine proved highly ______ against the infection.",
+   "options": [
+    "effectiveness",
+    "effectively",
+    "effect",
+    "effective"
+   ],
+   "answer": 3,
+   "explanations": [
+    "effectiveness = יעילות – שם עצם.",
+    "effectively – תואר הפועל.",
+    "effect = השפעה – שם עצם.",
+    "proved + שם תואר (התברר כ-). highly מחזק שם תואר: effective (-ive) = יעיל."
+   ],
+   "traps": [
+    "wrong_pos",
+    "wrong_pos",
+    "wrong_pos",
+    null
+   ]
+  },
+  {
+   "id": "wf-014",
+   "subtype": "adverb",
+   "difficulty": 2,
+   "question": "The test was ______ difficult; only two students passed.",
+   "options": [
+    "extremely",
+    "extremist",
+    "extremity",
+    "extreme"
+   ],
+   "answer": 0,
+   "explanations": [
+    "המילה מחזקת את שם התואר difficult → תואר הפועל: extremely.",
+    "extremist = קיצוני (אדם/עמדה) – לא מתאים.",
+    "extremity = קצה, גפה – שם עצם.",
+    "extreme – שם תואר; לא מתאר שם תואר אחר."
+   ],
+   "traps": [
+    null,
+    "wrong_pos",
+    "wrong_pos",
+    "wrong_pos"
+   ]
+  },
+  {
+   "id": "wf-015",
+   "subtype": "noun",
+   "difficulty": 3,
+   "question": "The ______ of the situation required an immediate response.",
+   "options": [
+    "sever",
+    "severe",
+    "severity",
+    "severely"
+   ],
+   "answer": 2,
+   "explanations": [
+    "sever = לנתק, לחתוך – פועל, ונראה דומה (look-alike).",
+    "severe – שם תואר.",
+    "אחרי The ולפני of – שם עצם: severity (-ity) = חומרה.",
+    "severely – תואר הפועל."
+   ],
+   "traps": [
+    "similar_form",
+    "wrong_pos",
+    null,
+    "wrong_pos"
+   ]
+  }
+ ]
+}

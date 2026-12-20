@@ -1,0 +1,803 @@
+{
+ "file": "reading",
+ "passages": [
+  {
+   "id": "rc-05",
+   "title": "An Alien Intelligence",
+   "topic": "science",
+   "paragraphs": [
+    "Intelligence in the animal kingdom is usually associated with animals that resemble us: apes, dolphins, perhaps crows. Octopuses, however, present a puzzle. They are mollusks, more closely related to snails and clams than to any mammal, and their last common ancestor with humans was a simple worm-like creature that lived more than 500 million years ago. Yet octopuses can open jars, escape from tanks, recognize individual human faces and carry coconut shells to use as portable shelters.",
+    "What makes these abilities so remarkable is the way the octopus nervous system is organized. Of its roughly 500 million neurons, about two-thirds are located not in the head but in the arms. Each arm can taste, touch and even make simple decisions on its own; an arm that has been separated from the body will still reach for food and attempt to pass it toward where the mouth would be. The central brain seems to set general goals, while the arms work out the details.",
+    "This arrangement suggests that complex intelligence has evolved more than once, along very different paths. In vertebrates such as humans, information flows to a single central brain that controls the body. In the octopus, control is distributed. Some researchers believe that studying such a system could help engineers design robots that coordinate many flexible parts without relying on one central computer.",
+    "There is, however, a puzzle within the puzzle. Intelligence usually develops in animals that live long lives and learn from others, yet most octopuses live only one or two years and have almost no contact with their parents. Why invest so heavily in a large brain with so little time to use it? One possibility is that the octopus's soft, unprotected body made it extremely vulnerable once its ancestors lost their shells, and that only a flexible, inventive mind allowed it to survive."
+   ]
+  },
+  {
+   "id": "rc-06",
+   "title": "Can Machines Hire Fairly?",
+   "topic": "technology",
+   "paragraphs": [
+    "Each year, large companies receive millions of job applications—far more than human recruiters can read. Increasingly, the first stage of selection is handled by software. Algorithms scan résumés for keywords, analyze recorded video interviews, and even assess applicants' personalities through online games. Supporters argue that such tools are not only faster but also fairer than people, who are influenced, often unconsciously, by an applicant's name, age, accent or appearance.",
+    "The promise of objectivity, however, has proved harder to fulfill than expected. An algorithm learns what a \"good employee\" looks like by studying data about past employees. If a company has historically hired mostly men for technical roles, the software may learn to favor features associated with men—and to penalize, for example, résumés that mention a women's sports team. In one well-known case, a large technology company abandoned an experimental hiring tool after discovering exactly this pattern. The machine had not invented the bias; it had simply copied it from human decisions.",
+    "A further difficulty is that many of these systems are opaque. Applicants who are rejected rarely learn why, and in some cases even the companies using the software cannot fully explain its decisions. This makes errors difficult to detect and correct. Critics also question whether a short recorded video can reveal anything meaningful about how a person will perform over years in a job.",
+    "None of this means that algorithms should be banned from hiring. Human judgment, after all, is hardly free of bias, and well-designed software can help companies consider candidates they might otherwise have overlooked. What is needed, many experts argue, is transparency and oversight: companies should regularly test their tools for unfair outcomes, and applicants should have the right to know how they were evaluated. A machine can be no fairer than the data and the rules that humans give it."
+   ]
+  },
+  {
+   "id": "rc-07",
+   "title": "A Colder World",
+   "topic": "history",
+   "paragraphs": [
+    "Between roughly 1300 and 1850, much of the Northern Hemisphere experienced a period of cooler temperatures that scientists now call the Little Ice Age. The name is somewhat misleading. Average temperatures fell by less than one degree Celsius, and the cold was neither continuous nor uniform: some decades were mild, and some regions were affected far more than others. Yet even this modest change had striking consequences for the societies that lived through it.",
+    "The most direct effects were on agriculture. Shorter growing seasons and unexpected frosts ruined harvests, and in northern Europe, food shortages became more frequent. In Iceland, the population fell sharply as sea ice surrounded the island for months at a time, cutting off fishing and trade. Norse settlements in Greenland, which had survived for centuries, were abandoned during the fifteenth century, although historians still debate how much of their decline was caused by climate and how much by economic and political factors.",
+    "Not all responses were disastrous. In the Netherlands, where farmland was limited and winters were harsh, merchants built a trading network that allowed the country to import grain from the Baltic region, reducing its dependence on local harvests. Farmers in several regions adopted new crops, such as potatoes, which were better suited to cool, wet conditions. Some historians have argued that these adaptations helped lay the foundations of a more commercial and flexible economy.",
+    "The causes of the Little Ice Age remain a subject of research. A series of large volcanic eruptions, which filled the atmosphere with particles that blocked sunlight, appears to have played a major role, and a period of reduced solar activity may have contributed as well. For historians, however, the most interesting lesson concerns not the causes but the variety of human responses. The same climate that brought famine to one community encouraged innovation in another."
+   ]
+  },
+  {
+   "id": "rc-08",
+   "title": "The Bilingual Advantage: A Closer Look",
+   "topic": "psychology",
+   "paragraphs": [
+    "For much of the twentieth century, raising children with two languages was widely discouraged. Educators feared that learning two languages at once would confuse young children, delay their speech and harm their school performance. By the early 2000s, this view had been almost completely reversed. A series of influential studies reported that bilingual children and adults performed better than monolinguals on tasks requiring \"executive control\"—the ability to focus attention, ignore distractions and switch between tasks.",
+    "The explanation seemed intuitive. A bilingual person, researchers proposed, constantly has both languages active in the mind and must suppress one while using the other. This daily mental exercise, like a workout for the brain, was thought to strengthen general control abilities. Some studies even suggested that bilingualism might delay the symptoms of dementia by several years.",
+    "In the past decade, however, the \"bilingual advantage\" has come under increasing scrutiny. Several large studies, involving thousands of participants, have found no consistent difference between bilinguals and monolinguals on executive control tasks. Critics have also pointed out that many early studies compared small groups that differed in other important ways, such as income or immigration background, which could themselves affect test performance. In addition, studies that found an advantage were more likely to be published than those that did not, which may have created a misleading picture.",
+    "The debate is far from settled, and some researchers continue to find advantages under specific conditions. What is clear is that the old fears were unfounded: there is no evidence that bilingualism harms children's development, and speaking two languages brings obvious social, cultural and professional benefits. Whether it also makes the brain work better in general is a question that, for now, remains open."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "rc-05-q1",
+   "passageId": "rc-05",
+   "subtype": "detail",
+   "difficulty": 2,
+   "question": "According to paragraph 2, an octopus arm that has been separated from the body",
+   "options": [
+    "may still try to pass food toward the place where the mouth would be",
+    "immediately stops moving",
+    "contains most of the animal's central brain",
+    "can recognize individual human faces"
+   ],
+   "answer": 0,
+   "explanations": [
+    "פסקה 2: will still reach for food and attempt to pass it toward where the mouth would be.",
+    "הפוך: הזרוע ממשיכה לפעול גם אחרי שנותקה.",
+    "בזרועות יש שני שלישים מהנוירונים, אבל לא \"המוח המרכזי\" – הוא בראש וקובע מטרות כלליות. עיוות.",
+    "זיהוי פנים מוזכר בפסקה 1 כיכולת של התמנון כולו, לא של זרוע מנותקת. מלכודת מילים מוכרות."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "distortion",
+    "keyword"
+   ],
+   "kw": [
+    [
+     "neuron",
+     "תא עצב"
+    ],
+    [
+     "separate",
+     "להפריד"
+    ]
+   ]
+  },
+  {
+   "id": "rc-05-q2",
+   "passageId": "rc-05",
+   "subtype": "inference",
+   "difficulty": 3,
+   "question": "It can be inferred from paragraph 3 that complex intelligence",
+   "options": [
+    "does not necessarily require a single central brain",
+    "first appeared in vertebrates and was later copied by octopuses",
+    "can develop only in animals that are similar to humans",
+    "is more advanced in octopuses than in humans"
+   ],
+   "answer": 0,
+   "explanations": [
+    "התמנון אינטליגנטי, והשליטה אצלו מבוזרת (distributed) – לא במוח מרכזי אחד. לכן אינטליגנציה מורכבת לא חייבת מוח מרכזי. צעד הסקה קטן.",
+    "הקטע אומר שהאינטליגנציה התפתחה יותר מפעם אחת, בדרכים נפרדות – לא שהתמנון \"העתיק\" מבעלי חוליות.",
+    "הפוך: כל הקטע מראה שגם בעל חיים רחוק מאוד מאיתנו פיתח אינטליגנציה.",
+    "הקטע לא משווה את רמת האינטליגנציה של תמנונים ובני אדם. קיצוני ולא נאמר."
+   ],
+   "traps": [
+    null,
+    "distortion",
+    "opposite",
+    "extreme"
+   ],
+   "kw": [
+    [
+     "evolve",
+     "להתפתח (אבולוציונית)"
+    ],
+    [
+     "vertebrate",
+     "בעל חוליות"
+    ],
+    [
+     "rely on",
+     "להסתמך על"
+    ]
+   ]
+  },
+  {
+   "id": "rc-05-q3",
+   "passageId": "rc-05",
+   "subtype": "purpose",
+   "difficulty": 3,
+   "question": "The main purpose of paragraph 4 is to",
+   "options": [
+    "raise a question about why octopuses developed large brains and suggest a possible answer",
+    "explain how young octopuses learn from their parents",
+    "describe the life cycle of the octopus in detail",
+    "prove that the ancestors of the octopus had shells"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הפסקה מציגה \"חידה בתוך החידה\" (למה מוח גדול לחיים קצרים?) ומציעה הסבר אפשרי (One possibility…).",
+    "הפוך: נאמר שלתמנונים כמעט אין קשר עם הוריהם.",
+    "אורך החיים מוזכר רק כחלק מהשאלה, ואין תיאור מפורט של מחזור החיים.",
+    "prove – קיצוני. הכותב מציג את זה כאפשרות בלבד (One possibility), ולא כהוכחה."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "detail",
+    "extreme"
+   ],
+   "kw": [
+    [
+     "invest",
+     "להשקיע"
+    ],
+    [
+     "inventive",
+     "יצירתי, בעל כושר המצאה"
+    ]
+   ]
+  },
+  {
+   "id": "rc-05-q4",
+   "passageId": "rc-05",
+   "subtype": "vocab",
+   "difficulty": 3,
+   "highlight": {
+    "p": 3,
+    "text": "distributed"
+   },
+   "question": "The word \"distributed\" in paragraph 3 is closest in meaning to",
+   "options": [
+    "spread out",
+    "handed out",
+    "concentrated",
+    "delayed"
+   ],
+   "answer": 0,
+   "explanations": [
+    "המשפט מנוגד ל\"מוח מרכזי אחד\" אצל בעלי חוליות: אצל התמנון השליטה מבוזרת, כלומר פרוסה בין חלקים רבים (spread out).",
+    "handed out = חולק (כמו עלונים). זו המשמעות היומיומית של distribute, אבל שליטה לא \"מחולקת לאנשים\".",
+    "concentrated = מרוכז. זה בדיוק ההפך – כך מתוארים בעלי החוליות.",
+    "delayed = מעוכב. לא קשור להקשר."
+   ],
+   "traps": [
+    null,
+    "literal",
+    "opposite",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "distributed",
+     "מבוזר, מפוזר"
+    ],
+    [
+     "concentrated",
+     "מרוכז"
+    ]
+   ]
+  },
+  {
+   "id": "rc-05-q5",
+   "passageId": "rc-05",
+   "subtype": "title",
+   "difficulty": 2,
+   "question": "Which of the following is the most suitable title for the passage?",
+   "options": [
+    "The Octopus: An Unusual Path to Intelligence",
+    "How Octopuses Use Coconut Shells",
+    "Animal Intelligence Throughout History",
+    "Why All Robots Should Be Built Like Octopuses"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הקטע עוסק באינטליגנציה של התמנון: היכולות (פסקה 1), המבנה המבוזר (פסקה 2), המשמעות – אינטליגנציה שהתפתחה בדרך אחרת (פסקה 3), והחידה (פסקה 4).",
+    "קליפות קוקוס – דוגמה אחת בפסקה 1. צר מדי.",
+    "אינטליגנציה של בעלי חיים לאורך ההיסטוריה – רחב מדי.",
+    "רובוטים מוזכרים במשפט אחד כאפשרות מחקרית, ו\"All\" קיצוני. עיוות וצר מדי."
+   ],
+   "traps": [
+    null,
+    "too_narrow",
+    "too_broad",
+    "distortion"
+   ],
+   "kw": [
+    [
+     "resemble",
+     "להיות דומה ל-"
+    ],
+    [
+     "ancestor",
+     "אב קדמון"
+    ]
+   ]
+  },
+  {
+   "id": "rc-06-q1",
+   "passageId": "rc-06",
+   "subtype": "purpose",
+   "difficulty": 3,
+   "question": "The author mentions a women's sports team in paragraph 2 in order to",
+   "options": [
+    "illustrate how software can learn to repeat past discrimination",
+    "show that sports experience is irrelevant to most jobs",
+    "suggest that women are less suited to technical roles",
+    "describe the hiring process of a technology company"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הדוגמה ממחישה איך אלגוריתם שלמד מנתוני עבר (בעיקר גברים) מעניש מאפיינים \"נשיים\" – כלומר מעתיק הטיה אנושית.",
+    "הקטע לא טוען דבר על הרלוונטיות של ניסיון בספורט. עיוות.",
+    "הפוך למגמת הקטע: הבעיה היא הטיה של התוכנה, לא חוסר התאמה של נשים.",
+    "הדוגמה לא באה לתאר תהליך גיוס, אלא להמחיש בעיה. תוכן במקום תפקיד."
+   ],
+   "traps": [
+    null,
+    "distortion",
+    "opposite",
+    "detail"
+   ],
+   "kw": [
+    [
+     "penalize",
+     "להעניש, לתת קנס/ציון שלילי"
+    ],
+    [
+     "favor",
+     "להעדיף"
+    ],
+    [
+     "bias",
+     "הטיה"
+    ]
+   ]
+  },
+  {
+   "id": "rc-06-q2",
+   "passageId": "rc-06",
+   "subtype": "vocab",
+   "difficulty": 3,
+   "highlight": {
+    "p": 3,
+    "text": "opaque"
+   },
+   "question": "The word \"opaque\" in paragraph 3 is closest in meaning to",
+   "options": [
+    "difficult to understand",
+    "expensive to operate",
+    "completely accurate",
+    "open to the public"
+   ],
+   "answer": 0,
+   "explanations": [
+    "opaque = אטום, שלא רואים דרכו. ההמשך מסביר: נדחים לא יודעים למה, ואפילו החברות לא יכולות להסביר את ההחלטות.",
+    "הקטע לא מדבר על עלות. לא מתאים להסבר שאחרי המילה.",
+    "השאר בפסקה מדבר על טעויות שקשה לזהות – לא על דיוק מלא.",
+    "הפוך: מערכת שאף אחד לא יודע איך היא מחליטה אינה גלויה לציבור."
+   ],
+   "traps": [
+    null,
+    "wrong_meaning",
+    "wrong_meaning",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "opaque",
+     "אטום, לא שקוף"
+    ],
+    [
+     "transparency",
+     "שקיפות"
+    ],
+    [
+     "detect",
+     "לגלות, לזהות"
+    ]
+   ]
+  },
+  {
+   "id": "rc-06-q3",
+   "passageId": "rc-06",
+   "subtype": "not_mentioned",
+   "difficulty": 2,
+   "question": "Which of the following is NOT mentioned in the passage as a method used by hiring software?",
+   "options": [
+    "Checking applicants' social media accounts",
+    "Scanning résumés for keywords",
+    "Analyzing recorded video interviews",
+    "Assessing personality through online games"
+   ],
+   "answer": 0,
+   "explanations": [
+    "בדיקת רשתות חברתיות לא מוזכרת בקטע – זו התשובה לשאלת NOT.",
+    "מוזכר בפסקה 1: scan résumés for keywords.",
+    "מוזכר בפסקה 1: analyze recorded video interviews.",
+    "מוזכר בפסקה 1: assess applicants' personalities through online games."
+   ],
+   "traps": [
+    null,
+    "mentioned",
+    "mentioned",
+    "mentioned"
+   ],
+   "kw": [
+    [
+     "assess",
+     "להעריך"
+    ],
+    [
+     "applicant",
+     "מועמד"
+    ]
+   ]
+  },
+  {
+   "id": "rc-06-q4",
+   "passageId": "rc-06",
+   "subtype": "attitude",
+   "difficulty": 3,
+   "question": "The author's attitude toward the use of algorithms in hiring can best be described as",
+   "options": [
+    "balanced, recognizing both their benefits and their risks",
+    "strongly opposed",
+    "uncritically enthusiastic",
+    "indifferent"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הכותב מציג בעיות (פסקאות 2-3), אבל גם כותב: None of this means that algorithms should be banned, ומציין יתרונות. עמדה מאוזנת.",
+    "הכותב לא מתנגד בתוקף – הוא אומר במפורש שאין לאסור את השימוש.",
+    "הכותב מקדיש שתי פסקאות לבעיות, ולכן הוא בוודאי לא מתלהב באופן לא ביקורתי.",
+    "הכותב מציע פתרונות (שקיפות ופיקוח), כך שהוא אינו אדיש."
+   ],
+   "traps": [
+    null,
+    "extreme",
+    "opposite",
+    "tone"
+   ],
+   "kw": [
+    [
+     "oversight",
+     "פיקוח"
+    ],
+    [
+     "overlook",
+     "להחמיץ, לא לשים לב"
+    ]
+   ]
+  },
+  {
+   "id": "rc-06-q5",
+   "passageId": "rc-06",
+   "subtype": "title",
+   "difficulty": 3,
+   "question": "The main idea of the passage is that hiring algorithms",
+   "options": [
+    "can be useful, but they are not automatically fair and need careful supervision",
+    "should be banned because they discriminate against women",
+    "are much faster than human recruiters",
+    "create new forms of bias that humans never had"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הקטע: הבטחה להוגנות (פסקה 1) ← הטיה שהועתקה מבני אדם (פסקה 2) ← אטימות (פסקה 3) ← לא לאסור, אבל שקיפות ופיקוח (פסקה 4).",
+    "פסקה 4 אומרת במפורש שאין לאסור. והאפליה היא רק דוגמה אחת.",
+    "נכון שהן מהירות (פסקה 1), אבל זה פרט אחד ולא הרעיון המרכזי. צר מדי.",
+    "הפוך: The machine had not invented the bias; it had simply copied it."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "too_narrow",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "objectivity",
+     "אובייקטיביות"
+    ],
+    [
+     "fulfill",
+     "לממש, להגשים"
+    ]
+   ]
+  },
+  {
+   "id": "rc-07-q1",
+   "passageId": "rc-07",
+   "subtype": "detail",
+   "difficulty": 3,
+   "question": "According to the passage, the name \"Little Ice Age\" is somewhat misleading because",
+   "options": [
+    "the cooling was small and varied across time and place",
+    "the period lasted longer than an ordinary ice age",
+    "temperatures actually rose in most regions",
+    "the cold had almost no effect on human societies"
+   ],
+   "answer": 0,
+   "explanations": [
+    "פסקה 1: הירידה הייתה פחות ממעלה אחת, והקור neither continuous nor uniform (לא רציף ולא אחיד).",
+    "הקטע לא משווה לעידן קרח רגיל ולא אומר שזה נמשך יותר.",
+    "הפוך: הטמפרטורות ירדו (fell).",
+    "הפוך: נאמר שהיו לשינוי striking consequences (השלכות בולטות)."
+   ],
+   "traps": [
+    null,
+    "not_mentioned",
+    "opposite",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "misleading",
+     "מטעה"
+    ],
+    [
+     "uniform",
+     "אחיד"
+    ],
+    [
+     "continuous",
+     "רציף"
+    ]
+   ]
+  },
+  {
+   "id": "rc-07-q2",
+   "passageId": "rc-07",
+   "subtype": "inference",
+   "difficulty": 3,
+   "question": "It can be inferred from paragraph 2 that the abandonment of the Norse settlements in Greenland",
+   "options": [
+    "may not have been caused by climate alone",
+    "was caused entirely by the cold",
+    "took place before the Little Ice Age began",
+    "led to a sharp fall in Iceland's population"
+   ],
+   "answer": 0,
+   "explanations": [
+    "היסטוריונים עדיין מתווכחים כמה מהדעיכה נבעה מהאקלים וכמה מגורמים כלכליים ופוליטיים. מכאן: ייתכן שהאקלים לא היה הגורם היחיד.",
+    "entirely – קיצוני, וסותר את הוויכוח שמתואר בקטע.",
+    "המאה ה-15 נמצאת בתוך התקופה (1300–1850), לא לפניה.",
+    "איסלנד וגרינלנד מוזכרות זו ליד זו, אבל הקטע לא מקשר ביניהן בקשר סיבתי. עיוות."
+   ],
+   "traps": [
+    null,
+    "extreme",
+    "time_change",
+    "distortion"
+   ],
+   "kw": [
+    [
+     "settlement",
+     "יישוב"
+    ],
+    [
+     "debate",
+     "להתווכח, לדון"
+    ]
+   ]
+  },
+  {
+   "id": "rc-07-q3",
+   "passageId": "rc-07",
+   "subtype": "purpose",
+   "difficulty": 2,
+   "question": "The main purpose of paragraph 3 is to",
+   "options": [
+    "show that some societies adapted successfully to the colder climate",
+    "explain the causes of the Little Ice Age",
+    "argue that the potato was the most important crop in Europe",
+    "describe the harsh winters of the Netherlands"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הפסקה נפתחת ב-Not all responses were disastrous ומביאה דוגמאות להסתגלות מוצלחת: רשת סחר בהולנד וגידולים חדשים.",
+    "הסיבות מוסברות בפסקה 4, לא בפסקה 3.",
+    "תפוחי האדמה הם דוגמה אחת, והקטע לא טוען שהם היו הגידול החשוב ביותר.",
+    "החורפים הקשים בהולנד הם רקע לדוגמה, לא מטרת הפסקה."
+   ],
+   "traps": [
+    null,
+    "true_irrelevant",
+    "extreme",
+    "detail"
+   ],
+   "kw": [
+    [
+     "adapt",
+     "להסתגל"
+    ],
+    [
+     "dependence",
+     "תלות"
+    ],
+    [
+     "foundation",
+     "יסוד"
+    ]
+   ]
+  },
+  {
+   "id": "rc-07-q4",
+   "passageId": "rc-07",
+   "subtype": "vocab",
+   "difficulty": 3,
+   "highlight": {
+    "p": 1,
+    "text": "modest"
+   },
+   "question": "The word \"modest\" in paragraph 1 is closest in meaning to",
+   "options": [
+    "small",
+    "humble",
+    "sudden",
+    "dangerous"
+   ],
+   "answer": 0,
+   "explanations": [
+    "מדובר בירידה של פחות ממעלה אחת. even this modest change = אפילו השינוי הקטן הזה. modest כאן = מתון, קטן.",
+    "humble = צנוע (על אדם). זו המשמעות המוכרת של modest, אבל שינוי טמפרטורה אינו \"צנוע באופיו\".",
+    "sudden = פתאומי. הקטע לא מתאר שינוי פתאומי – הוא נמשך מאות שנים.",
+    "dangerous = מסוכן. even this… מדגיש שהשינוי היה קטן ובכל זאת השפיע, ולכן מסוכן לא מתאים."
+   ],
+   "traps": [
+    null,
+    "literal",
+    "wrong_meaning",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "modest",
+     "מתון, קטן; צנוע"
+    ],
+    [
+     "striking",
+     "בולט, מרשים"
+    ]
+   ]
+  },
+  {
+   "id": "rc-07-q5",
+   "passageId": "rc-07",
+   "subtype": "title",
+   "difficulty": 2,
+   "question": "Which of the following is the most suitable title for the passage?",
+   "options": [
+    "The Little Ice Age and the Different Ways Societies Responded",
+    "Volcanic Eruptions and Their Effect on the Atmosphere",
+    "The Collapse of the Norse Settlements in Greenland",
+    "Why the Earth's Climate Is Changing Today"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הקטע מתאר את התקופה (פסקה 1), נזקים (פסקה 2), הסתגלות (פסקה 3) והלקח: מגוון התגובות האנושיות (פסקה 4). הכותרת מכסה הכול.",
+    "התפרצויות הר געש מוזכרות רק בפסקה 4 כאחת הסיבות. צר מדי.",
+    "גרינלנד היא דוגמה אחת בפסקה 2. צר מדי.",
+    "הקטע לא עוסק בשינויי האקלים של היום. רחב מדי ולא מוזכר."
+   ],
+   "traps": [
+    null,
+    "too_narrow",
+    "too_narrow",
+    "too_broad"
+   ],
+   "kw": [
+    [
+     "famine",
+     "רעב"
+    ],
+    [
+     "innovation",
+     "חדשנות"
+    ]
+   ]
+  },
+  {
+   "id": "rc-08-q1",
+   "passageId": "rc-08",
+   "subtype": "detail",
+   "difficulty": 2,
+   "question": "According to paragraph 1, educators in the past believed that learning two languages at once",
+   "options": [
+    "could confuse children and slow their development",
+    "improved children's executive control",
+    "was necessary for success at school",
+    "should begin only after the age of five"
+   ],
+   "answer": 0,
+   "explanations": [
+    "פסקה 1: Educators feared that learning two languages at once would confuse young children, delay their speech…",
+    "זו העמדה שהופיעה מאוחר יותר (תחילת שנות ה-2000), לא העמדה של המחנכים בעבר. עיוות של הזמן.",
+    "הפוך: הם חששו שזה יפגע בהישגים בבית הספר.",
+    "גיל התחלה לא מוזכר בקטע."
+   ],
+   "traps": [
+    null,
+    "time_change",
+    "opposite",
+    "not_mentioned"
+   ],
+   "kw": [
+    [
+     "discourage",
+     "להניא, לא לעודד"
+    ],
+    [
+     "reverse",
+     "להפוך"
+    ]
+   ]
+  },
+  {
+   "id": "rc-08-q2",
+   "passageId": "rc-08",
+   "subtype": "purpose",
+   "difficulty": 3,
+   "question": "The author mentions income and immigration background in paragraph 3 in order to",
+   "options": [
+    "point out a weakness in the design of some early studies",
+    "show that bilinguals usually earn more money",
+    "explain why bilinguals perform better on tests",
+    "describe the participants in the recent large studies"
+   ],
+   "answer": 0,
+   "explanations": [
+    "המבקרים טענו שהקבוצות במחקרים המוקדמים נבדלו גם בהכנסה ובהגירה, וזה יכול להשפיע על הציונים. כלומר: פגם בתכנון המחקר.",
+    "הקטע לא טוען שדוברי שתי שפות מרוויחים יותר. עיוות.",
+    "הפוך למטרה: הנקודה היא שההבדלים בציונים אולי לא נבעו מהדו-לשוניות.",
+    "הגורמים האלה מתייחסים למחקרים המוקדמים, לא למחקרים הגדולים החדשים."
+   ],
+   "traps": [
+    null,
+    "distortion",
+    "opposite",
+    "distortion"
+   ],
+   "kw": [
+    [
+     "scrutiny",
+     "בדיקה מדוקדקת"
+    ],
+    [
+     "consistent",
+     "עקבי"
+    ]
+   ]
+  },
+  {
+   "id": "rc-08-q3",
+   "passageId": "rc-08",
+   "subtype": "inference",
+   "difficulty": 4,
+   "question": "It can be inferred from paragraph 3 that the published research on the bilingual advantage",
+   "options": [
+    "may have made the advantage seem stronger than it really is",
+    "proved that the advantage does not exist",
+    "was based mainly on very large groups of participants",
+    "was ignored by most scientists"
+   ],
+   "answer": 0,
+   "explanations": [
+    "מחקרים שמצאו יתרון התפרסמו יותר מאלה שלא מצאו, which may have created a misleading picture. כלומר היתרון אולי נראה גדול ממה שהוא.",
+    "proved – קיצוני. פסקה 4 אומרת שהוויכוח לא הוכרע.",
+    "הפוך: נאמר שמחקרים מוקדמים רבים השוו קבוצות קטנות.",
+    "הקטע אומר שהמחקרים היו influential (משפיעים) – הפוך מ\"התעלמו מהם\"."
+   ],
+   "traps": [
+    null,
+    "extreme",
+    "opposite",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "misleading",
+     "מטעה"
+    ],
+    [
+     "participant",
+     "משתתף"
+    ]
+   ]
+  },
+  {
+   "id": "rc-08-q4",
+   "passageId": "rc-08",
+   "subtype": "attitude",
+   "difficulty": 3,
+   "question": "Which of the following best describes the author's position in paragraph 4?",
+   "options": [
+    "Bilingualism is clearly not harmful, but its effect on general mental abilities is still uncertain.",
+    "Recent research has proved that bilingualism improves mental abilities.",
+    "Speaking two languages has no benefits of any kind.",
+    "Parents should avoid teaching their children two languages."
+   ],
+   "answer": 0,
+   "explanations": [
+    "הכותב בטוח שהחששות הישנים היו מופרכים (no evidence… harms), אבל משאיר פתוחה את השאלה אם המוח עובד טוב יותר (remains open).",
+    "סותר את remains open ואת הספק שמתואר בפסקה 3.",
+    "קיצוני והפוך: הכותב מונה יתרונות חברתיים, תרבותיים ומקצועיים ברורים.",
+    "הפוך: הכותב אומר שאין ראיה לנזק."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "extreme",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "unfounded",
+     "חסר בסיס"
+    ],
+    [
+     "settled",
+     "מוכרע, סגור"
+    ]
+   ]
+  },
+  {
+   "id": "rc-08-q5",
+   "passageId": "rc-08",
+   "subtype": "title",
+   "difficulty": 2,
+   "question": "The passage is mainly concerned with",
+   "options": [
+    "changing scientific views on whether bilingualism improves mental abilities",
+    "the dangers of raising children with two languages",
+    "how bilingualism delays the symptoms of dementia",
+    "the history of language education in the twentieth century"
+   ],
+   "answer": 0,
+   "explanations": [
+    "הקטע עוקב אחרי השינוי: חשש (פסקה 1) ← טענת יתרון (פסקה 1-2) ← ספק (פסקה 3) ← שאלה פתוחה (פסקה 4). זה הרעיון המרכזי.",
+    "הסכנות היו החשש הישן, שהכותב מגדיר כחסר בסיס.",
+    "דמנציה מוזכרת במשפט אחד בפסקה 2. צר מדי.",
+    "חינוך לשוני במאה ה-20 מוזכר רק כרקע בפסקה 1. גם רחב מדי וגם לא עיקר הקטע."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "too_narrow",
+    "too_broad"
+   ],
+   "kw": [
+    [
+     "intuitive",
+     "אינטואיטיבי"
+    ],
+    [
+     "suppress",
+     "לדכא, לעצור"
+    ]
+   ]
+  }
+ ]
+}

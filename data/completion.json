@@ -1,0 +1,2208 @@
+{
+ "questions": [
+  {
+   "id": "sc-001",
+   "subtype": "contrast",
+   "difficulty": 2,
+   "question": "Although the theory was initially ______ by most scientists, it is now widely accepted.",
+   "options": [
+    "embraced",
+    "dismissed",
+    "proven",
+    "published"
+   ],
+   "answer": 1,
+   "explanations": [
+    "embraced = אומצה בחום. אז אין ניגוד: גם בהתחלה וגם היום מקבלים אותה.",
+    "סימן: Although = ניגוד בין \"בהתחלה\" ל\"היום מקובלת\". ניבוי: בהתחלה דחו אותה. dismissed = נדחתה, בוטלה.",
+    "proven = הוכחה. תיאוריה שהוכחה ואחר כך התקבלה – זה לא ניגוד, זו תוצאה.",
+    "published = פורסמה. אין ניגוד בין פרסום לבין קבלה, ולכן Although לא מתאים."
+   ],
+   "traps": [
+    "wrong_logic",
+    null,
+    "wrong_logic",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "dismiss",
+     "לדחות, לבטל"
+    ],
+    [
+     "embrace",
+     "לאמץ, לחבק"
+    ],
+    [
+     "initially",
+     "בתחילה"
+    ]
+   ]
+  },
+  {
+   "id": "sc-002",
+   "subtype": "cause",
+   "difficulty": 3,
+   "question": "Because the evidence against him was largely ______, the jury found it difficult to reach a verdict.",
+   "options": [
+    "conclusive",
+    "overwhelming",
+    "accurate",
+    "ambiguous"
+   ],
+   "answer": 3,
+   "explanations": [
+    "conclusive = חד-משמעי, מכריע. ראיות כאלה היו מקלות על ההכרעה. הפוך.",
+    "overwhelming = מכריע, מוחץ. ראיות כאלה מקלות על ההחלטה – לא מקשות.",
+    "accurate = מדויק. ראיות מדויקות לא מסבירות למה היה קשה להחליט.",
+    "סימן: Because = סיבה. התוצאה: היה קשה להגיע להכרעה. ניבוי: הראיות לא היו חד-משמעיות. ambiguous = דו-משמעי."
+   ],
+   "traps": [
+    "opposite",
+    "opposite",
+    "wrong_meaning",
+    null
+   ],
+   "kw": [
+    [
+     "ambiguous",
+     "דו-משמעי"
+    ],
+    [
+     "conclusive",
+     "חד-משמעי, מכריע"
+    ],
+    [
+     "verdict",
+     "פסק דין, הכרעה"
+    ]
+   ]
+  },
+  {
+   "id": "sc-003",
+   "subtype": "addition",
+   "difficulty": 2,
+   "question": "The new manager was not only competent but also ______, always willing to listen to her employees' concerns.",
+   "options": [
+    "punctual",
+    "arrogant",
+    "approachable",
+    "indifferent"
+   ],
+   "answer": 2,
+   "explanations": [
+    "punctual = דייקנית בזמנים. חיובי, אבל לא מתאים להגדרה שאחרי הפסיק (הקשבה).",
+    "arrogant = יהירה. שלילי, ולא מתיישב עם \"תמיד מוכנה להקשיב\".",
+    "סימן: not only… but also = הוספה באותו כיוון (חיובי). ההגדרה אחרי הפסיק: תמיד מוכנה להקשיב. approachable = נגישה, שקל לפנות אליה.",
+    "indifferent = אדישה. הפוך מ\"מוכנה להקשיב לדאגות\"."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "opposite",
+    null,
+    "opposite"
+   ],
+   "kw": [
+    [
+     "competent",
+     "מוכשר, בעל יכולת"
+    ],
+    [
+     "approachable",
+     "נגיש, ידידותי"
+    ],
+    [
+     "concern",
+     "דאגה, עניין"
+    ]
+   ]
+  },
+  {
+   "id": "sc-004",
+   "subtype": "context",
+   "difficulty": 3,
+   "question": "The ______ of the region makes it difficult for most plants to survive there; in some years, it does not rain at all.",
+   "options": [
+    "aridity",
+    "fertility",
+    "altitude",
+    "humidity"
+   ],
+   "answer": 0,
+   "explanations": [
+    "ההגדרה אחרי הנקודה-פסיק: בחלק מהשנים לא יורד גשם בכלל. ניבוי: יובש. aridity = צחיחות, יובש.",
+    "fertility = פוריות. פוריות עוזרת לצמחים – הפוך.",
+    "altitude = גובה. גובה יכול להקשות על צמחים, אבל לא קשור להסבר על היעדר גשם.",
+    "humidity = לחות. הפוך מ\"לא יורד גשם\"."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "wrong_meaning",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "arid",
+     "צחיח, יבש"
+    ],
+    [
+     "fertile",
+     "פורה"
+    ],
+    [
+     "humid",
+     "לח"
+    ]
+   ]
+  },
+  {
+   "id": "sc-005",
+   "subtype": "contrast",
+   "difficulty": 2,
+   "question": "Despite their ______ appearance, these large spiders are harmless to humans.",
+   "options": [
+    "attractive",
+    "menacing",
+    "delicate",
+    "ordinary"
+   ],
+   "answer": 1,
+   "explanations": [
+    "attractive = מושך. אין ניגוד בין מראה מושך לבין \"לא מזיק\".",
+    "סימן: Despite = ניגוד. הם לא מזיקים, אז המראה שלהם צריך לרמז על ההפך. menacing = מאיים.",
+    "delicate = עדין. מראה עדין ולא מזיק – אין ניגוד.",
+    "ordinary = רגיל. אין ניגוד בין מראה רגיל לבין חוסר מזיקות."
+   ],
+   "traps": [
+    "wrong_logic",
+    null,
+    "wrong_logic",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "menacing",
+     "מאיים"
+    ],
+    [
+     "harmless",
+     "לא מזיק"
+    ]
+   ]
+  },
+  {
+   "id": "sc-006",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "The company's profits ______ after it lost its largest customer, forcing it to lay off hundreds of workers.",
+   "options": [
+    "doubled",
+    "stabilized",
+    "soared",
+    "plummeted"
+   ],
+   "answer": 3,
+   "explanations": [
+    "doubled = הוכפלו. הפוך מהתוצאה.",
+    "stabilized = התייצבו. לא מסביר את הצורך לפטר מאות עובדים.",
+    "soared = זינקו. הפוך – זה לא היה מוביל לפיטורים.",
+    "סיבה ותוצאה: איבדה את הלקוח הגדול → הרווחים... → נאלצה לפטר מאות. ניבוי: ירדו בחדות. plummeted = צנחו."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_logic",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "plummet",
+     "לצנוח"
+    ],
+    [
+     "soar",
+     "להמריא, לזנק"
+    ],
+    [
+     "lay off",
+     "לפטר"
+    ]
+   ]
+  },
+  {
+   "id": "sc-007",
+   "subtype": "contrast",
+   "difficulty": 4,
+   "question": "Whereas her first novel was praised for its originality, her second was criticized as ______.",
+   "options": [
+    "lengthy",
+    "innovative",
+    "derivative",
+    "profound"
+   ],
+   "answer": 2,
+   "explanations": [
+    "lengthy = ארוך מדי. ביקורת, אבל לא ההפך של מקוריות – הניגוד ל-originality לא נשמר.",
+    "innovative = חדשני. זה שבח שדומה למקוריות – לא ניגוד ולא ביקורת.",
+    "סימן: Whereas = ניגוד. הראשון זכה לשבחים על מקוריות, השני ספג ביקורת על ההפך. derivative = לא מקורי, נגזר מיצירות אחרות.",
+    "profound = עמוק. מחמאה, לא ביקורת."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "wrong_logic",
+    null,
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "derivative",
+     "לא מקורי, חיקוי"
+    ],
+    [
+     "originality",
+     "מקוריות"
+    ],
+    [
+     "profound",
+     "עמוק"
+    ]
+   ]
+  },
+  {
+   "id": "sc-008",
+   "subtype": "context",
+   "difficulty": 2,
+   "question": "Scientists remain ______ about the drug's long-term effects; they say much more research is needed before any conclusions can be drawn.",
+   "options": [
+    "uncertain",
+    "indifferent",
+    "enthusiastic",
+    "adamant"
+   ],
+   "answer": 0,
+   "explanations": [
+    "ההסבר אחרי הנקודה-פסיק: צריך עוד מחקר לפני שאפשר להסיק מסקנות. כלומר המדענים לא בטוחים. uncertain.",
+    "indifferent = אדיש. מדענים שדורשים עוד מחקר אינם אדישים.",
+    "enthusiastic = נלהב. מניח שכבר יש מסקנה חיובית – סותר את החלק השני.",
+    "adamant = נחרץ, עומד על דעתו. הפוך מ\"אי אפשר עדיין להסיק מסקנות\"."
+   ],
+   "traps": [
+    null,
+    "wrong_meaning",
+    "wrong_meaning",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "adamant",
+     "נחרץ, עקשן"
+    ],
+    [
+     "draw conclusions",
+     "להסיק מסקנות"
+    ]
+   ]
+  },
+  {
+   "id": "sc-009",
+   "subtype": "cause",
+   "difficulty": 3,
+   "question": "Since the old bridge had become ______, the city closed it to traffic until repairs could be made.",
+   "options": [
+    "durable",
+    "picturesque",
+    "congested",
+    "hazardous"
+   ],
+   "answer": 3,
+   "explanations": [
+    "durable = עמיד. הפוך – גשר עמיד לא צריך תיקון.",
+    "picturesque = ציורי, יפה. לא סיבה לסגירה ולתיקון.",
+    "congested = עמוס (תנועה). עומס לא מצריך תיקונים.",
+    "סימן: Since = מכיוון ש. התוצאה: סגרו את הגשר עד לתיקון. ניבוי: הגשר נעשה מסוכן. hazardous = מסוכן."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_meaning",
+    "wrong_logic",
+    null
+   ],
+   "kw": [
+    [
+     "hazardous",
+     "מסוכן"
+    ],
+    [
+     "congested",
+     "עמוס, פקוק"
+    ],
+    [
+     "durable",
+     "עמיד"
+    ]
+   ]
+  },
+  {
+   "id": "sc-010",
+   "subtype": "addition",
+   "difficulty": 3,
+   "question": "The proposal is extremely expensive; moreover, it is ______, since no one has shown that it would actually work.",
+   "options": [
+    "unproven",
+    "affordable",
+    "urgent",
+    "popular"
+   ],
+   "answer": 0,
+   "explanations": [
+    "סימן: moreover = יתרה מזאת, מוסיף חיסרון נוסף. ההסבר: אף אחד לא הראה שזה עובד. unproven = לא מוכח.",
+    "affordable = במחיר סביר. סותר את \"יקר מאוד\", ו-moreover דורש חיסרון נוסף.",
+    "urgent = דחוף. לא מתאים להסבר שאחרי since.",
+    "popular = פופולרי. לא חיסרון, ולא מתאים להסבר (\"לא הוכח שזה עובד\")."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "wrong_meaning",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "moreover",
+     "יתרה מזאת"
+    ],
+    [
+     "proposal",
+     "הצעה"
+    ],
+    [
+     "unproven",
+     "לא מוכח"
+    ]
+   ]
+  },
+  {
+   "id": "sc-011",
+   "subtype": "contrast",
+   "difficulty": 2,
+   "question": "Rather than ______ the problem, the government chose to ignore it, hoping it would disappear on its own.",
+   "options": [
+    "exaggerating",
+    "neglecting",
+    "addressing",
+    "inheriting"
+   ],
+   "answer": 2,
+   "explanations": [
+    "exaggerating = מגזימה. לא ההפך מהתעלמות במובן שהמשפט דורש (טיפול בבעיה).",
+    "neglecting = מזניחה. זה כמו ignore, ואז אין ניגוד: \"במקום להזניח – התעלמה\".",
+    "סימן: Rather than = במקום. הממשלה בחרה להתעלם במקום לעשות את ההפך – לטפל. addressing = מטפלת ב-, מתמודדת עם.",
+    "inheriting = יורשת. לא הגיוני בהקשר."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "wrong_logic",
+    null,
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "address (a problem)",
+     "לטפל בבעיה"
+    ],
+    [
+     "neglect",
+     "להזניח"
+    ]
+   ]
+  },
+  {
+   "id": "sc-012",
+   "subtype": "context",
+   "difficulty": 2,
+   "question": "The museum's collection is remarkably ______, ranging from ancient Egyptian pottery to contemporary video art.",
+   "options": [
+    "fragile",
+    "diverse",
+    "uniform",
+    "modest"
+   ],
+   "answer": 1,
+   "explanations": [
+    "fragile = שביר. אולי נכון לקדרות, אבל לא מתאים להגדרה של טווח.",
+    "ההגדרה: ranging from… to… = משתרע מ… ועד… – טווח רחב מאוד. diverse = מגוון.",
+    "uniform = אחיד. הפוך מטווח שמכיל גם קדרות עתיקה וגם וידאו-ארט.",
+    "modest = צנוע. לא מתאים ל-remarkably ולטווח הרחב."
+   ],
+   "traps": [
+    "wrong_meaning",
+    null,
+    "opposite",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "diverse",
+     "מגוון"
+    ],
+    [
+     "contemporary",
+     "עכשווי"
+    ],
+    [
+     "uniform",
+     "אחיד"
+    ]
+   ]
+  },
+  {
+   "id": "sc-013",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "The witness's account was considered ______ because it contradicted itself several times.",
+   "options": [
+    "credible",
+    "detailed",
+    "unreliable",
+    "consistent"
+   ],
+   "answer": 2,
+   "explanations": [
+    "credible = אמין. הפוך.",
+    "detailed = מפורט. סתירות לא הופכות עדות למפורטת.",
+    "סימן: because. העדות סתרה את עצמה כמה פעמים → לכן נחשבה לא אמינה. unreliable.",
+    "consistent = עקבי. הפוך מ\"סתרה את עצמה\"."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_meaning",
+    null,
+    "opposite"
+   ],
+   "kw": [
+    [
+     "contradict",
+     "לסתור"
+    ],
+    [
+     "credible",
+     "אמין"
+    ],
+    [
+     "account",
+     "תיאור, עדות"
+    ]
+   ]
+  },
+  {
+   "id": "sc-014",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "The experiment failed to produce the expected results; nevertheless, the researchers considered it ______, because it revealed a serious flaw in their method.",
+   "options": [
+    "worthwhile",
+    "pointless",
+    "flawless",
+    "premature"
+   ],
+   "answer": 0,
+   "explanations": [
+    "סימן: nevertheless = למרות זאת. הניסוי נכשל, ולמרות זאת נחשב… חיובי, כי חשף פגם. worthwhile = שווה את המאמץ.",
+    "pointless = חסר טעם. זה ממשיך את הכישלון – אין ניגוד, ולא מתאים ל-because.",
+    "flawless = ללא פגם. סותר: הניסוי נכשל וחשף פגם.",
+    "premature = מוקדם מדי. לא מתאים להסבר (חשף פגם בשיטה)."
+   ],
+   "traps": [
+    null,
+    "wrong_logic",
+    "opposite",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "nevertheless",
+     "למרות זאת"
+    ],
+    [
+     "flaw",
+     "פגם"
+    ],
+    [
+     "worthwhile",
+     "כדאי, שווה"
+    ]
+   ]
+  },
+  {
+   "id": "sc-015",
+   "subtype": "context",
+   "difficulty": 2,
+   "question": "Many birds ______ thousands of kilometers each autumn, traveling to warmer regions where food is plentiful.",
+   "options": [
+    "stagnate",
+    "migrate",
+    "emigrate",
+    "hibernate"
+   ],
+   "answer": 1,
+   "explanations": [
+    "stagnate = לקפוא על השמרים, לא להתקדם. לא מתאים.",
+    "ההגדרה: נוסעות לאזורים חמים יותר בכל סתיו. migrate = לנדוד (בעלי חיים, עונתי).",
+    "emigrate = להגר (אנשים, מעבר קבוע לארץ אחרת). מילה דומה בצורה, אבל לא מתאימה לנדידה עונתית של ציפורים.",
+    "hibernate = לשקוע בשנת חורף. ההפך מתנועה של אלפי קילומטרים."
+   ],
+   "traps": [
+    "wrong_meaning",
+    null,
+    "similar_form",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "migrate",
+     "לנדוד"
+    ],
+    [
+     "hibernate",
+     "לישון שנת חורף"
+    ],
+    [
+     "plentiful",
+     "בשפע"
+    ]
+   ]
+  },
+  {
+   "id": "sc-016",
+   "subtype": "contrast",
+   "difficulty": 4,
+   "question": "Although the two languages are closely ______, speakers of one can rarely understand the other.",
+   "options": [
+    "written",
+    "different",
+    "spoken",
+    "related"
+   ],
+   "answer": 3,
+   "explanations": [
+    "closely written לא אומרים באנגלית ואין משמעות מתאימה.",
+    "different = שונות. אז אין ניגוד: שונות ולכן לא מבינים – זו סיבה, לא ניגוד. וגם closely different לא אומרים באנגלית.",
+    "closely spoken לא אומרים באנגלית, ואין כאן ניגוד הגיוני.",
+    "סימן: Although = ניגוד. הדוברים כמעט לא מבינים זה את זה, אז החלק הראשון צריך לרמז שהם היו אמורים להבין. closely related = קרובות מאוד."
+   ],
+   "traps": [
+    "collocation",
+    "wrong_logic",
+    "collocation",
+    null
+   ],
+   "kw": [
+    [
+     "closely related",
+     "קרובים מאוד (במשפחה, בשפה)"
+    ],
+    [
+     "rarely",
+     "לעיתים רחוקות"
+    ]
+   ]
+  },
+  {
+   "id": "sc-017",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "Owing to a ______ of qualified teachers, many rural schools have been forced to combine classes.",
+   "options": [
+    "shortage",
+    "surplus",
+    "variety",
+    "reputation"
+   ],
+   "answer": 0,
+   "explanations": [
+    "סימן: Owing to = בגלל. התוצאה: נאלצו לאחד כיתות. ניבוי: חסרים מורים. shortage = מחסור.",
+    "surplus = עודף. הפוך – עודף מורים לא מכריח לאחד כיתות.",
+    "variety = מגוון. לא מסביר את הצורך לאחד כיתות.",
+    "reputation = מוניטין. a reputation of teachers לא הגיוני כאן."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "wrong_meaning",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "owing to",
+     "בגלל"
+    ],
+    [
+     "shortage",
+     "מחסור"
+    ],
+    [
+     "surplus",
+     "עודף"
+    ],
+    [
+     "rural",
+     "כפרי"
+    ]
+   ]
+  },
+  {
+   "id": "sc-018",
+   "subtype": "addition",
+   "difficulty": 3,
+   "question": "The results were not merely disappointing; indeed, they were ______.",
+   "options": [
+    "encouraging",
+    "adequate",
+    "predictable",
+    "disastrous"
+   ],
+   "answer": 3,
+   "explanations": [
+    "encouraging = מעודד. כיוון הפוך מ\"מאכזב\".",
+    "adequate = מספק, סביר. חלש יותר מ\"מאכזב\", ואילו indeed דורש משהו חזק יותר.",
+    "predictable = צפוי. לא מחזק את ה\"אכזבה\".",
+    "סימן: not merely X; indeed Y = לא רק X, אלא אפילו Y – חיזוק באותו כיוון, חזק יותר. מ\"מאכזב\" ל\"הרסני\". disastrous."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_logic",
+    "wrong_meaning",
+    null
+   ],
+   "kw": [
+    [
+     "merely",
+     "רק, גרידא"
+    ],
+    [
+     "indeed",
+     "אכן, ולמעשה אף"
+    ],
+    [
+     "adequate",
+     "מספק, הולם"
+    ]
+   ]
+  },
+  {
+   "id": "sc-019",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "The senator, usually ______, surprised everyone by delivering a speech that lasted less than two minutes.",
+   "options": [
+    "punctual",
+    "eloquent",
+    "verbose",
+    "concise"
+   ],
+   "answer": 2,
+   "explanations": [
+    "punctual = דייקנית. לא קשור לאורך הנאום.",
+    "eloquent = רהוט. אין ניגוד בין רהיטות לנאום קצר.",
+    "סימן: usually… surprised = ניגוד בין ההרגל להפתעה. הנאום היה קצר מאוד, אז בדרך כלל היא מדברת הרבה. verbose = רב-מלל, מאריך בדיבור.",
+    "concise = תמציתי. אז נאום קצר לא היה מפתיע."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "wrong_meaning",
+    null,
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "verbose",
+     "רב-מלל"
+    ],
+    [
+     "concise",
+     "תמציתי"
+    ],
+    [
+     "eloquent",
+     "רהוט"
+    ]
+   ]
+  },
+  {
+   "id": "sc-020",
+   "subtype": "cause",
+   "difficulty": 3,
+   "question": "The patient's symptoms were so ______ that doctors needed weeks of tests to identify the disease.",
+   "options": [
+    "severe",
+    "atypical",
+    "obvious",
+    "brief"
+   ],
+   "answer": 1,
+   "explanations": [
+    "severe = חמור. חומרה לא מסבירה קושי בזיהוי.",
+    "סימן: so… that = כל כך… עד ש. התוצאה: היו צריכים שבועות לזהות את המחלה. ניבוי: תסמינים לא רגילים. atypical = לא אופייני.",
+    "obvious = ברור. הפוך – תסמינים ברורים מקלים על זיהוי.",
+    "brief = קצר. לא מסביר את שבועות הבדיקות."
+   ],
+   "traps": [
+    "wrong_logic",
+    null,
+    "opposite",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "atypical",
+     "לא אופייני"
+    ],
+    [
+     "symptom",
+     "תסמין"
+    ],
+    [
+     "severe",
+     "חמור"
+    ]
+   ]
+  },
+  {
+   "id": "sc-021",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "The critic's review was surprisingly ______; although she had disliked the director's earlier films, she praised this one warmly.",
+   "options": [
+    "hostile",
+    "ambiguous",
+    "favorable",
+    "brief"
+   ],
+   "answer": 2,
+   "explanations": [
+    "hostile = עוין. סותר את praised warmly.",
+    "ambiguous = דו-משמעי. שבחים חמים אינם דו-משמעיים.",
+    "החלק השני מסביר: היא שיבחה בחום (praised warmly), והמילה surprisingly מסבירה את ההפתעה – הרי לא אהבה את הסרטים הקודמים. favorable = אוהד, חיובי.",
+    "brief = קצר. לא קשור להסבר (שבחים חמים)."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_meaning",
+    null,
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "favorable",
+     "אוהד, חיובי"
+    ],
+    [
+     "hostile",
+     "עוין"
+    ]
+   ]
+  },
+  {
+   "id": "sc-022",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "The species is considered ______, since only a few hundred individuals remain in the wild.",
+   "options": [
+    "endangered",
+    "domesticated",
+    "abundant",
+    "extinct"
+   ],
+   "answer": 0,
+   "explanations": [
+    "since = מכיוון ש. נותרו רק כמה מאות בטבע → בסכנת הכחדה: endangered.",
+    "domesticated = מבוית. לא קשור למספר הפרטים בטבע.",
+    "abundant = נפוץ, בשפע. הפוך.",
+    "extinct = נכחד. אבל עדיין נותרו כמה מאות – קיצוני מדי."
+   ],
+   "traps": [
+    null,
+    "wrong_meaning",
+    "opposite",
+    "extreme"
+   ],
+   "kw": [
+    [
+     "endangered",
+     "בסכנת הכחדה"
+    ],
+    [
+     "extinct",
+     "נכחד"
+    ],
+    [
+     "domesticated",
+     "מבוית"
+    ]
+   ]
+  },
+  {
+   "id": "sc-023",
+   "subtype": "addition",
+   "difficulty": 3,
+   "question": "The town's water supply is not only limited but also ______, containing high levels of harmful chemicals.",
+   "options": [
+    "abundant",
+    "purified",
+    "expensive",
+    "contaminated"
+   ],
+   "answer": 3,
+   "explanations": [
+    "abundant = בשפע. סותר את limited.",
+    "purified = מטוהר. הפוך מ\"מכיל כימיקלים מזיקים\".",
+    "expensive = יקר. חיסרון, אבל לא מתאים להגדרה (כימיקלים).",
+    "not only… but also = הוספה של עוד חיסרון. ההגדרה: מכיל כימיקלים מזיקים → מזוהם: contaminated."
+   ],
+   "traps": [
+    "wrong_logic",
+    "opposite",
+    "wrong_meaning",
+    null
+   ],
+   "kw": [
+    [
+     "contaminated",
+     "מזוהם"
+    ],
+    [
+     "purify",
+     "לטהר"
+    ]
+   ]
+  },
+  {
+   "id": "sc-024",
+   "subtype": "context",
+   "difficulty": 2,
+   "question": "The professor is known for her ______ approach to research; she checks every detail several times before publishing anything.",
+   "options": [
+    "careless",
+    "meticulous",
+    "impulsive",
+    "controversial"
+   ],
+   "answer": 1,
+   "explanations": [
+    "careless = רשלני. הפוך.",
+    "ההגדרה אחרי הנקודה-פסיק: בודקת כל פרט כמה פעמים → קפדנית: meticulous.",
+    "impulsive = פזיז. הפוך מבדיקה חוזרת.",
+    "controversial = שנוי במחלוקת. לא מתאים להגדרה."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "opposite",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "meticulous",
+     "קפדני"
+    ],
+    [
+     "impulsive",
+     "אימפולסיבי, פזיז"
+    ]
+   ]
+  },
+  {
+   "id": "sc-025",
+   "subtype": "contrast",
+   "difficulty": 4,
+   "question": "Although the evidence against him was entirely ______, the jury was nonetheless convinced of his guilt.",
+   "options": [
+    "circumstantial",
+    "overwhelming",
+    "compelling",
+    "conclusive"
+   ],
+   "answer": 0,
+   "explanations": [
+    "Although + nonetheless = ניגוד: הראיות היו חלשות, ובכל זאת השתכנעו. circumstantial = נסיבתי (עקיף, לא ישיר).",
+    "overwhelming = מכריע, מוחץ. שוב אין ניגוד.",
+    "compelling = משכנע. אין ניגוד בין ראיות משכנעות לבין שכנוע.",
+    "conclusive = מכריע. אם הראיות מכריעות, אין ניגוד בכך שהשתכנעו."
+   ],
+   "traps": [
+    null,
+    "wrong_logic",
+    "wrong_logic",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "circumstantial",
+     "נסיבתי"
+    ],
+    [
+     "compelling",
+     "משכנע"
+    ],
+    [
+     "nonetheless",
+     "בכל זאת"
+    ]
+   ]
+  },
+  {
+   "id": "sc-026",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "Because the instructions were so ______, most users were able to assemble the furniture without any help.",
+   "options": [
+    "convoluted",
+    "lengthy",
+    "straightforward",
+    "outdated"
+   ],
+   "answer": 2,
+   "explanations": [
+    "convoluted = מסובך, מפותל. הפוך.",
+    "lengthy = ארוך. אורך לא מסביר את הקלות.",
+    "Because: התוצאה – הרכיבו בלי עזרה → ההוראות היו פשוטות. straightforward = פשוט, ישיר.",
+    "outdated = מיושן. לא מסביר הצלחה."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_meaning",
+    null,
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "straightforward",
+     "פשוט, ישיר"
+    ],
+    [
+     "convoluted",
+     "מסובך"
+    ],
+    [
+     "assemble",
+     "להרכיב"
+    ]
+   ]
+  },
+  {
+   "id": "sc-027",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "The medication is highly effective, yet its ______ side effects have led many patients to stop taking it.",
+   "options": [
+    "beneficial",
+    "unpleasant",
+    "rare",
+    "negligible"
+   ],
+   "answer": 1,
+   "explanations": [
+    "beneficial = מועיל. הפוך – לא מפסיקים בגלל תופעה מועילה.",
+    "yet = ניגוד: יעילה, אבל תופעות הלוואי גרמו לרבים להפסיק → הן לא נעימות: unpleasant.",
+    "rare = נדיר. אם התופעות נדירות, הן לא היו גורמות ל\"רבים\" להפסיק.",
+    "negligible = זניח. תופעות זניחות לא היו גורמות לרבים להפסיק."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "wrong_logic",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "negligible",
+     "זניח"
+    ],
+    [
+     "side effect",
+     "תופעת לוואי"
+    ]
+   ]
+  },
+  {
+   "id": "sc-028",
+   "subtype": "context",
+   "difficulty": 2,
+   "question": "The two scientists ______ on the project for years, sharing data and writing several papers together.",
+   "options": [
+    "commented",
+    "speculated",
+    "competed",
+    "collaborated"
+   ],
+   "answer": 3,
+   "explanations": [
+    "commented = העירו. לא מתאים ל\"חלקו נתונים וכתבו יחד\".",
+    "speculated = שיערו. לא מתאים.",
+    "competed = התחרו. הפוך מ\"כתבו יחד\".",
+    "ההגדרה: חלקו נתונים וכתבו מאמרים יחד → שיתפו פעולה: collaborated."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "wrong_meaning",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "collaborate",
+     "לשתף פעולה"
+    ],
+    [
+     "speculate",
+     "לשער, להשתעשע בהשערות"
+    ]
+   ]
+  },
+  {
+   "id": "sc-029",
+   "subtype": "cause",
+   "difficulty": 3,
+   "question": "The bridge was designed to ______ strong earthquakes; therefore, it suffered almost no damage in last year's disaster.",
+   "options": [
+    "predict",
+    "withstand",
+    "attract",
+    "trigger"
+   ],
+   "answer": 1,
+   "explanations": [
+    "predict = לחזות. גשר לא חוזה רעידות, וחיזוי לא מסביר שלא נפגע.",
+    "therefore = לכן. כמעט לא נפגע ברעידה → תוכנן לעמוד בה: withstand = לעמוד בפני.",
+    "attract = למשוך. לא הגיוני.",
+    "trigger = לעורר, לגרום. לא הגיוני."
+   ],
+   "traps": [
+    "wrong_meaning",
+    null,
+    "wrong_meaning",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "withstand",
+     "לעמוד בפני"
+    ],
+    [
+     "trigger",
+     "לעורר, להפעיל"
+    ]
+   ]
+  },
+  {
+   "id": "sc-030",
+   "subtype": "contrast",
+   "difficulty": 4,
+   "question": "Far from being ______, the new tax has actually reduced the government's income.",
+   "options": [
+    "temporary",
+    "unpopular",
+    "profitable",
+    "costly"
+   ],
+   "answer": 2,
+   "explanations": [
+    "temporary = זמני. לא קשור להכנסות.",
+    "unpopular = לא פופולרי. לא קשור להכנסות.",
+    "Far from being X = רחוק מלהיות X, בפועל ההפך. המס דווקא הקטין הכנסות → הוא רחוק מלהיות רווחי: profitable.",
+    "costly = יקר, מזיק. זה מתאים לתוצאה, ולכן far from (רחוק מ-) יוצר סתירה."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "wrong_meaning",
+    null,
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "far from",
+     "רחוק מ-, כלל לא"
+    ],
+    [
+     "profitable",
+     "רווחי"
+    ]
+   ]
+  },
+  {
+   "id": "sc-031",
+   "subtype": "addition",
+   "difficulty": 2,
+   "question": "The museum is hardly ever crowded; in fact, on most weekdays it is almost ______.",
+   "options": [
+    "noisy",
+    "renovated",
+    "packed",
+    "deserted"
+   ],
+   "answer": 3,
+   "explanations": [
+    "noisy = רועש. לא באותו כיוון של \"לא צפוף\".",
+    "renovated = משופץ. לא קשור.",
+    "packed = מלא, דחוס. הפוך.",
+    "in fact = ולמעשה אף – חיזוק באותו כיוון: כמעט אף פעם לא צפוף → אפילו כמעט ריק: deserted."
+   ],
+   "traps": [
+    "wrong_logic",
+    "wrong_meaning",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "deserted",
+     "נטוש, ריק"
+    ],
+    [
+     "packed",
+     "מלא, דחוס"
+    ]
+   ]
+  },
+  {
+   "id": "sc-032",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "Unlike his ______ brother, who spends money freely, Daniel saves almost everything he earns.",
+   "options": [
+    "extravagant",
+    "cautious",
+    "frugal",
+    "wealthy"
+   ],
+   "answer": 0,
+   "explanations": [
+    "Unlike = בניגוד ל. האח מוציא כסף בחופשיות (ההגדרה) → בזבזן: extravagant.",
+    "cautious = זהיר. הפוך מההגדרה.",
+    "frugal = חסכן. זה מתאר את דניאל, לא את האח – אין ניגוד.",
+    "wealthy = עשיר. לא מתאים להגדרה (מוציא בחופשיות)."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "wrong_logic",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "extravagant",
+     "בזבזני, ראוותני"
+    ],
+    [
+     "frugal",
+     "חסכן"
+    ]
+   ]
+  },
+  {
+   "id": "sc-033",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "The company's decision to ______ its oldest factory was driven by the high cost of repairs.",
+   "options": [
+    "expand",
+    "advertise",
+    "shut down",
+    "inspect"
+   ],
+   "answer": 2,
+   "explanations": [
+    "expand = להרחיב. הפוך – עלות גבוהה לא מעודדת הרחבה.",
+    "advertise = לפרסם. לא הגיוני.",
+    "was driven by = נבע מ-. עלות תיקונים גבוהה → החליטו לסגור: shut down.",
+    "inspect = לבדוק. עלות התיקון לא מסבירה החלטה לבדוק."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_meaning",
+    null,
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "shut down",
+     "לסגור (מפעל)"
+    ],
+    [
+     "be driven by",
+     "להיות מונע ע\"י"
+    ]
+   ]
+  },
+  {
+   "id": "sc-034",
+   "subtype": "contrast",
+   "difficulty": 4,
+   "question": "While some historians regard the treaty as a diplomatic triumph, others view it as a complete ______.",
+   "options": [
+    "fiasco",
+    "breakthrough",
+    "victory",
+    "milestone"
+   ],
+   "answer": 0,
+   "explanations": [
+    "While = ניגוד בין שתי הערכות. triumph = ניצחון → הצד השני: כישלון מוחלט. fiasco = כישלון מביש.",
+    "breakthrough = פריצת דרך – חיובי, אין ניגוד.",
+    "victory = ניצחון – זהה ל-triumph, אין ניגוד.",
+    "milestone = אבן דרך – חיובי, אין ניגוד."
+   ],
+   "traps": [
+    null,
+    "wrong_logic",
+    "wrong_logic",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "fiasco",
+     "כישלון חרוץ"
+    ],
+    [
+     "triumph",
+     "ניצחון"
+    ],
+    [
+     "treaty",
+     "הסכם"
+    ]
+   ]
+  },
+  {
+   "id": "sc-035",
+   "subtype": "cause",
+   "difficulty": 3,
+   "question": "Since the results could not be ______ by other laboratories, the scientific community remained doubtful.",
+   "options": [
+    "funded",
+    "patented",
+    "ignored",
+    "replicated"
+   ],
+   "answer": 3,
+   "explanations": [
+    "funded = מומנו. מעבדות אחרות לא \"מממנות תוצאות\".",
+    "patented = נרשמו כפטנט. לא מסביר ספקנות מדעית.",
+    "ignored = התעלמו. אם לא התעלמו – זה לא מסביר ספקנות. לא הגיוני.",
+    "Since = מכיוון ש. הקהילה נשארה ספקנית כי מעבדות אחרות לא הצליחו לשחזר את התוצאות: replicated."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "wrong_meaning",
+    "wrong_logic",
+    null
+   ],
+   "kw": [
+    [
+     "replicate",
+     "לשחזר (ניסוי)"
+    ],
+    [
+     "doubtful",
+     "מפקפק"
+    ]
+   ]
+  },
+  {
+   "id": "sc-036",
+   "subtype": "context",
+   "difficulty": 2,
+   "question": "The region's economy is largely ______: most residents earn their living by farming.",
+   "options": [
+    "digital",
+    "agricultural",
+    "industrial",
+    "urban"
+   ],
+   "answer": 1,
+   "explanations": [
+    "digital = דיגיטלי. לא מתאים.",
+    "נקודתיים = הגדרה. רוב התושבים מתפרנסים מחקלאות → agricultural.",
+    "industrial = תעשייתי. לא חקלאות.",
+    "urban = עירוני. הפוך מחקלאי."
+   ],
+   "traps": [
+    "wrong_meaning",
+    null,
+    "wrong_meaning",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "agricultural",
+     "חקלאי"
+    ],
+    [
+     "earn a living",
+     "להתפרנס"
+    ]
+   ]
+  },
+  {
+   "id": "sc-037",
+   "subtype": "contrast",
+   "difficulty": 2,
+   "question": "Despite the ______ weather forecast, thousands of people attended the outdoor festival.",
+   "options": [
+    "gloomy",
+    "local",
+    "sunny",
+    "accurate"
+   ],
+   "answer": 0,
+   "explanations": [
+    "Despite = למרות. אנשים הגיעו בכל זאת → התחזית הייתה רעה: gloomy = קודר.",
+    "local = מקומי. לא יוצר ניגוד.",
+    "sunny = שמשי. אין ניגוד – תחזית שמשית מעודדת הגעה.",
+    "accurate = מדויק. אין ניגוד בין תחזית מדויקת להגעה."
+   ],
+   "traps": [
+    null,
+    "wrong_meaning",
+    "wrong_logic",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "gloomy",
+     "קודר, עגום"
+    ],
+    [
+     "forecast",
+     "תחזית"
+    ]
+   ]
+  },
+  {
+   "id": "sc-038",
+   "subtype": "cause",
+   "difficulty": 3,
+   "question": "The negotiations reached a ______ when neither side was willing to make any further concessions.",
+   "options": [
+    "breakthrough",
+    "climax",
+    "settlement",
+    "deadlock"
+   ],
+   "answer": 3,
+   "explanations": [
+    "breakthrough = פריצת דרך. הפוך.",
+    "climax = שיא. לא מתאר מצב תקוע.",
+    "settlement = הסדר, הסכם. לא מגיעים להסכם כשאף צד לא מוותר.",
+    "אף צד לא מוכן לוותר → המשא ומתן נתקע: deadlock = מבוי סתום."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_meaning",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "deadlock",
+     "מבוי סתום"
+    ],
+    [
+     "concession",
+     "ויתור"
+    ],
+    [
+     "settlement",
+     "הסדר"
+    ]
+   ]
+  },
+  {
+   "id": "sc-039",
+   "subtype": "addition",
+   "difficulty": 2,
+   "question": "Regular exercise strengthens the heart and, ______, improves mood and sleep quality.",
+   "options": [
+    "otherwise",
+    "nevertheless",
+    "moreover",
+    "instead"
+   ],
+   "answer": 2,
+   "explanations": [
+    "otherwise = אחרת. לא הגיוני.",
+    "nevertheless = למרות זאת – מילת ניגוד, ואין ניגוד בין שני יתרונות.",
+    "שני יתרונות באותו כיוון → מילת הוספה: moreover = יתרה מזאת.",
+    "instead = במקום זאת. אבל שיפור מצב הרוח לא בא במקום חיזוק הלב – שניהם קורים."
+   ],
+   "traps": [
+    "wrong_logic",
+    "wrong_logic",
+    null,
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "moreover",
+     "יתרה מזאת"
+    ],
+    [
+     "consequently",
+     "כתוצאה מכך"
+    ]
+   ]
+  },
+  {
+   "id": "sc-040",
+   "subtype": "contrast",
+   "difficulty": 2,
+   "question": "The new phone has an impressive camera; ______, its battery life is disappointing.",
+   "options": [
+    "similarly",
+    "however",
+    "therefore",
+    "for instance"
+   ],
+   "answer": 1,
+   "explanations": [
+    "similarly = באופן דומה. אבל החלקים הפוכים, לא דומים.",
+    "מצלמה מרשימה מול סוללה מאכזבת = ניגוד → however.",
+    "therefore = לכן. הסוללה לא מאכזבת בגלל המצלמה.",
+    "for instance = לדוגמה. הסוללה אינה דוגמה למצלמה."
+   ],
+   "traps": [
+    "wrong_logic",
+    null,
+    "wrong_logic",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "impressive",
+     "מרשים"
+    ],
+    [
+     "disappointing",
+     "מאכזב"
+    ]
+   ]
+  },
+  {
+   "id": "sc-041",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "Many shops in the area have closed ______ the rise in online shopping.",
+   "options": [
+    "instead of",
+    "despite",
+    "owing to",
+    "in spite of"
+   ],
+   "answer": 2,
+   "explanations": [
+    "instead of = במקום. לא הגיוני.",
+    "despite = למרות. הקשר הוא סיבה, לא ניגוד.",
+    "העלייה בקניות אונליין היא הסיבה לסגירה → owing to = בגלל.",
+    "in spite of = למרות. שוב ניגוד במקום סיבה."
+   ],
+   "traps": [
+    "wrong_logic",
+    "wrong_logic",
+    null,
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "owing to",
+     "בגלל"
+    ],
+    [
+     "in spite of",
+     "למרות"
+    ]
+   ]
+  },
+  {
+   "id": "sc-042",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "______ he had studied hard for weeks, he failed the exam.",
+   "options": [
+    "Unless",
+    "Even though",
+    "Because",
+    "Despite"
+   ],
+   "answer": 1,
+   "explanations": [
+    "Unless = אלא אם כן. לא מתאים לעבר ולמשמעות.",
+    "למד קשה ובכל זאת נכשל = ניגוד, ואחרי החסר בא משפט מלא (he had studied) → Even though.",
+    "Because = כי. למד קשה ולכן נכשל – לא הגיוני.",
+    "Despite הוא ניגוד, אבל אחריו בא שם עצם או ing ולא משפט מלא (Despite having studied…)."
+   ],
+   "traps": [
+    "wrong_logic",
+    null,
+    "wrong_logic",
+    "grammar"
+   ],
+   "kw": [
+    [
+     "even though",
+     "אף על פי ש"
+    ]
+   ]
+  },
+  {
+   "id": "sc-043",
+   "subtype": "context",
+   "difficulty": 3,
+   "question": "The novel's plot is so ______ that readers often need to go back and reread earlier chapters to follow it.",
+   "options": [
+    "predictable",
+    "brief",
+    "engaging",
+    "convoluted"
+   ],
+   "answer": 3,
+   "explanations": [
+    "predictable = צפוי. עלילה צפויה קלה לעקוב אחריה – הפוך.",
+    "brief = קצר. לא מסביר קושי.",
+    "engaging = מרתק. לא מסביר את הצורך לקרוא שוב.",
+    "so… that: התוצאה – צריך לחזור ולקרוא שוב כדי לעקוב → העלילה מסובכת: convoluted."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_meaning",
+    "wrong_meaning",
+    null
+   ],
+   "kw": [
+    [
+     "convoluted",
+     "מסובך, מפותל"
+    ],
+    [
+     "predictable",
+     "צפוי"
+    ]
+   ]
+  },
+  {
+   "id": "sc-044",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "The athlete was ______ from the competition after tests revealed that she had used banned substances.",
+   "options": [
+    "disqualified",
+    "excused",
+    "rewarded",
+    "promoted"
+   ],
+   "answer": 0,
+   "explanations": [
+    "השתמשה בחומרים אסורים → נפסלה מהתחרות: disqualified.",
+    "excused = שוחררה (בהיתר). לא מבטא עונש.",
+    "rewarded = קיבלה פרס. הפוך.",
+    "promoted = קודמה. לא הגיוני."
+   ],
+   "traps": [
+    null,
+    "wrong_meaning",
+    "opposite",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "disqualify",
+     "לפסול"
+    ],
+    [
+     "banned",
+     "אסור"
+    ]
+   ]
+  },
+  {
+   "id": "sc-045",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "Although the plan seemed ______ on paper, it proved impossible to carry out in practice.",
+   "options": [
+    "expensive",
+    "confidential",
+    "feasible",
+    "impractical"
+   ],
+   "answer": 2,
+   "explanations": [
+    "expensive = יקר. לא יוצר את הניגוד \"אפשרי–בלתי אפשרי\".",
+    "confidential = חסוי. לא קשור.",
+    "Although = ניגוד בין התאוריה למעשה. במעשה – בלתי אפשרי → על הנייר נראה אפשרי: feasible.",
+    "impractical = לא מעשי. אין ניגוד."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "wrong_meaning",
+    null,
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "feasible",
+     "בר-ביצוע"
+    ],
+    [
+     "carry out",
+     "לבצע"
+    ]
+   ]
+  },
+  {
+   "id": "sc-046",
+   "subtype": "context",
+   "difficulty": 3,
+   "question": "The ______ of the disease in rural areas, where it affects nearly one in five adults, alarms health officials.",
+   "options": [
+    "absence",
+    "prevalence",
+    "cure",
+    "origin"
+   ],
+   "answer": 1,
+   "explanations": [
+    "absence = היעדר. הפוך.",
+    "ההגדרה: פוגעת בכמעט אחד מכל חמישה מבוגרים → מידת השכיחות: prevalence = שכיחות, תפוצה.",
+    "cure = תרופה. תרופה לא \"מבהילה\" פקידי בריאות.",
+    "origin = מקור. לא מתאים להגדרה (אחד מכל חמישה)."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "wrong_meaning",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "prevalence",
+     "שכיחות"
+    ],
+    [
+     "alarm",
+     "להבהיל, להדאיג"
+    ]
+   ]
+  },
+  {
+   "id": "sc-047",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "Due to a lack of ______ evidence, the case against the company was dismissed.",
+   "options": [
+    "false",
+    "irrelevant",
+    "misleading",
+    "sufficient"
+   ],
+   "answer": 3,
+   "explanations": [
+    "חוסר בראיות כוזבות לא היה סיבה לסגור תיק.",
+    "חוסר בראיות לא רלוונטיות לא היה סיבה לסגור תיק.",
+    "חוסר בראיות מטעות לא היה סיבה לסגור תיק.",
+    "Due to = בגלל. התיק נסגר בגלל היעדר ראיות מספיקות: sufficient."
+   ],
+   "traps": [
+    "wrong_logic",
+    "wrong_logic",
+    "wrong_logic",
+    null
+   ],
+   "kw": [
+    [
+     "sufficient",
+     "מספיק"
+    ],
+    [
+     "dismiss (a case)",
+     "לסגור, לדחות (תיק)"
+    ]
+   ]
+  },
+  {
+   "id": "sc-048",
+   "subtype": "addition",
+   "difficulty": 4,
+   "question": "The scheme was not just unsuccessful; it was ______ harmful, leaving many families worse off than before.",
+   "options": [
+    "downright",
+    "slightly",
+    "hardly",
+    "occasionally"
+   ],
+   "answer": 0,
+   "explanations": [
+    "not just X; it was Y = חיזוק: לא רק לא הצליחה – אלא ממש מזיקה. downright = לגמרי, ממש.",
+    "slightly = מעט. מחליש, בזמן שהמבנה דורש חיזוק.",
+    "hardly = בקושי, כמעט לא. הפוך, וסותר את worse off.",
+    "occasionally = לפעמים. מחליש, לא מחזק."
+   ],
+   "traps": [
+    null,
+    "wrong_logic",
+    "opposite",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "downright",
+     "ממש, לגמרי"
+    ],
+    [
+     "worse off",
+     "במצב גרוע יותר"
+    ]
+   ]
+  },
+  {
+   "id": "sc-049",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "Contrary to popular belief, bats are not blind; in fact, many species have ______ eyesight.",
+   "options": [
+    "acute",
+    "artificial",
+    "impaired",
+    "limited"
+   ],
+   "answer": 0,
+   "explanations": [
+    "Contrary to + in fact = ההפך מהאמונה: לא עיוורים, אלא אפילו ראייה חדה: acute.",
+    "artificial = מלאכותית. לא הגיוני.",
+    "impaired = פגומה. ממשיך את האמונה המוטעית – הפוך.",
+    "limited = מוגבלת. לא מחזק את \"לא עיוורים\" עם in fact."
+   ],
+   "traps": [
+    null,
+    "wrong_meaning",
+    "opposite",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "acute",
+     "חד; חריף"
+    ],
+    [
+     "impaired",
+     "פגום, לקוי"
+    ],
+    [
+     "contrary to",
+     "בניגוד ל-"
+    ]
+   ]
+  },
+  {
+   "id": "sc-050",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "The company's ______ policies, which allow employees to choose their own working hours, have attracted many talented workers.",
+   "options": [
+    "outdated",
+    "rigid",
+    "flexible",
+    "secretive"
+   ],
+   "answer": 2,
+   "explanations": [
+    "outdated = מיושן. לא מתאים להגדרה ולמשיכת עובדים.",
+    "rigid = נוקשה. הפוך.",
+    "ההגדרה: מאפשרות לבחור שעות → גמישות: flexible.",
+    "secretive = חשאי. לא מתאים."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "opposite",
+    null,
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "rigid",
+     "נוקשה"
+    ],
+    [
+     "flexible",
+     "גמיש"
+    ]
+   ]
+  },
+  {
+   "id": "sc-051",
+   "subtype": "context",
+   "difficulty": 2,
+   "question": "The documents were ______; only a handful of senior officials were permitted to read them.",
+   "options": [
+    "lengthy",
+    "illegible",
+    "public",
+    "confidential"
+   ],
+   "answer": 3,
+   "explanations": [
+    "lengthy = ארוכים. לא מסביר הגבלת הרשאה.",
+    "illegible = לא קריאים (כתב). לא מסביר הגבלת הרשאה.",
+    "public = ציבוריים. הפוך.",
+    "ההגדרה: רק קומץ בכירים הורשו לקרוא → חסויים: confidential."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "similar_form",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "confidential",
+     "חסוי"
+    ],
+    [
+     "illegible",
+     "לא קריא"
+    ],
+    [
+     "a handful of",
+     "קומץ"
+    ]
+   ]
+  },
+  {
+   "id": "sc-052",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "Whereas the first experiment yielded ______ results, the second produced clear and consistent data.",
+   "options": [
+    "reliable",
+    "inconclusive",
+    "consistent",
+    "impressive"
+   ],
+   "answer": 1,
+   "explanations": [
+    "reliable = אמין. אין ניגוד לנתונים ברורים.",
+    "Whereas = ניגוד. השני – ברור ועקבי → הראשון – לא חד-משמעי: inconclusive.",
+    "consistent = עקבי – זהה לחלק השני, אין ניגוד.",
+    "impressive = מרשים. אין ניגוד."
+   ],
+   "traps": [
+    "wrong_logic",
+    null,
+    "wrong_logic",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "yield",
+     "להניב"
+    ],
+    [
+     "inconclusive",
+     "לא חד-משמעי, לא מכריע"
+    ]
+   ]
+  },
+  {
+   "id": "sc-053",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "The forest fire spread ______ because of the strong winds and dry conditions.",
+   "options": [
+    "gradually",
+    "rarely",
+    "rapidly",
+    "harmlessly"
+   ],
+   "answer": 2,
+   "explanations": [
+    "gradually = בהדרגה. הפוך ממה שרוחות חזקות גורמות.",
+    "rarely = לעיתים רחוקות. לא מתאר אופן התפשטות.",
+    "רוחות חזקות ויובש → התפשטות מהירה: rapidly.",
+    "harmlessly = בלי נזק. לא הגיוני לשריפת יער."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_meaning",
+    null,
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "rapidly",
+     "במהירות"
+    ],
+    [
+     "gradually",
+     "בהדרגה"
+    ]
+   ]
+  },
+  {
+   "id": "sc-054",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "The new law aims to ______ rather than punish young offenders.",
+   "options": [
+    "rehabilitate",
+    "prosecute",
+    "imprison",
+    "condemn"
+   ],
+   "answer": 0,
+   "explanations": [
+    "rather than = במקום. ההפך מלהעניש → לשקם: rehabilitate.",
+    "prosecute = להעמיד לדין. בכיוון של ענישה – אין ניגוד.",
+    "imprison = לכלוא. זה סוג של עונש – אין ניגוד.",
+    "condemn = לגנות, לגזור דין. בכיוון של ענישה."
+   ],
+   "traps": [
+    null,
+    "wrong_logic",
+    "wrong_logic",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "rehabilitate",
+     "לשקם"
+    ],
+    [
+     "offender",
+     "עבריין"
+    ],
+    [
+     "prosecute",
+     "להעמיד לדין"
+    ]
+   ]
+  },
+  {
+   "id": "sc-055",
+   "subtype": "cause",
+   "difficulty": 3,
+   "question": "The speaker's ______ remarks offended many people in the audience.",
+   "options": [
+    "diplomatic",
+    "tactless",
+    "concise",
+    "inaudible"
+   ],
+   "answer": 1,
+   "explanations": [
+    "diplomatic = דיפלומטי, זהיר. הפוך.",
+    "ההערות פגעו באנשים → חסרות טקט: tactless.",
+    "concise = תמציתי. תמציתיות לא פוגעת.",
+    "inaudible = לא נשמע. אם לא שמעו – לא נפגעו."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "wrong_meaning",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "tactless",
+     "חסר טקט"
+    ],
+    [
+     "inaudible",
+     "לא נשמע"
+    ],
+    [
+     "offend",
+     "לפגוע, להעליב"
+    ]
+   ]
+  },
+  {
+   "id": "sc-056",
+   "subtype": "addition",
+   "difficulty": 2,
+   "question": "The hotel was conveniently located and, what's more, surprisingly ______: we paid half of what we had expected.",
+   "options": [
+    "crowded",
+    "luxurious",
+    "overpriced",
+    "inexpensive"
+   ],
+   "answer": 3,
+   "explanations": [
+    "crowded = צפוף. חיסרון, ולא מתאים.",
+    "luxurious = מפואר. יתרון, אבל לא מתאים להגדרה (מחיר).",
+    "overpriced = יקר מדי. הפוך מההגדרה.",
+    "what's more = יתרה מזאת (עוד יתרון). ההגדרה: שילמנו חצי ממה שציפינו → זול: inexpensive."
+   ],
+   "traps": [
+    "wrong_logic",
+    "wrong_meaning",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "what's more",
+     "יתרה מזאת"
+    ],
+    [
+     "overpriced",
+     "יקר מדי"
+    ]
+   ]
+  },
+  {
+   "id": "sc-057",
+   "subtype": "cause",
+   "difficulty": 2,
+   "question": "Because the area is prone to ______, all new buildings must be designed to resist strong ground movement.",
+   "options": [
+    "earthquakes",
+    "floods",
+    "heat waves",
+    "droughts"
+   ],
+   "answer": 0,
+   "explanations": [
+    "prone to = נוטה ל-. הבניינים צריכים לעמוד בתנועת קרקע חזקה → רעידות אדמה.",
+    "floods = שיטפונות. גם הם אסון, אבל לא \"תנועת קרקע חזקה\".",
+    "heat waves = גלי חום. לא קשורים לתנועת קרקע.",
+    "droughts = בצורות. לא גורמות לתנועת קרקע."
+   ],
+   "traps": [
+    null,
+    "wrong_meaning",
+    "wrong_meaning",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "prone to",
+     "נוטה ל-, חשוף ל-"
+    ],
+    [
+     "resist",
+     "לעמוד בפני, להתנגד"
+    ]
+   ]
+  },
+  {
+   "id": "sc-058",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "question": "The politician's speech was full of grand promises, but it was ______ on concrete details.",
+   "options": [
+    "insistent",
+    "vague",
+    "generous",
+    "specific"
+   ],
+   "answer": 1,
+   "explanations": [
+    "insistent = מתעקש. אז דווקא היו פרטים – אין ניגוד.",
+    "but = ניגוד: הרבה הבטחות, אבל מעט פרטים מוחשיים → מעורפל: vague.",
+    "generous = נדיב. נדיב בפרטים = הרבה פרטים, אין ניגוד.",
+    "specific = ספציפי. הפוך – אין ניגוד."
+   ],
+   "traps": [
+    "wrong_logic",
+    null,
+    "wrong_logic",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "vague",
+     "מעורפל"
+    ],
+    [
+     "concrete",
+     "מוחשי, קונקרטי"
+    ]
+   ]
+  },
+  {
+   "id": "sc-059",
+   "subtype": "context",
+   "difficulty": 2,
+   "question": "Many ancient manuscripts are so ______ that they can only be handled by experts wearing protective gloves.",
+   "options": [
+    "durable",
+    "popular",
+    "recent",
+    "fragile"
+   ],
+   "answer": 3,
+   "explanations": [
+    "durable = עמיד. הפוך.",
+    "popular = פופולרי. לא מסביר זהירות.",
+    "recent = חדש. סותר ancient (עתיק).",
+    "so… that: רק מומחים עם כפפות יכולים לגעת בהם → שבירים: fragile."
+   ],
+   "traps": [
+    "opposite",
+    "wrong_meaning",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "fragile",
+     "שביר"
+    ],
+    [
+     "manuscript",
+     "כתב יד"
+    ]
+   ]
+  },
+  {
+   "id": "sc-060",
+   "subtype": "cause",
+   "difficulty": 3,
+   "question": "The factory failed to meet safety standards; consequently, it was ______ to pay a large fine.",
+   "options": [
+    "reluctant",
+    "forbidden",
+    "compelled",
+    "entitled"
+   ],
+   "answer": 2,
+   "explanations": [
+    "reluctant = לא רצה. אולי נכון רגשית, אבל לא תוצאה של הפרת תקנים.",
+    "forbidden = נאסר עליו. הפוך – לא אוסרים לשלם קנס.",
+    "consequently = כתוצאה מכך. לא עמד בתקנים → חויב לשלם קנס: compelled = נאלץ, חויב.",
+    "entitled = זכאי. אין זכאות לשלם קנס."
+   ],
+   "traps": [
+    "wrong_meaning",
+    "opposite",
+    null,
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "compel",
+     "לאלץ"
+    ],
+    [
+     "entitled",
+     "זכאי"
+    ],
+    [
+     "fine",
+     "קנס"
+    ]
+   ]
+  }
+ ]
+}

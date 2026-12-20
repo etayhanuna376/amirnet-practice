@@ -1,0 +1,1766 @@
+{
+ "questions": [
+  {
+   "id": "rs-001",
+   "subtype": "contrast",
+   "difficulty": 2,
+   "sentence": "Despite having little formal training, the young architect designed one of the city's most admired buildings.",
+   "options": [
+    "Although she had received hardly any formal education in the field, the young architect created a building that is greatly admired in the city.",
+    "The young architect received extensive formal training before designing one of the city's most admired buildings.",
+    "The city's most admired architect designed a building even though she had little training.",
+    "Because she had little formal training, the young architect designed one of the city's most admired buildings."
+   ],
+   "answer": 0,
+   "explanations": [
+    "שלד: ניגוד (Despite) – מעט הכשרה, ובכל זאת בניין מוערך מאוד. Although שומר על הניגוד, hardly any = little.",
+    "extensive = נרחבת – ההפך מ-little. שינוי כמות.",
+    "במקור הבניין הוא המוערך ביותר, וכאן הארכיטקטית היא המוערכת ביותר. החלפת תפקידים.",
+    "Because הופך את הניגוד לסיבה: כאילו בגלל שלא הוכשרה – הצליחה. אותן מילים, היגיון אחר."
+   ],
+   "traps": [
+    null,
+    "quantifier",
+    "roles",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "formal training",
+     "הכשרה פורמלית"
+    ],
+    [
+     "admired",
+     "מוערך"
+    ]
+   ]
+  },
+  {
+   "id": "rs-002",
+   "subtype": "cause",
+   "difficulty": 2,
+   "sentence": "The museum was forced to close early because of a sudden power failure.",
+   "options": [
+    "Although there was a sudden power failure, the museum closed early.",
+    "A sudden loss of electricity made it necessary for the museum to close early.",
+    "The museum's early closing caused a sudden power failure.",
+    "The museum decided to close early in order to prevent a power failure."
+   ],
+   "answer": 1,
+   "explanations": [
+    "Although יוצר ניגוד במקום סיבה – אותן מילים, היגיון אחר.",
+    "שלד: סיבה (הפסקת חשמל) → תוצאה (נאלצו לסגור מוקדם). power failure = loss of electricity; was forced = made it necessary.",
+    "היפוך: כאן הסגירה גרמה להפסקת החשמל.",
+    "במקור ההפסקה כבר קרתה וגרמה לסגירה. כאן הסגירה נועדה למנוע אותה – מטרה במקום סיבה."
+   ],
+   "traps": [
+    "wrong_logic",
+    null,
+    "reversed_cause",
+    "distortion"
+   ],
+   "kw": [
+    [
+     "power failure",
+     "הפסקת חשמל"
+    ],
+    [
+     "be forced to",
+     "להיאלץ"
+    ]
+   ]
+  },
+  {
+   "id": "rs-003",
+   "subtype": "condition",
+   "difficulty": 3,
+   "sentence": "Unless the company reduces its costs, it will not survive the coming year.",
+   "options": [
+    "The company reduced its costs, and so it survived the year.",
+    "Even if the company reduces its costs, it will not survive the coming year.",
+    "The company will survive the coming year only if it cuts its costs.",
+    "If the company reduces its costs, it will not survive the coming year."
+   ],
+   "answer": 2,
+   "explanations": [
+    "המקור מדבר על תנאי בעתיד. כאן זו עובדה בעבר – גם שינוי זמן וגם תנאי שהפך לעובדה.",
+    "Even if = גם אם. לפי זה הקיצוץ לא יעזור בכלל – סותר את המקור, שלפיו הקיצוץ הכרחי להישרדות.",
+    "Unless = if not: אם לא תקצץ – לא תשרוד. כלומר שרידות אפשרית רק בתנאי של קיצוץ: only if.",
+    "ה-not במקום הלא נכון: כאן הקיצוץ עצמו מוביל לכישלון. היפוך שלילה."
+   ],
+   "traps": [
+    "time_change",
+    "condition",
+    null,
+    "negation"
+   ],
+   "kw": [
+    [
+     "unless",
+     "אלא אם כן"
+    ],
+    [
+     "reduce",
+     "להפחית"
+    ],
+    [
+     "survive",
+     "לשרוד"
+    ]
+   ]
+  },
+  {
+   "id": "rs-004",
+   "subtype": "degree",
+   "difficulty": 3,
+   "sentence": "Few of the students who took the course found it useful.",
+   "options": [
+    "None of the students who took the course found it useful.",
+    "Many of the students who took the course found it useful.",
+    "Few students took the course, but those who did found it useful.",
+    "Most of the students who took the course did not find it useful."
+   ],
+   "answer": 3,
+   "explanations": [
+    "None = אף אחד. few אומר שהיו כמה, ולכן none קיצוני מדי.",
+    "Many = רבים. ההפך מ-few. שינוי כמת.",
+    "כאן few מתאר כמה סטודנטים לקחו את הקורס, לא כמה מצאו אותו מועיל. ובמקור לא נאמר שמי שלקח אהב.",
+    "Few (בלי a) = מעט, כמעט לא. אם רק מעטים מצאו אותו מועיל – רובם לא מצאו אותו מועיל."
+   ],
+   "traps": [
+    "extreme",
+    "quantifier",
+    "distortion",
+    null
+   ],
+   "kw": [
+    [
+     "few",
+     "מעט (כמעט אין)"
+    ],
+    [
+     "a few",
+     "כמה (יש)"
+    ]
+   ]
+  },
+  {
+   "id": "rs-005",
+   "subtype": "time",
+   "difficulty": 4,
+   "sentence": "No sooner had the meeting begun than the fire alarm went off.",
+   "options": [
+    "The fire alarm went off shortly before the meeting began.",
+    "The fire alarm went off immediately after the meeting started.",
+    "The meeting was cancelled because the fire alarm went off.",
+    "The meeting began as soon as the fire alarm stopped."
+   ],
+   "answer": 1,
+   "explanations": [
+    "before הופך את הסדר: במקור האזעקה הייתה אחרי תחילת הישיבה.",
+    "No sooner… than = מיד אחרי ש… הישיבה התחילה, ומיד אחר כך האזעקה הופעלה.",
+    "הביטול לא מוזכר במקור. מוסיף מידע ותוצאה שלא נאמרו.",
+    "כאן האזעקה קודמת לישיבה, ומדובר בהפסקתה ולא בהפעלתה. שינוי סדר."
+   ],
+   "traps": [
+    "time_change",
+    null,
+    "added_info",
+    "time_change"
+   ],
+   "kw": [
+    [
+     "no sooner… than",
+     "אך… ומיד"
+    ],
+    [
+     "go off",
+     "להיכנס לפעולה (אזעקה)"
+    ]
+   ]
+  },
+  {
+   "id": "rs-006",
+   "subtype": "comparison",
+   "difficulty": 3,
+   "sentence": "The new model is not as reliable as the old one, although it is considerably cheaper.",
+   "options": [
+    "The old model is more dependable than the new one, but it costs significantly more.",
+    "The old model is cheaper than the new one, but it is not as reliable.",
+    "The new model is less reliable because it is much cheaper.",
+    "The new model is both cheaper and more reliable than the old one."
+   ],
+   "answer": 0,
+   "explanations": [
+    "שלד: החדש פחות אמין, אבל זול בהרבה. כלומר הישן אמין יותר ויקר יותר. reliable = dependable, considerably = significantly.",
+    "התכונות הוחלפו בין הדגמים: כאן הישן זול ופחות אמין.",
+    "because הופך את הניגוד (although) לסיבה. המקור לא אומר שהזול גרם לחוסר האמינות.",
+    "more reliable הופך את ההשוואה – במקור החדש פחות אמין."
+   ],
+   "traps": [
+    null,
+    "roles",
+    "wrong_logic",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "reliable",
+     "אמין"
+    ],
+    [
+     "considerably",
+     "במידה ניכרת"
+    ],
+    [
+     "dependable",
+     "אמין, שאפשר לסמוך עליו"
+    ]
+   ]
+  },
+  {
+   "id": "rs-007",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "sentence": "While the plan has obvious advantages, its costs may outweigh its benefits.",
+   "options": [
+    "Because the plan is expensive, its advantages are obvious.",
+    "The plan has no real advantages, and it will certainly be too expensive.",
+    "The plan's advantages are obvious, so its benefits will certainly exceed its costs.",
+    "Although the plan clearly has some advantages, it is possible that it will cost more than it is worth."
+   ],
+   "answer": 3,
+   "explanations": [
+    "Because יוצר קשר סיבתי חסר היגיון במקום ניגוד.",
+    "no real advantages סותר את obvious advantages, ו-certainly מחליף את may.",
+    "גם ההיגיון השתנה (so במקום ניגוד), גם המסקנה התהפכה, וגם may הפך ל-certainly.",
+    "While = although (ניגוד). may = ייתכן. outweigh = עולה על. כלומר: יש יתרונות, אבל ייתכן שהעלות גבוהה מהתועלת."
+   ],
+   "traps": [
+    "wrong_logic",
+    "extreme",
+    "certainty",
+    null
+   ],
+   "kw": [
+    [
+     "outweigh",
+     "לעלות על (במשקל או בחשיבות)"
+    ],
+    [
+     "exceed",
+     "לעלות על, לחרוג"
+    ]
+   ]
+  },
+  {
+   "id": "rs-008",
+   "subtype": "condition",
+   "difficulty": 3,
+   "sentence": "The disease is rarely fatal, provided that it is diagnosed early.",
+   "options": [
+    "The disease is often fatal, even when it is diagnosed early.",
+    "The disease is never fatal, regardless of when it is diagnosed.",
+    "When the disease is identified at an early stage, patients seldom die from it.",
+    "Early diagnosis of the disease is rare, and therefore it is usually fatal."
+   ],
+   "answer": 2,
+   "explanations": [
+    "often fatal הופך את rarely, ו-even when מבטל את התנאי.",
+    "never – קיצוני, ו-regardless of מבטל את התנאי של אבחון מוקדם.",
+    "provided that = בתנאי ש. rarely fatal = seldom die. כלומר: אם מאבחנים מוקדם – כמעט לא מתים.",
+    "rare עבר מהתמותה לאבחון, ונוספה מסקנה שלא נאמרה. עיוות."
+   ],
+   "traps": [
+    "negation",
+    "condition",
+    null,
+    "distortion"
+   ],
+   "kw": [
+    [
+     "fatal",
+     "קטלני"
+    ],
+    [
+     "provided that",
+     "בתנאי ש"
+    ],
+    [
+     "seldom",
+     "לעיתים רחוקות"
+    ]
+   ]
+  },
+  {
+   "id": "rs-009",
+   "subtype": "voice",
+   "difficulty": 2,
+   "sentence": "The committee rejected the proposal that the mayor had submitted.",
+   "options": [
+    "The proposal submitted by the mayor was turned down by the committee.",
+    "The mayor rejected the proposal that the committee had submitted.",
+    "The committee submitted a proposal, which the mayor then rejected.",
+    "The mayor submitted the proposal after the committee had rejected it."
+   ],
+   "answer": 0,
+   "explanations": [
+    "שלד: ראש העיר הגיש ← הוועדה דחתה. בסביל: ההצעה שהוגשה ע\"י ראש העיר נדחתה (turned down) ע\"י הוועדה.",
+    "התפקידים התהפכו: ראש העיר דוחה והוועדה מגישה.",
+    "שוב התפקידים התחלפו: הוועדה מגישה וראש העיר דוחה.",
+    "הסדר התהפך: לפי זה הדחייה הייתה לפני ההגשה – לא הגיוני ולא מה שנאמר."
+   ],
+   "traps": [
+    null,
+    "roles",
+    "roles",
+    "time_change"
+   ],
+   "kw": [
+    [
+     "reject",
+     "לדחות"
+    ],
+    [
+     "turn down",
+     "לדחות, לסרב"
+    ],
+    [
+     "submit",
+     "להגיש"
+    ]
+   ]
+  },
+  {
+   "id": "rs-010",
+   "subtype": "degree",
+   "difficulty": 3,
+   "sentence": "Hardly any of the original paintings survived the fire.",
+   "options": [
+    "The fire hardly damaged the original paintings.",
+    "Almost all of the original paintings were destroyed in the fire.",
+    "None of the paintings that survived the fire were originals.",
+    "Most of the original paintings survived the fire."
+   ],
+   "answer": 1,
+   "explanations": [
+    "כאן hardly מתאר את הנזק (כמעט לא נגרם נזק) – ההפך מהמקור.",
+    "Hardly any = כמעט אף אחד. אם כמעט אף ציור לא שרד – כמעט כולם הושמדו.",
+    "המקור מדבר על כמה מקוריים שרדו, לא על אילו מהשורדים היו מקוריים. וגם none קיצוני.",
+    "Most survived – ההפך הגמור. hardly נקרא כאילו הוא חיובי."
+   ],
+   "traps": [
+    "negation",
+    null,
+    "distortion",
+    "negation"
+   ],
+   "kw": [
+    [
+     "hardly any",
+     "כמעט אף"
+    ],
+    [
+     "survive",
+     "לשרוד"
+    ]
+   ]
+  },
+  {
+   "id": "rs-011",
+   "subtype": "condition",
+   "difficulty": 4,
+   "sentence": "Had the warning been issued earlier, many lives could have been saved.",
+   "options": [
+    "If the warning is issued earlier, many lives will be saved.",
+    "The warning was issued early, and as a result many lives were saved.",
+    "Many lives were saved, although the warning was issued late.",
+    "Because the warning was not issued sooner, many people died who might otherwise have lived."
+   ],
+   "answer": 3,
+   "explanations": [
+    "תנאי ראשון (עתיד אפשרי) במקום עבר שכבר לא ניתן לשנות. שינוי זמן.",
+    "התנאי הדמיוני הפך לעובדה הפוכה: לפי זה האזהרה כן ניתנה מוקדם וחיים ניצלו.",
+    "Many lives were saved – הפוך. במקור חיים רבים לא ניצלו.",
+    "Had… been = If… had been – תנאי שלישי, עבר דמיוני: האזהרה לא ניתנה מוקדם, ולכן אנשים מתו שהיו יכולים לחיות."
+   ],
+   "traps": [
+    "time_change",
+    "condition",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "issue (a warning)",
+     "לפרסם, להוציא (אזהרה)"
+    ],
+    [
+     "otherwise",
+     "אחרת"
+    ]
+   ]
+  },
+  {
+   "id": "rs-012",
+   "subtype": "cause",
+   "difficulty": 3,
+   "sentence": "The species' decline is attributed largely to the destruction of its natural habitat.",
+   "options": [
+    "The destruction of its natural habitat is largely the result of the species' decline.",
+    "The species' decline is a minor factor in the destruction of its habitat.",
+    "The main reason given for the species' decreasing numbers is the loss of the environment in which it lives.",
+    "Although its natural habitat was destroyed, the species did not decline."
+   ],
+   "answer": 2,
+   "explanations": [
+    "היפוך סיבה ותוצאה: כאן הירידה גרמה להרס בית הגידול.",
+    "גם היפוך סיבתי וגם largely הפך ל-minor.",
+    "attributed to = מיוחס ל- (סיבה). largely = בעיקר. decline = ירידה במספרים; habitat = בית גידול, הסביבה שבה חי.",
+    "הפוך: לפי זה המין לא ירד במספריו, אף שבמקור הירידה היא העובדה."
+   ],
+   "traps": [
+    "reversed_cause",
+    "reversed_cause",
+    null,
+    "opposite"
+   ],
+   "kw": [
+    [
+     "attribute to",
+     "לייחס ל-"
+    ],
+    [
+     "decline",
+     "ירידה, דעיכה"
+    ],
+    [
+     "habitat",
+     "בית גידול"
+    ]
+   ]
+  },
+  {
+   "id": "rs-013",
+   "subtype": "contrast",
+   "difficulty": 4,
+   "sentence": "Much as I admire her talent, I cannot support her nomination.",
+   "options": [
+    "Because I admire her talent so much, I support her nomination.",
+    "I admire her talent as much as I support her nomination.",
+    "Although I have great respect for her ability, I am unable to back her nomination.",
+    "I do not admire her talent, and so I cannot support her nomination."
+   ],
+   "answer": 2,
+   "explanations": [
+    "Because יוצר סיבה, ו-support הופך את cannot support.",
+    "קריאה מילולית של much as כהשוואה (\"באותה מידה כמו\"). זה פירוש שגוי של הביטוי, וגם הופך את cannot.",
+    "Much as = although (ככל ש…, בכל זאת). מעריך מאוד את כישרונה, ובכל זאת לא יכול לתמוך. back = support.",
+    "do not admire הופך את החלק הראשון, ו-and so מוחק את הניגוד."
+   ],
+   "traps": [
+    "wrong_logic",
+    "literal",
+    null,
+    "negation"
+   ],
+   "kw": [
+    [
+     "much as",
+     "אף על פי ש, ככל ש"
+    ],
+    [
+     "nomination",
+     "מינוי, מועמדות"
+    ],
+    [
+     "back",
+     "לתמוך ב-"
+    ]
+   ]
+  },
+  {
+   "id": "rs-014",
+   "subtype": "time",
+   "difficulty": 3,
+   "sentence": "It was not until the 1960s that the dangers of smoking became widely known.",
+   "options": [
+    "In the 1960s, smoking became more dangerous than it had been before.",
+    "The dangers of smoking were widely known well before the 1960s.",
+    "By the 1960s, people had stopped smoking because they knew its dangers.",
+    "Only in the 1960s did most people become aware of the risks of smoking."
+   ],
+   "answer": 3,
+   "explanations": [
+    "המקור מדבר על הידיעה על הסכנות, לא על כך שהעישון עצמו נעשה מסוכן יותר. עיוות.",
+    "well before – הפוך. במקור לפני שנות ה-60 הסכנות לא היו ידועות לרבים.",
+    "הפסקת העישון לא מוזכרת במקור. מוסיף מידע.",
+    "not until X = רק ב-X. הסכנות נודעו ברבים רק בשנות ה-60. widely known = most people aware."
+   ],
+   "traps": [
+    "distortion",
+    "time_change",
+    "added_info",
+    null
+   ],
+   "kw": [
+    [
+     "not until",
+     "רק כאשר, רק ב-"
+    ],
+    [
+     "widely known",
+     "ידוע ברבים"
+    ]
+   ]
+  },
+  {
+   "id": "rs-015",
+   "subtype": "comparison",
+   "difficulty": 2,
+   "sentence": "The more complex a password is, the harder it is for hackers to guess.",
+   "options": [
+    "Hackers prefer complex passwords because they are harder to guess.",
+    "Hackers find it increasingly difficult to guess passwords as the passwords become more complicated.",
+    "Simple passwords are harder for hackers to guess than complex ones.",
+    "Complex passwords are impossible for hackers to guess."
+   ],
+   "answer": 1,
+   "explanations": [
+    "המקור לא מדבר על העדפות של האקרים. עיוות.",
+    "The more… the harder = ככל ש… כך… יחס ישר: מורכבות גבוהה יותר = קשה יותר לנחש. increasingly difficult as… שומר על היחס.",
+    "הפוך: כאן הסיסמאות הפשוטות קשות יותר לניחוש.",
+    "impossible – קיצוני. המקור אומר \"קשה יותר\", לא \"בלתי אפשרי\"."
+   ],
+   "traps": [
+    "distortion",
+    null,
+    "opposite",
+    "extreme"
+   ],
+   "kw": [
+    [
+     "complex",
+     "מורכב"
+    ],
+    [
+     "increasingly",
+     "יותר ויותר"
+    ]
+   ]
+  },
+  {
+   "id": "rs-016",
+   "subtype": "degree",
+   "difficulty": 3,
+   "sentence": "Only a small fraction of the funds raised was actually spent on research.",
+   "options": [
+    "Most of the money that was collected was not used for research.",
+    "None of the funds raised was spent on research.",
+    "The research was funded by only a small number of donors.",
+    "A large part of the funds raised was spent on research."
+   ],
+   "answer": 0,
+   "explanations": [
+    "Only a small fraction = רק חלק קטן. אם רק חלק קטן הלך למחקר – רוב הכסף לא הלך למחקר.",
+    "None – קיצוני. חלק קטן כן הוצא על מחקר.",
+    "המקור מדבר על חלק קטן מהכסף, לא על מספר קטן של תורמים. עיוות.",
+    "A large part – ההפך. שינוי כמות."
+   ],
+   "traps": [
+    null,
+    "extreme",
+    "distortion",
+    "quantifier"
+   ],
+   "kw": [
+    [
+     "fraction",
+     "חלק קטן, שבר"
+    ],
+    [
+     "raise funds",
+     "לגייס כספים"
+    ]
+   ]
+  },
+  {
+   "id": "rs-017",
+   "subtype": "time",
+   "difficulty": 3,
+   "sentence": "The town, once a thriving industrial center, is now largely deserted.",
+   "options": [
+    "The town has become a thriving industrial center after being deserted for many years.",
+    "Because the town is deserted, it is becoming an industrial center.",
+    "The town was never very prosperous, and today few people live there.",
+    "Although it used to be a prosperous center of industry, the town is now almost empty."
+   ],
+   "answer": 3,
+   "explanations": [
+    "סדר הזמנים התהפך: כאן היא קודם נטושה ואחר כך משגשגת.",
+    "קשר סיבתי חסר היגיון, והפוך לכיוון השינוי שבמקור.",
+    "never very prosperous סותר את thriving. החלק השני נכון, אבל החלק הראשון הפוך.",
+    "once = פעם (בעבר); thriving = משגשג = prosperous; deserted = נטוש = almost empty. העבר מול ההווה נשמר."
+   ],
+   "traps": [
+    "time_change",
+    "wrong_logic",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "thriving",
+     "משגשג"
+    ],
+    [
+     "deserted",
+     "נטוש"
+    ],
+    [
+     "prosperous",
+     "משגשג, עשיר"
+    ]
+   ]
+  },
+  {
+   "id": "rs-018",
+   "subtype": "condition",
+   "difficulty": 2,
+   "sentence": "Employees may work from home, as long as they attend the weekly meeting in person.",
+   "options": [
+    "Employees who work from home do not need to attend the weekly meeting.",
+    "Employees attend the weekly meeting from home.",
+    "Working from home is allowed on condition that employees come to the office for the weekly meeting.",
+    "Employees must work from home unless they attend the weekly meeting."
+   ],
+   "answer": 2,
+   "explanations": [
+    "הפוך: לפי המקור, ההגעה לישיבה היא בדיוק התנאי.",
+    "סותר את in person – הישיבה היא פיזית, לא מהבית.",
+    "as long as = on condition that = בתנאי ש. in person = פיזית, במשרד. מותר לעבוד מהבית בתנאי שמגיעים פיזית לישיבה.",
+    "may (מותר) הפך ל-must (חייבים), והתנאי השתבש."
+   ],
+   "traps": [
+    "opposite",
+    "distortion",
+    null,
+    "condition"
+   ],
+   "kw": [
+    [
+     "as long as",
+     "כל עוד, בתנאי ש"
+    ],
+    [
+     "in person",
+     "באופן אישי, פיזית"
+    ]
+   ]
+  },
+  {
+   "id": "rs-019",
+   "subtype": "cause",
+   "difficulty": 2,
+   "sentence": "The road was closed for repairs, so drivers had to take a longer route.",
+   "options": [
+    "Although the road was closed, drivers took their usual route.",
+    "Drivers were forced to use a longer route because the road was being repaired.",
+    "Drivers chose a longer route even though the road was open.",
+    "The road was repaired because drivers took a longer route."
+   ],
+   "answer": 1,
+   "explanations": [
+    "הפוך: לפי זה הנהגים נסעו בדרך הרגילה.",
+    "סיבה: סגירה לתיקונים → תוצאה: נאלצו לנסוע בדרך ארוכה. had to = were forced to.",
+    "הפוך: במקור הכביש היה סגור, והנהגים לא בחרו מרצונם.",
+    "היפוך: כאן הנסיעה בדרך הארוכה גרמה לתיקון."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "opposite",
+    "reversed_cause"
+   ],
+   "kw": [
+    [
+     "route",
+     "מסלול, דרך"
+    ]
+   ]
+  },
+  {
+   "id": "rs-020",
+   "subtype": "degree",
+   "difficulty": 3,
+   "sentence": "Not all of the participants completed the survey.",
+   "options": [
+    "Some of the participants did not complete the survey.",
+    "None of the participants completed the survey.",
+    "All of the participants failed to complete the survey.",
+    "Only a few participants took part in the survey."
+   ],
+   "answer": 0,
+   "explanations": [
+    "Not all = לא כולם, כלומר לפחות חלק לא השלימו. זה בדיוק Some… did not.",
+    "None = אף אחד. Not all לא אומר שאף אחד לא השלים.",
+    "All failed = כולם לא השלימו. גם זה שונה מ\"לא כולם השלימו\" – מלכודת סדר השלילה.",
+    "המקור מדבר על השלמת הסקר, לא על כמה השתתפו בו."
+   ],
+   "traps": [
+    null,
+    "quantifier",
+    "negation",
+    "distortion"
+   ],
+   "kw": [
+    [
+     "participant",
+     "משתתף"
+    ],
+    [
+     "complete",
+     "להשלים"
+    ]
+   ]
+  },
+  {
+   "id": "rs-021",
+   "subtype": "contrast",
+   "difficulty": 4,
+   "sentence": "However talented he may be, he still needs to work hard to succeed.",
+   "options": [
+    "Because he is talented, he does not need to work hard to succeed.",
+    "No matter how much talent he has, success will still require hard work from him.",
+    "He is not talented, so he must work hard to succeed.",
+    "If he works hard, he will become talented."
+   ],
+   "answer": 1,
+   "explanations": [
+    "Because הופך ויתור לסיבה ומבטל את הצורך בעבודה – הפוך.",
+    "However + adj = no matter how = לא משנה כמה. מוכשר ככל שיהיה – עדיין צריך לעבוד קשה.",
+    "המקור לא אומר שהוא לא מוכשר. הוא רק מתנה \"גם אם מוכשר מאוד\".",
+    "מוסיף קשר חדש (עבודה → כישרון) שלא נאמר."
+   ],
+   "traps": [
+    "wrong_logic",
+    null,
+    "negation",
+    "distortion"
+   ],
+   "kw": [
+    [
+     "however + adjective",
+     "לא משנה כמה…"
+    ],
+    [
+     "talented",
+     "מוכשר"
+    ]
+   ]
+  },
+  {
+   "id": "rs-022",
+   "subtype": "comparison",
+   "difficulty": 3,
+   "sentence": "Few cities in the world are as densely populated as Mumbai.",
+   "options": [
+    "Mumbai has fewer residents than most large cities.",
+    "Mumbai is less densely populated than most cities in the world.",
+    "Many cities in the world are more crowded than Mumbai.",
+    "Mumbai is one of the most densely populated cities in the world."
+   ],
+   "answer": 3,
+   "explanations": [
+    "צפיפות (densely populated) היא לא מספר תושבים. עיוות.",
+    "הפוך: לפי המקור היא צפופה יותר מרוב הערים.",
+    "Many – הפוך מ-Few.",
+    "רק מעט ערים צפופות כמו מומבאי → מומבאי היא מהערים הצפופות ביותר."
+   ],
+   "traps": [
+    "distortion",
+    "opposite",
+    "quantifier",
+    null
+   ],
+   "kw": [
+    [
+     "densely populated",
+     "צפוף אוכלוסין"
+    ]
+   ]
+  },
+  {
+   "id": "rs-023",
+   "subtype": "condition",
+   "difficulty": 4,
+   "sentence": "Should you need any further information, please contact our office.",
+   "options": [
+    "If you require more information, you can get in touch with our office.",
+    "You should contact our office to give us further information.",
+    "Our office will contact you if it needs more information.",
+    "You must contact our office before receiving any information."
+   ],
+   "answer": 0,
+   "explanations": [
+    "Should you… בתחילת משפט = If you… (היפוך תנאי). אם תצטרך מידע – פנה למשרד.",
+    "should כאן לא אומר \"כדאי\", ומי שנותן מידע התחלף – אתה נותן למשרד.",
+    "התפקידים התחלפו: המשרד פונה אליך.",
+    "התנאי הפך לחובה (must) ולסדר אחר."
+   ],
+   "traps": [
+    null,
+    "literal",
+    "roles",
+    "condition"
+   ],
+   "kw": [
+    [
+     "should you…",
+     "אם… (תנאי פורמלי)"
+    ],
+    [
+     "get in touch",
+     "ליצור קשר"
+    ]
+   ]
+  },
+  {
+   "id": "rs-024",
+   "subtype": "time",
+   "difficulty": 3,
+   "sentence": "The theory was widely accepted until new evidence emerged in the 1990s.",
+   "options": [
+    "The theory was rejected until new evidence emerged in the 1990s.",
+    "The theory has been widely accepted since the 1990s.",
+    "The theory lost much of its acceptance after new evidence appeared in the 1990s.",
+    "New evidence in the 1990s led to the theory being widely accepted."
+   ],
+   "answer": 2,
+   "explanations": [
+    "rejected – הפוך: לפני שנות ה-90 היא הייתה מקובלת.",
+    "since הופך את ציר הזמן: לפי זה היא מקובלת דווקא מאז שנות ה-90.",
+    "until = עד ש. התאוריה הייתה מקובלת עד שהופיעו ראיות חדשות – כלומר אחרי זה איבדה מהמעמד שלה.",
+    "הפוך: הראיות החדשות פגעו בתאוריה, לא חיזקו אותה."
+   ],
+   "traps": [
+    "opposite",
+    "time_change",
+    null,
+    "opposite"
+   ],
+   "kw": [
+    [
+     "emerge",
+     "לצוץ, להתגלות"
+    ],
+    [
+     "widely accepted",
+     "מקובל על רבים"
+    ]
+   ]
+  },
+  {
+   "id": "rs-025",
+   "subtype": "cause",
+   "difficulty": 3,
+   "sentence": "The scarcity of water in the region has forced farmers to adopt new irrigation methods.",
+   "options": [
+    "Because water is in short supply in the region, farmers have had to start using different ways of watering their crops.",
+    "Farmers' new irrigation methods have caused a water shortage in the region.",
+    "Although water is scarce, farmers have refused to change their irrigation methods.",
+    "Water is plentiful in the region, so farmers use new irrigation methods."
+   ],
+   "answer": 0,
+   "explanations": [
+    "scarcity = מחסור = in short supply. irrigation = השקיה. המחסור (סיבה) אילץ שינוי שיטות (תוצאה).",
+    "היפוך: השיטות החדשות גרמו למחסור.",
+    "הפוך: במקור החקלאים כן שינו את השיטות.",
+    "plentiful = בשפע – הפוך מ-scarcity."
+   ],
+   "traps": [
+    null,
+    "reversed_cause",
+    "opposite",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "scarcity",
+     "מחסור"
+    ],
+    [
+     "irrigation",
+     "השקיה"
+    ],
+    [
+     "adopt",
+     "לאמץ"
+    ]
+   ]
+  },
+  {
+   "id": "rs-026",
+   "subtype": "degree",
+   "difficulty": 3,
+   "sentence": "The new drug is only slightly more effective than the existing one.",
+   "options": [
+    "The new drug is much more effective than the existing one.",
+    "The existing drug is slightly more effective than the new one.",
+    "The new drug works a little better than the existing one, but the difference is small.",
+    "The new drug is the only effective drug available."
+   ],
+   "answer": 2,
+   "explanations": [
+    "much more – שינוי דרגה: פער גדול במקום קטן.",
+    "התפקידים התחלפו: כאן הישנה יעילה יותר.",
+    "only slightly more = רק מעט יותר. החדשה טובה יותר, אבל בפער קטן.",
+    "only נקרא כאן כ\"היחידה\" – פירוש מילולי שגוי. במקור only מתאר את גודל הפער."
+   ],
+   "traps": [
+    "quantifier",
+    "roles",
+    null,
+    "literal"
+   ],
+   "kw": [
+    [
+     "slightly",
+     "מעט, במקצת"
+    ],
+    [
+     "existing",
+     "קיים"
+    ]
+   ]
+  },
+  {
+   "id": "rs-027",
+   "subtype": "contrast",
+   "difficulty": 2,
+   "sentence": "Whereas older adults tend to prefer printed newspapers, younger people get most of their news online.",
+   "options": [
+    "Both older and younger people prefer getting their news online.",
+    "Younger people mostly read news on the internet, while older adults generally favor newspapers on paper.",
+    "Older adults read the news online because younger people prefer printed newspapers.",
+    "Younger people prefer printed newspapers, whereas older adults read the news online."
+   ],
+   "answer": 1,
+   "explanations": [
+    "Both מבטל את הניגוד.",
+    "Whereas = בעוד ש (ניגוד בין קבוצות). הסדר התהפך בתשובה, אבל מי עושה מה נשמר: צעירים – אונליין, מבוגרים – עיתון מודפס.",
+    "גם התפקידים התחלפו וגם נוסף קשר סיבתי לא הגיוני.",
+    "התפקידים התחלפו בין הצעירים למבוגרים."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "wrong_logic",
+    "roles"
+   ],
+   "kw": [
+    [
+     "whereas",
+     "בעוד ש"
+    ],
+    [
+     "favor",
+     "להעדיף"
+    ]
+   ]
+  },
+  {
+   "id": "rs-028",
+   "subtype": "voice",
+   "difficulty": 3,
+   "sentence": "The novel, which was rejected by several publishers, eventually became a bestseller.",
+   "options": [
+    "The novel became a bestseller, so several publishers rejected it.",
+    "Several publishers rejected the novel after it became a bestseller.",
+    "The novel was a bestseller before it was published.",
+    "Although a number of publishers turned it down, the novel ultimately sold extremely well."
+   ],
+   "answer": 3,
+   "explanations": [
+    "היפוך סיבתי חסר היגיון: ההצלחה גרמה לדחייה.",
+    "סדר הזמנים התהפך: הדחייה הייתה לפני ההצלחה.",
+    "לא הגיוני ולא נאמר.",
+    "קודם נדחה ע\"י הוצאות (סביל), בסוף (eventually = ultimately) הצליח. turned down = rejected."
+   ],
+   "traps": [
+    "reversed_cause",
+    "time_change",
+    "distortion",
+    null
+   ],
+   "kw": [
+    [
+     "eventually",
+     "בסופו של דבר"
+    ],
+    [
+     "turn down",
+     "לדחות"
+    ]
+   ]
+  },
+  {
+   "id": "rs-029",
+   "subtype": "condition",
+   "difficulty": 4,
+   "sentence": "Only if the weather improves will the flight take off on time.",
+   "options": [
+    "The flight will take off on time whatever the weather.",
+    "The weather improved, so the flight left on time.",
+    "If the weather improves, the flight will be delayed.",
+    "The flight will not leave on schedule unless the weather gets better."
+   ],
+   "answer": 3,
+   "explanations": [
+    "whatever the weather = בלי קשר למזג האוויר – מבטל את התנאי.",
+    "התנאי הפך לעובדה בעבר.",
+    "הפוך: שיפור יוביל לעיכוב.",
+    "Only if = רק אם: שיפור במזג האוויר הוא תנאי הכרחי. = לא תמריא בזמן אלא אם (unless) ישתפר."
+   ],
+   "traps": [
+    "condition",
+    "time_change",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "only if",
+     "רק אם"
+    ],
+    [
+     "on schedule",
+     "בזמן, לפי לוח הזמנים"
+    ]
+   ]
+  },
+  {
+   "id": "rs-030",
+   "subtype": "degree",
+   "difficulty": 3,
+   "sentence": "Scarcely anyone noticed that the painting had been replaced with a copy.",
+   "options": [
+    "Many people noticed that the painting had been replaced.",
+    "Almost nobody realized that a copy had taken the place of the painting.",
+    "Nobody could tell the copy from the original, so the painting was never replaced.",
+    "The painting was scarcely damaged when it was replaced."
+   ],
+   "answer": 1,
+   "explanations": [
+    "Many – הפוך מ-scarcely.",
+    "Scarcely anyone = כמעט אף אחד. כמעט אף אחד לא שם לב שהציור הוחלף בהעתק.",
+    "במקור הציור כן הוחלף. עיוות.",
+    "scarcely עבר לתאר נזק – משמעות אחרת לגמרי."
+   ],
+   "traps": [
+    "negation",
+    null,
+    "distortion",
+    "keyword"
+   ],
+   "kw": [
+    [
+     "scarcely",
+     "בקושי, כמעט לא"
+    ],
+    [
+     "replace",
+     "להחליף"
+    ]
+   ]
+  },
+  {
+   "id": "rs-031",
+   "subtype": "cause",
+   "difficulty": 3,
+   "sentence": "His failure to submit the report on time cost him the promotion.",
+   "options": [
+    "He did not get the promotion because he handed in the report late.",
+    "He submitted the report late because he did not get the promotion.",
+    "Although he submitted the report late, he was promoted.",
+    "The promotion cost him so much time that the report was late."
+   ],
+   "answer": 0,
+   "explanations": [
+    "cost him = גרם לו להפסיד. האיחור בהגשה (סיבה) → הפסיד את הקידום (תוצאה).",
+    "היפוך סיבה ותוצאה.",
+    "הפוך: במקור הוא לא קודם.",
+    "cost נקרא כאן במובן מילולי של \"עלה (זמן)\" – פירוש שגוי."
+   ],
+   "traps": [
+    null,
+    "reversed_cause",
+    "opposite",
+    "literal"
+   ],
+   "kw": [
+    [
+     "submit",
+     "להגיש"
+    ],
+    [
+     "promotion",
+     "קידום"
+    ]
+   ]
+  },
+  {
+   "id": "rs-032",
+   "subtype": "comparison",
+   "difficulty": 2,
+   "sentence": "The project took twice as long as had been planned.",
+   "options": [
+    "The project was planned twice, but it took a long time.",
+    "The project took slightly longer than planned.",
+    "The project lasted double the time that was originally intended.",
+    "The project was completed in half the planned time."
+   ],
+   "answer": 2,
+   "explanations": [
+    "twice נקרא כ\"פעמיים\" (תוכנן פעמיים) – פירוש מילולי שגוי.",
+    "slightly = מעט. פי שניים זה לא \"מעט\".",
+    "twice as long = פי שניים. = double the time.",
+    "הפוך: חצי מהזמן במקום פי שניים."
+   ],
+   "traps": [
+    "literal",
+    "quantifier",
+    null,
+    "opposite"
+   ],
+   "kw": [
+    [
+     "twice as long as",
+     "פי שניים זמן מ-"
+    ]
+   ]
+  },
+  {
+   "id": "rs-033",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "sentence": "The experiment, though carefully designed, failed to support the hypothesis.",
+   "options": [
+    "The experiment failed because it was poorly designed.",
+    "The hypothesis was carefully designed to support the experiment.",
+    "Because it was carefully designed, the experiment supported the hypothesis.",
+    "In spite of its careful design, the experiment did not provide evidence for the hypothesis."
+   ],
+   "answer": 3,
+   "explanations": [
+    "poorly designed – הפוך מ-carefully designed.",
+    "התפקידים התחלפו בין ההשערה לניסוי.",
+    "גם הלוגיקה (because) וגם התוצאה התהפכו.",
+    "though = למרות. תוכנן בקפידה, ובכל זאת לא תמך בהשערה. failed to support = did not provide evidence for."
+   ],
+   "traps": [
+    "opposite",
+    "roles",
+    "wrong_logic",
+    null
+   ],
+   "kw": [
+    [
+     "hypothesis",
+     "השערה"
+    ],
+    [
+     "fail to",
+     "לא להצליח ל-"
+    ]
+   ]
+  },
+  {
+   "id": "rs-034",
+   "subtype": "time",
+   "difficulty": 3,
+   "sentence": "Before the invention of the telescope, astronomers could observe only a few thousand stars.",
+   "options": [
+    "Even before the telescope existed, astronomers could observe millions of stars.",
+    "Until telescopes were invented, the number of stars visible to astronomers was limited to several thousand.",
+    "After the telescope was invented, astronomers could see only a few thousand stars.",
+    "Astronomers invented the telescope in order to see a few thousand stars."
+   ],
+   "answer": 1,
+   "explanations": [
+    "millions – הפוך מ-only a few thousand.",
+    "Before = Until (עד ש-). לפני הטלסקופ אפשר היה לראות רק כמה אלפי כוכבים.",
+    "After – שינוי זמן.",
+    "מוסיף מטרה שלא נאמרה."
+   ],
+   "traps": [
+    "quantifier",
+    null,
+    "time_change",
+    "added_info"
+   ],
+   "kw": [
+    [
+     "observe",
+     "לצפות, להתבונן"
+    ],
+    [
+     "visible",
+     "נראה לעין"
+    ]
+   ]
+  },
+  {
+   "id": "rs-035",
+   "subtype": "degree",
+   "difficulty": 3,
+   "sentence": "Most, but not all, of the funds were used for their intended purpose.",
+   "options": [
+    "All of the funds were used as intended.",
+    "Most of the funds were not used for their intended purpose.",
+    "A small portion of the money was not spent as planned.",
+    "None of the funds were used for their intended purpose."
+   ],
+   "answer": 2,
+   "explanations": [
+    "All – סותר את not all.",
+    "השלילה זזה: רוב הכסף לא שימש כמתוכנן – הפוך.",
+    "Most but not all = רוב, אבל לא הכול. כלומר חלק קטן לא שימש כמתוכנן.",
+    "None – קיצוני והפוך."
+   ],
+   "traps": [
+    "quantifier",
+    "negation",
+    null,
+    "extreme"
+   ],
+   "kw": [
+    [
+     "intended",
+     "מיועד, מתוכנן"
+    ],
+    [
+     "portion",
+     "חלק"
+    ]
+   ]
+  },
+  {
+   "id": "rs-036",
+   "subtype": "condition",
+   "difficulty": 4,
+   "sentence": "Were the company to raise its prices, it would lose many customers.",
+   "options": [
+    "If the company increased its prices, many of its customers would leave.",
+    "The company raised its prices and lost many customers.",
+    "The company would raise its prices if it lost many customers.",
+    "Even if the company raised its prices, it would keep its customers."
+   ],
+   "answer": 0,
+   "explanations": [
+    "Were… to = If… (תנאי שני, היפוטטי). אם החברה תעלה מחירים – תאבד לקוחות.",
+    "תנאי היפותטי הפך לעובדה בעבר.",
+    "היפוך: איבוד לקוחות הפך לתנאי והעלאת מחיר לתוצאה.",
+    "הפוך: לפי זה הלקוחות יישארו."
+   ],
+   "traps": [
+    null,
+    "condition",
+    "reversed_cause",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "were… to",
+     "אילו… (תנאי)"
+    ],
+    [
+     "raise prices",
+     "להעלות מחירים"
+    ]
+   ]
+  },
+  {
+   "id": "rs-037",
+   "subtype": "comparison",
+   "difficulty": 4,
+   "sentence": "Unlike most of his contemporaries, the composer rarely wrote music for the church.",
+   "options": [
+    "The composer wrote church music only for his contemporaries.",
+    "Few composers of his time wrote music for the church.",
+    "Like other composers of his time, he often wrote music for the church.",
+    "Most composers of his time wrote church music more often than he did."
+   ],
+   "answer": 3,
+   "explanations": [
+    "עיוות: contemporaries כאן = בני תקופתו, לא קהל היעד.",
+    "המקור משתמע הפוך: רוב בני דורו כן כתבו לכנסייה.",
+    "הפוך: Like במקום Unlike, often במקום rarely.",
+    "Unlike most = בניגוד לרובם. הוא כמעט לא כתב לכנסייה, ורוב בני דורו (contemporaries) כן כתבו – כלומר יותר ממנו."
+   ],
+   "traps": [
+    "distortion",
+    "roles",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "contemporaries",
+     "בני אותו דור"
+    ],
+    [
+     "rarely",
+     "לעיתים רחוקות"
+    ]
+   ]
+  },
+  {
+   "id": "rs-038",
+   "subtype": "cause",
+   "difficulty": 2,
+   "sentence": "In order to reduce traffic, the city has introduced a fee for driving into the center.",
+   "options": [
+    "The city now charges drivers who enter the center, with the aim of cutting traffic.",
+    "Because traffic decreased, the city introduced a fee for driving into the center.",
+    "The fee for driving into the center has increased traffic in the city.",
+    "The city has removed the fee for driving into the center to reduce traffic."
+   ],
+   "answer": 0,
+   "explanations": [
+    "In order to = with the aim of (מטרה). העירייה גובה תשלום כדי להפחית תנועה.",
+    "המטרה הפכה לסיבה שכבר קרתה – היפוך.",
+    "הפוך: האגרה הגדילה תנועה.",
+    "removed – הפוך מ-introduced."
+   ],
+   "traps": [
+    null,
+    "reversed_cause",
+    "opposite",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "fee",
+     "תשלום, אגרה"
+    ],
+    [
+     "introduce",
+     "להנהיג, להכניס"
+    ]
+   ]
+  },
+  {
+   "id": "rs-039",
+   "subtype": "degree",
+   "difficulty": 3,
+   "sentence": "At least half of the students passed the exam.",
+   "options": [
+    "At most half of the students passed the exam.",
+    "Exactly half of the students failed the exam.",
+    "No fewer than 50% of the students passed the exam.",
+    "Fewer than half of the students passed the exam."
+   ],
+   "answer": 2,
+   "explanations": [
+    "At most = לכל היותר – ההפך מ-at least.",
+    "Exactly = בדיוק. המקור אומר \"לפחות\", לא \"בדיוק\".",
+    "At least = לפחות. No fewer than = לא פחות מ- – אותו דבר.",
+    "Fewer than half – הפוך."
+   ],
+   "traps": [
+    "quantifier",
+    "quantifier",
+    null,
+    "opposite"
+   ],
+   "kw": [
+    [
+     "at least",
+     "לפחות"
+    ],
+    [
+     "at most",
+     "לכל היותר"
+    ]
+   ]
+  },
+  {
+   "id": "rs-040",
+   "subtype": "contrast",
+   "difficulty": 2,
+   "sentence": "No matter how hard they tried, the engineers could not fix the fault.",
+   "options": [
+    "The engineers fixed the fault because they tried very hard.",
+    "Despite all their efforts, the engineers were unable to repair the problem.",
+    "The engineers did not try hard, so they could not fix the fault.",
+    "The fault could be fixed only by the engineers who tried hardest."
+   ],
+   "answer": 1,
+   "explanations": [
+    "הפוך: לפי זה הם הצליחו.",
+    "No matter how = לא משנה כמה (ויתור). למרות כל המאמצים – לא הצליחו. fault = תקלה.",
+    "הם כן ניסו קשה – היפוך שלילה, וגם הקשר הפך לסיבה.",
+    "מוסיף טענה שלא נאמרה."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "negation",
+    "added_info"
+   ],
+   "kw": [
+    [
+     "fault",
+     "תקלה, פגם"
+    ],
+    [
+     "no matter how",
+     "לא משנה כמה"
+    ]
+   ]
+  },
+  {
+   "id": "rs-041",
+   "subtype": "time",
+   "difficulty": 2,
+   "sentence": "The museum, which had been closed for renovation, reopened last month.",
+   "options": [
+    "Last month the museum opened again after being closed for renovation.",
+    "The museum will reopen next month after its renovation.",
+    "The museum closed last month for renovation.",
+    "The museum has never been renovated."
+   ],
+   "answer": 0,
+   "explanations": [
+    "קודם סגור לשיפוץ (had been closed), ובחודש שעבר נפתח מחדש (reopened).",
+    "שינוי זמן: עתיד במקום עבר.",
+    "הפוך את הסדר: בחודש שעבר הוא נסגר.",
+    "הפוך: הוא שופץ."
+   ],
+   "traps": [
+    null,
+    "time_change",
+    "time_change",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "renovation",
+     "שיפוץ"
+    ]
+   ]
+  },
+  {
+   "id": "rs-042",
+   "subtype": "cause",
+   "difficulty": 4,
+   "sentence": "The increase in obesity rates has been linked to changes in diet rather than to a lack of exercise.",
+   "options": [
+    "Diet and lack of exercise explain the rise in obesity equally.",
+    "Obesity rates increased because people exercise less.",
+    "The rise in obesity is connected mainly with what people eat, not with how little they exercise.",
+    "Changes in diet are caused by the rise in obesity."
+   ],
+   "answer": 2,
+   "explanations": [
+    "equally מבטל את rather than – עיוות.",
+    "הפוך: זה בדיוק ההסבר שהמקור שולל.",
+    "rather than = ולא. העלייה קשורה לתזונה, ולא לחוסר בפעילות גופנית.",
+    "היפוך סיבה ותוצאה."
+   ],
+   "traps": [
+    "distortion",
+    "opposite",
+    null,
+    "reversed_cause"
+   ],
+   "kw": [
+    [
+     "obesity",
+     "השמנה"
+    ],
+    [
+     "rather than",
+     "ולא, במקום"
+    ]
+   ]
+  },
+  {
+   "id": "rs-043",
+   "subtype": "condition",
+   "difficulty": 3,
+   "sentence": "Provided that funding is approved, construction will begin in the spring.",
+   "options": [
+    "Funding will be approved only if construction begins in the spring.",
+    "Construction is set to start in the spring, on condition that the funding is approved.",
+    "Construction began in the spring, and then funding was approved.",
+    "Construction will begin in the spring whether or not funding is approved."
+   ],
+   "answer": 1,
+   "explanations": [
+    "היפוך: הבנייה הפכה לתנאי והמימון לתוצאה.",
+    "Provided that = on condition that = בתנאי ש.",
+    "תנאי הפך לעובדה בעבר, וגם הסדר התהפך.",
+    "whether or not = בכל מקרה – מבטל את התנאי."
+   ],
+   "traps": [
+    "reversed_cause",
+    null,
+    "time_change",
+    "condition"
+   ],
+   "kw": [
+    [
+     "provided that",
+     "בתנאי ש"
+    ],
+    [
+     "funding",
+     "מימון"
+    ]
+   ]
+  },
+  {
+   "id": "rs-044",
+   "subtype": "comparison",
+   "difficulty": 2,
+   "sentence": "The older the wine, the more valuable it usually becomes.",
+   "options": [
+    "Young wine is usually more valuable than old wine.",
+    "Valuable wine always becomes older.",
+    "All old wine is extremely valuable.",
+    "Wine tends to increase in value as it ages."
+   ],
+   "answer": 3,
+   "explanations": [
+    "הפוך.",
+    "היפוך הכיוון, ו-always קיצוני.",
+    "All ו-extremely – קיצוני, ו-usually נעלם.",
+    "The older… the more = ככל ש… כך. usually = tends to."
+   ],
+   "traps": [
+    "opposite",
+    "reversed_cause",
+    "extreme",
+    null
+   ],
+   "kw": [
+    [
+     "tend to",
+     "נוטה ל-"
+    ],
+    [
+     "age",
+     "להזדקן, להתיישן"
+    ]
+   ]
+  },
+  {
+   "id": "rs-045",
+   "subtype": "voice",
+   "difficulty": 3,
+   "sentence": "The vaccine was developed by a team of researchers who had worked on the virus for a decade.",
+   "options": [
+    "A team of researchers worked on the vaccine for a decade before the virus appeared.",
+    "The vaccine helped a team of researchers who had studied the virus.",
+    "A group of scientists with ten years of experience studying the virus created the vaccine.",
+    "A team developed the virus after working on the vaccine for ten years."
+   ],
+   "answer": 2,
+   "explanations": [
+    "שינוי זמן ומוסיף פרט: הנגיף הופיע אחרי.",
+    "התפקידים התחלפו: החיסון עזר לחוקרים.",
+    "סביל → פעיל: הצוות פיתח את החיסון. decade = ten years. הם חקרו את הנגיף, לא את החיסון.",
+    "התפקידים התחלפו בין הנגיף לחיסון."
+   ],
+   "traps": [
+    "time_change",
+    "roles",
+    null,
+    "roles"
+   ],
+   "kw": [
+    [
+     "decade",
+     "עשור"
+    ],
+    [
+     "develop",
+     "לפתח"
+    ]
+   ]
+  },
+  {
+   "id": "rs-046",
+   "subtype": "degree",
+   "difficulty": 3,
+   "sentence": "The book is by no means easy to read.",
+   "options": [
+    "There is no way to get hold of the book.",
+    "Most people find the book easy to read.",
+    "The book is quite easy to read.",
+    "Reading the book is far from simple."
+   ],
+   "answer": 3,
+   "explanations": [
+    "by no means נקרא מילולית (\"אין דרך\") – פירוש שגוי.",
+    "הפוך, ומוסיף \"רוב האנשים\".",
+    "הפוך – השלילה נעלמה.",
+    "by no means = כלל לא. far from simple = רחוק מלהיות פשוט."
+   ],
+   "traps": [
+    "literal",
+    "opposite",
+    "negation",
+    null
+   ],
+   "kw": [
+    [
+     "by no means",
+     "כלל לא"
+    ],
+    [
+     "far from",
+     "רחוק מ-, כלל לא"
+    ]
+   ]
+  },
+  {
+   "id": "rs-047",
+   "subtype": "degree",
+   "difficulty": 4,
+   "sentence": "Many children in the village cannot read, let alone write an essay.",
+   "options": [
+    "Many children in the village are left alone when they write essays.",
+    "Many of the village's children are unable to read, so writing an essay is even further beyond them.",
+    "Children in the village can read but are not allowed to write essays.",
+    "Many children in the village can write essays but cannot read."
+   ],
+   "answer": 1,
+   "explanations": [
+    "let alone נקרא מילולית (\"להשאיר לבד\") – פירוש שגוי.",
+    "let alone = ועל אחת כמה וכמה (לא). אם לא יודעים לקרוא – בוודאי לא לכתוב חיבור.",
+    "הפוך: במקור הם לא יודעים לקרוא, ואין איסור.",
+    "לא הגיוני והפוך: כותבים חיבורים בלי לקרוא."
+   ],
+   "traps": [
+    "literal",
+    null,
+    "distortion",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "let alone",
+     "ועל אחת כמה וכמה"
+    ]
+   ]
+  },
+  {
+   "id": "rs-048",
+   "subtype": "time",
+   "difficulty": 4,
+   "sentence": "Hardly had the concert started when the lights went out.",
+   "options": [
+    "The lights went out just after the concert began.",
+    "The concert started after the lights had gone out.",
+    "The concert was hard to start because the lights were out.",
+    "The lights went out long after the concert started."
+   ],
+   "answer": 0,
+   "explanations": [
+    "Hardly… when = אך… ומיד. הקונצרט רק התחיל, ומיד האורות כבו.",
+    "סדר הפוך.",
+    "hardly נקרא כ\"קשה\" – פירוש מילולי שגוי, ונוסף קשר סיבתי.",
+    "long after – הפוך מ\"מיד\"."
+   ],
+   "traps": [
+    null,
+    "time_change",
+    "literal",
+    "time_change"
+   ],
+   "kw": [
+    [
+     "hardly… when",
+     "אך… ומיד"
+    ],
+    [
+     "go out (lights)",
+     "לכבות"
+    ]
+   ]
+  },
+  {
+   "id": "rs-049",
+   "subtype": "cause",
+   "difficulty": 3,
+   "sentence": "The rise in housing prices is partly attributable to the shortage of land for construction.",
+   "options": [
+    "The rise in housing prices is entirely due to the shortage of land.",
+    "One of the reasons for higher housing prices is the limited amount of land available for building.",
+    "Higher housing prices have caused a shortage of land for construction.",
+    "Although land is scarce, housing prices have fallen."
+   ],
+   "answer": 1,
+   "explanations": [
+    "entirely – שינוי דרגה: partly הפך ל\"לגמרי\".",
+    "partly attributable to = מיוחס חלקית ל- → אחת הסיבות.",
+    "היפוך סיבה ותוצאה.",
+    "הפוך: המחירים עלו."
+   ],
+   "traps": [
+    "quantifier",
+    null,
+    "reversed_cause",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "attributable to",
+     "שניתן לייחס ל-"
+    ],
+    [
+     "partly",
+     "באופן חלקי"
+    ]
+   ]
+  },
+  {
+   "id": "rs-050",
+   "subtype": "contrast",
+   "difficulty": 3,
+   "sentence": "Even though the report was critical of the government, it was praised by members of the ruling party.",
+   "options": [
+    "The report was praised by the ruling party because it supported the government.",
+    "Members of the ruling party criticized the report, which praised the government.",
+    "The government criticized the report, even though the ruling party praised it.",
+    "Despite criticizing the government, the report received praise from politicians in the governing party."
+   ],
+   "answer": 3,
+   "explanations": [
+    "הפוך: במקור הדוח ביקר את הממשלה, לא תמך בה.",
+    "התפקידים התחלפו: מי מבקר ומי משבח.",
+    "הממשלה לא מבקרת את הדוח – עיוות של מי עשה מה.",
+    "Even though = Despite (ניגוד). הדוח ביקר את הממשלה, ובכל זאת חברי המפלגה השלטת שיבחו אותו."
+   ],
+   "traps": [
+    "opposite",
+    "roles",
+    "roles",
+    null
+   ],
+   "kw": [
+    [
+     "critical of",
+     "ביקורתי כלפי"
+    ],
+    [
+     "ruling party",
+     "המפלגה השלטת"
+    ]
+   ]
+  }
+ ]
+}
