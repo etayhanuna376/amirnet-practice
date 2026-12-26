@@ -450,7 +450,7 @@ function vocabHome() {
   let h = `<div class="card voc-stats"><div><div class="n">${vs.total}</div><div class="l">סה"כ</div></div><div><div class="n">${vs.known}</div><div class="l">ידועות</div></div><div><div class="n">${vs.learning}</div><div class="l">בלמידה</div></div><div><div class="n">${vs.due}</div><div class="l">לחזרה היום</div></div></div>`;
   h += '<div class="card"><h4>כמה כרטיסיות?</h4><div class="chips">';
   [10, 20, 30, 50].forEach(n => h += `<button class="chip ${vocN === n ? 'on' : ''}" data-n="${n}">${n}</button>`);
-  h += '</div><div class="small muted">קודם מילים שמגיע זמן החזרה שלהן, אחר כך מילים חדשות. מילה שסימנת "לא יודע" חוזרת כמה כרטיסים אחר כך וגם מחר.</div></div>';
+  h += '</div><div class="small muted">קודם מילים שמגיע זמן החזרה שלהן, אחר כך מילים חדשות. מילה שסימנת "לא יודע" חוזרת פעם אחת בהמשך הסבב, ושוב מחר.</div></div>';
   h += `<div class="list">${rowLink('#/theory/vocab', '📘', 'איך ללמוד מילים ביעילות', '')}</div>`;
   h += `<div class="section-title">חיפוש במילון</div><input class="search" id="vq" dir="ltr" placeholder="search a word / חפש פירוש" value="${esc(vocQuery)}"><div class="card" id="vres" style="margin-top:.6rem"></div>`;
   app.innerHTML = h;
@@ -472,7 +472,7 @@ function startVocab() {
   const fr = shuffle(D.vocab.filter(v => !S.voc[v.w]));
   let q = [...due, ...fr];
   if (q.length < vocN) q.push(...D.vocab.filter(v => !q.includes(v)).sort((a, b) => S.voc[a.w].due.localeCompare(S.voc[b.w].due)));
-  V = { q: q.slice(0, vocN).map(v => v.w), i: 0, flip: false, known: 0, unknown: 0, again: {} };
+  V = { q: q.slice(0, vocN).map(v => v.w), i: 0, flip: false, wait: false, known: 0, unknown: 0, again: {} };
   go('#/vocab/session');
 }
 function cardHTML(v, flipped) {
@@ -489,25 +489,28 @@ function vocabSession() {
   }
   const v = D.vmap[V.q[V.i].toLowerCase()];
   setTop('כרטיסיות', '#/vocab', `${V.i + 1}/${V.q.length}`);
-  app.innerHTML = `<div class="progress"><div style="width:${100 * V.i / V.q.length}%"></div></div>${cardHTML(v, V.flip)}<p class="center small muted">${boxDots(S.voc[v.w] && S.voc[v.w].b)}</p>`;
+  app.innerHTML = `<div class="progress"><div style="width:${100 * V.i / V.q.length}%"></div></div>${cardHTML(v, V.flip)}<p class="center small muted">${V.again[v.w] && !V.wait ? '🔁 חזרה על מילה שלא ידעת · ' : ''}${boxDots(S.voc[v.w] && S.voc[v.w].b)}</p>`;
+  if (V.wait) { setBottom('<button class="btn" id="vNext">הבנתי, הבא ←</button>'); $('#vNext').onclick = nextCard; return; }
   setBottom('<button class="btn bad" id="dk">לא יודע</button><button class="btn ok" id="kn">יודע</button>');
-  $('#flash').onclick = () => { V.flip = !V.flip; vocabSession(); };
+  $('#flash').onclick = () => { if (V.wait) return; V.flip = !V.flip; vocabSession(); };
   $('#dk').onclick = () => rateVocab(v, false);
   $('#kn').onclick = () => rateVocab(v, true);
 }
+const REPEAT_GAP = 7, REPEAT_MIN = 3; // cards between a missed word and its one repeat in the same round
 function rateVocab(v, known) {
   const t = today(); const st = S.voc[v.w] || { b: 0, due: t, n: 0 };
   const isNew = !S.voc[v.w]; st.n = (st.n || 0) + 1;
   if (known) { st.b = isNew ? 3 : Math.min(st.b + 1, 6); st.due = addDays(t, VOC_INTERVALS[st.b]); V.known++; }
   else {
-    st.b = 0; st.due = t; V.unknown++;
-    V.again[v.w] = (V.again[v.w] || 0) + 1;
-    if (V.again[v.w] <= 2) V.q.splice(Math.min(V.i + 4, V.q.length), 0, v.w);
+    st.b = 0; st.due = addDays(t, 1); V.unknown++; // tomorrow, so the next round today brings other words
+    const left = V.q.length - V.i - 1;
+    if (!V.again[v.w] && left >= REPEAT_MIN) { V.again[v.w] = 1; V.q.splice(V.i + 1 + Math.min(REPEAT_GAP, left), 0, v.w); }
   }
   S.voc[v.w] = st; save();
-  if (!known && !V.flip) { V.flip = true; vocabSession(); setTimeout(() => { V.i++; V.flip = false; vocabSession(); }, 1600); return; }
-  V.i++; V.flip = false; vocabSession();
+  if (!known && !V.flip) { V.flip = V.wait = true; vocabSession(); return; } // show the meaning until the user moves on
+  nextCard();
 }
+function nextCard() { V.i++; V.flip = V.wait = false; vocabSession(); }
 function wordPage(w) {
   const v = D.vmap[w.toLowerCase()]; if (!v) return go('#/vocab');
   setTop(v.w, history.length > 1 ? null : '#/vocab');
