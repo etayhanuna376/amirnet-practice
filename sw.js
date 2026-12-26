@@ -1,6 +1,6 @@
 // Network-first service worker: fresh content when online, cached copy offline.
-const CACHE = 'amirnet-v1';
-const CORE = ['./', 'index.html', 'css/style.css?v=1', 'js/app.js?v=1', 'manifest.webmanifest',
+const CACHE = 'amirnet-v2';
+const CORE = ['./', 'index.html', 'css/style.css?v=2', 'js/app.js?v=2', 'manifest.webmanifest',
   'data/reading.json', 'data/completion.json', 'data/restatements.json', 'data/vocab.json', 'data/grammar.json', 'data/wordform.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).catch(() => {})); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); });

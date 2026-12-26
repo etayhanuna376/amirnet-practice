@@ -215,6 +215,78 @@ function passageHTML(p, hl) {
   }).join('')}</div>`;
 }
 
+/* ---------- read aloud: marking English text speaks it, like the exam software ---------- */
+const TTS_CHAPTERS = ['completion', 'restatement'];
+const canRead = ch => 'speechSynthesis' in window && TTS_CHAPTERS.includes(ch);
+const TTS = (() => {
+  const synth = window.speechSynthesis;
+  let last = '', timer = 0, mouseDown = false, touch = false, startXY = [0, 0], startT = 0, unlocked = false, cur = null;
+  const api = { dragged: false, stop };
+  if (!synth) { api.stop = () => { }; return api; }
+  function voice() {
+    const en = synth.getVoices().filter(v => /^en\b/i.test(v.lang));
+    const score = v => (/^en[-_]US/i.test(v.lang) ? 4 : 0) + (/natural|premium|enhanced/i.test(v.name) ? 3 : /google|samantha/i.test(v.name) ? 2 : 0) + (v.localService || navigator.onLine ? 0 : -9);
+    return en.sort((a, b) => score(b) - score(a))[0];
+  }
+  function stop() { clearTimeout(timer); last = ''; cur = null; synth.cancel(); }
+  function speak(text) {
+    const all = synth.getVoices(), v = voice();
+    if (all.length && !v) { toast('אין במכשיר הזה קול באנגלית להקראה'); return; }
+    synth.cancel();
+    const u = cur = new SpeechSynthesisUtterance(text); // kept in cur so it isn't garbage-collected mid-speech
+    u.lang = 'en-US'; if (v) { u.voice = v; u.lang = v.lang; }
+    u.rate = 0.95;
+    setTimeout(() => { if (cur === u) synth.speak(u); }, 60); // Chrome may drop a speak() right after cancel()
+  }
+  // The marked text inside the question card: whole words, no option numbers, a pause at the blank
+  function marked() {
+    const sel = getSelection(), card = $('.card.tts');
+    if (!card || !sel.rangeCount || sel.isCollapsed || !sel.toString().trim()) return '';
+    const r = sel.getRangeAt(0).cloneRange(), box = document.createRange();
+    if (!r.intersectsNode(card)) return '';
+    box.selectNodeContents(card);
+    if (r.compareBoundaryPoints(Range.START_TO_START, box) < 0) r.setStart(box.startContainer, box.startOffset);
+    if (r.compareBoundaryPoints(Range.END_TO_END, box) > 0) r.setEnd(box.endContainer, box.endOffset);
+    const W = /[\w'’-]/, a = r.startContainer, b = r.endContainer;
+    if (a.nodeType === 3) { let i = r.startOffset; if (W.test(a.data[i] || '')) while (i > 0 && W.test(a.data[i - 1])) i--; r.setStart(a, i); }
+    if (b.nodeType === 3) { let i = r.endOffset; if (i > 0 && W.test(b.data[i - 1])) while (i < b.length && W.test(b.data[i])) i++; r.setEnd(b, i); }
+    const f = document.createElement('div'); f.appendChild(r.cloneContents());
+    f.querySelectorAll('.num').forEach(n => n.remove());
+    f.querySelectorAll('.blank').forEach(n => n.replaceWith(' , '));
+    f.querySelectorAll('.opt-t, .q-orig, .q-text').forEach(n => { if (n.textContent.trim() && !/[.?!]\s*$/.test(n.textContent)) n.append('.'); n.append(' '); });
+    const text = f.textContent.replace(/\s+/g, ' ').trim();
+    return /[A-Za-z]/.test(text) ? text : '';
+  }
+  function update() {
+    if (mouseDown) return;
+    const text = marked();
+    if (text === last) return;
+    if (!text) return stop();
+    last = text; speak(text);
+  }
+  const later = ms => { clearTimeout(timer); timer = setTimeout(update, ms); };
+  document.addEventListener('selectionchange', () => later(touch ? 500 : 30)); // touch: wait until the handles stop moving
+  document.addEventListener('pointerdown', e => {
+    api.dragged = false; touch = e.pointerType !== 'mouse'; startT = Date.now();
+    if (touch || e.button) return;
+    mouseDown = true; startXY = [e.clientX, e.clientY];
+    if (e.target.closest('.card.tts')) last = null; // marking the same words again reads them again
+  });
+  const up = e => {
+    if (e.pointerType === 'mouse' && mouseDown) {
+      mouseDown = false;
+      api.dragged = Math.hypot(e.clientX - startXY[0], e.clientY - startXY[1]) > 5 && !!marked(); // marking an option must not choose it
+      later(30);
+    } else if (touch) api.dragged = Date.now() - startT > 450 && !!marked(); // same for a long press
+  };
+  document.addEventListener('pointerup', up);
+  document.addEventListener('pointercancel', up);
+  // iOS allows speech only after a first speak() inside a touch
+  document.addEventListener('touchend', () => { if (!unlocked) { unlocked = true; const u = new SpeechSynthesisUtterance(' '); u.volume = 0; synth.speak(u); } }, { passive: true });
+  synth.getVoices(); // starts loading the voice list
+  return api;
+})();
+
 function quiz() {
   const s = getJ(SKEY);
   if (!s || s.i >= s.ids.length) return go('#/');
@@ -231,18 +303,21 @@ function quiz() {
   } else {
     const sub = SUBTYPES[q.chapter] && SUBTYPES[q.chapter][q.subtype];
     h += `<div class="q-meta"><span class="tag">${esc(CHAPTERS[q.chapter].name)}</span>${sub ? `<span class="tag">${fmt(sub)}</span>` : ''}${S.nb[q.id] ? '<span class="tag">📕 במחברת</span>' : ''}</div>`;
-    h += '<div class="card" dir="ltr" lang="en">';
+    if (canRead(q.chapter)) h += `<div class="tts-hint">🔊 ${matchMedia('(pointer: coarse)').matches ? 'לחיצה ארוכה על מילה ומשיכת הסימון' : 'סימון טקסט עם העכבר'} – והוא יוקרא</div>`;
+    h += `<div class="card${canRead(q.chapter) ? ' tts' : ''}" dir="ltr" lang="en">`;
     if (q.sentence) h += `<div class="q-orig">${esc(q.sentence)}</div>`;
     h += `<div class="q-text">${esc(q.question || 'Which of the following best restates the sentence above?').replace(/_{3,}/g, '<span class="blank"></span>')}</div><div class="options">`;
     q.options.forEach((o, i) => {
       let cls = '';
       if (checked) { if (i === q.answer) cls = 'correct'; else if (i === s.ans[q.id]) cls = 'wrong'; }
       else if (s.sel === i) cls = 'sel';
-      h += `<button class="opt ${cls}" data-o="${i}" ${checked ? 'disabled' : ''}><span class="num">(${i + 1})</span><span>${esc(o)}</span></button>`;
+      // a div, not a <button>: text inside buttons can't be selected with the mouse
+      h += `<div class="opt ${cls}" data-o="${i}" role="button" tabindex="0" aria-disabled="${checked}"><span class="num">(${i + 1})</span><span class="opt-t">${esc(o)}</span></div>`;
     });
     h += '</div></div>';
     if (checked) h += feedbackHTML(q, s.ans[q.id]);
   }
+  TTS.stop();
   app.innerHTML = h;
   if (P && s.view === 'q' && !checked) window.scrollTo(0, 0);
   // bottom bar
@@ -252,7 +327,7 @@ function quiz() {
   // events
   app.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { s.view = b.dataset.v; setJ(SKEY, s); quiz(); window.scrollTo(0, 0); });
   app.querySelectorAll('[data-fs]').forEach(b => b.onclick = () => { S.set.fs = Math.min(24, Math.max(14, (S.set.fs || 17) + +b.dataset.fs)); save(); applyFs(); });
-  app.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { s.sel = +b.dataset.o; setJ(SKEY, s); app.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', +x.dataset.o === s.sel)); $('#checkBtn').disabled = false; });
+  app.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { if (checked || TTS.dragged) return; s.sel = +b.dataset.o; setJ(SKEY, s); app.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', +x.dataset.o === s.sel)); $('#checkBtn').disabled = false; });
   const tq = $('#toQ'); if (tq) tq.onclick = () => { s.view = 'q'; setJ(SKEY, s); quiz(); window.scrollTo(0, 0); };
   const cb = $('#checkBtn'); if (cb) cb.onclick = () => check(s, q);
   const nb = $('#nextBtn'); if (nb) nb.onclick = () => next(s);
@@ -457,10 +532,12 @@ function render() {
 const applyFs = () => document.documentElement.style.setProperty('--fs-passage', (S.set.fs || 17) + 'px');
 document.addEventListener('keydown', e => {
   if (!location.hash.startsWith('#/quiz') || e.target.tagName === 'INPUT') return;
-  if (/^[1-4]$/.test(e.key)) { const b = app.querySelector(`[data-o="${+e.key - 1}"]`); if (b && !b.disabled) b.click(); }
+  if (/^[1-4]$/.test(e.key)) { const b = app.querySelector(`[data-o="${+e.key - 1}"]`); if (b) { TTS.dragged = false; b.click(); } }
+  const opt = e.target.closest && e.target.closest('.opt');
+  if (opt && (e.key === ' ' || e.key === 'Enter') && !opt.classList.contains('sel') && opt.getAttribute('aria-disabled') !== 'true') { e.preventDefault(); TTS.dragged = false; opt.click(); return; }
   if (e.key === 'Enter') { const b = $('#checkBtn:not([disabled])') || $('#nextBtn') || $('#toQ'); if (b) b.click(); }
 });
-window.addEventListener('hashchange', () => { render(); });
+window.addEventListener('hashchange', () => { TTS.stop(); render(); });
 (async function init() {
   applyFs();
   try { await loadData(); } catch (e) { app.innerHTML = '<div class="empty">שגיאה בטעינת התוכן. נסה לרענן.</div>'; return; }
