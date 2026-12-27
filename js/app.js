@@ -26,8 +26,8 @@ const CHAPTERS = {
 const MAIN = ['reading', 'completion', 'restatement'];
 const SUBTYPES = {
   reading: { title: 'כותרת / רעיון מרכזי', purpose: 'מטרת הקטע / הפסקה', inference: 'הסקת מסקנות', detail: 'פרט (according to the passage)', attitude: 'עמדת הכותב / טון', vocab: 'מילה בהקשר', not_mentioned: 'מה לא מוזכר (NOT)' },
-  completion: { contrast: 'ניגוד', cause: 'סיבה ותוצאה', addition: 'הוספה / חיזוק', context: 'הגדרה מתוך ההקשר' },
-  restatement: { cause: 'סיבה ותוצאה', contrast: 'ניגוד / ויתור', condition: 'תנאי', degree: 'כמתים ודרגה', comparison: 'השוואה', time: 'זמן ורצף', voice: 'סביל / מי עשה מה' },
+  completion: { contrast: 'ניגוד', cause: 'סיבה ותוצאה', addition: 'הוספה / חיזוק', context: 'הגדרה מתוך ההקשר', book: '🔒 השאלות שלי' },
+  restatement: { cause: 'סיבה ותוצאה', contrast: 'ניגוד / ויתור', condition: 'תנאי', degree: 'כמתים ודרגה', comparison: 'השוואה', time: 'זמן ורצף', voice: 'סביל / מי עשה מה', book: '🔒 השאלות שלי' },
   grammar: { tense: 'זמנים', conditional: 'משפטי תנאי', passive: 'סביל', clauses: 'משפטים מורכבים', connectors: 'מילות קישור ומבנה' },
   wordform: { noun: 'שם עצם', verb: 'פועל', adjective: 'שם תואר', adverb: 'תואר הפועל' },
 };
@@ -74,7 +74,30 @@ async function loadData() {
   });
   D.vocab = (vocab.words || vocab).map(v => Array.isArray(v) ? { w: v[0], pos: v[1], he: v[2], ex: v[3] } : v);
   D.vocab.forEach(v => D.vmap[v.w.toLowerCase()] = v);
+  applyBank(getJ(BKEY));
 }
+
+/* ---------- private questions: imported from the user's own file, kept only on this device ---------- */
+const BKEY = 'amirnet.private';
+const BANK_FIELD = { completion: 'question', restatement: 'sentence' };
+function parseBank(text) { // returns clean questions or throws
+  const f = JSON.parse(text), str = x => typeof x === 'string' && x.trim() !== '';
+  if (!f || f.type !== 'amirnet-private-bank' || !Array.isArray(f.questions) || !f.questions.length) throw new Error('format');
+  const ids = new Set();
+  return f.questions.map(q => {
+    const field = BANK_FIELD[q.chapter];
+    const ok = field && /^my-[\w-]+$/.test(q.id) && !ids.has(q.id) && str(q[field]) && [q.options, q.explanations].every(a => Array.isArray(a) && a.length === 4 && a.every(str)) && [0, 1, 2, 3].includes(q.answer);
+    if (!ok) throw new Error('question');
+    ids.add(q.id);
+    return { id: q.id, chapter: q.chapter, subtype: 'book', [field]: q[field], options: q.options, answer: q.answer, explanations: q.explanations,
+      traps: [0, 1, 2, 3].map(i => (q.traps && TRAPS[q.traps[i]] ? q.traps[i] : null)), kw: (Array.isArray(q.kw) ? q.kw : []).filter(k => Array.isArray(k) && str(k[0]) && str(k[1])) };
+  });
+}
+function applyBank(qs) {
+  Object.keys(BANK_FIELD).forEach(ch => { D.byCh[ch] = D.byCh[ch].filter(q => { if (q.subtype === 'book') delete D.q[q.id]; return q.subtype !== 'book'; }); });
+  (Array.isArray(qs) ? qs : []).forEach(q => { if (!D.byCh[q.chapter]) return; D.q[q.id] = q; D.byCh[q.chapter].push(q); });
+}
+const bankCount = ch => (D.byCh[ch] || []).filter(q => q.subtype === 'book').length;
 
 /* ---------- stats & notebook ---------- */
 function record(q, ok) {
@@ -156,6 +179,8 @@ function home() {
   const nbn = Object.keys(S.nb).filter(id => D.q[id]).length;
   h += rowLink('#/notebook', '📕', 'מחברת טעויות', nbn ? `${nbn} שאלות לחזרה` : 'ריקה – כל הכבוד', nbn ? `<span class="pct low">${nbn}</span>` : undefined);
   h += rowLink('#/new', '🆕', 'פרקים חדשים', 'דקדוק בהקשר · בניית מילים · האזנה וכתיבה');
+  const mine = bankCount('completion') + bankCount('restatement');
+  h += rowLink('#/import', '🔒', 'השאלות שלי', mine ? `${mine} שאלות, רק במכשיר הזה` : 'ייבוא קובץ שאלות פרטי');
   h += rowLink('#/theory/traps', '🪤', 'מילון המלכודות', 'כל סוגי המסיחים במקום אחד');
   h += '</div><p class="center small muted" style="margin-top:1.5rem">ההתקדמות נשמרת במכשיר הזה בלבד.</p>';
   app.innerHTML = h;
@@ -409,6 +434,25 @@ function notebook() {
   };
 }
 
+function importView() {
+  setTop('השאלות שלי', '#/');
+  const c = bankCount('completion'), r = bankCount('restatement');
+  let h = `<div class="card"><h4>${c + r ? `יש כאן ${c + r} שאלות פרטיות` : 'ייבוא שאלות מקובץ'}</h4><p class="muted">${c + r ? `השלמת משפטים: ${c} · ניסוח מחדש: ${r}. הן מופיעות בתוך הפרקים, גם תחת "🔒 השאלות שלי".` : 'בחר קובץ שאלות (<bdi>JSON</bdi>) מהמכשיר. השאלות יתווספו לפרקי התרגול.'}</p><p class="small muted">הקובץ נשמר רק בדפדפן הזה ולא נשלח לשום מקום. במכשיר או בדפדפן אחר צריך לייבא שוב.</p></div>`;
+  if (c + r) h += `<div class="list">${c ? rowLink('#/ch/completion', '✍️', CHAPTERS.completion.name, `${c} שאלות שלי`) : ''}${r ? rowLink('#/ch/restatement', '🔁', CHAPTERS.restatement.name, `${r} שאלות שלי`) : ''}</div>`;
+  app.innerHTML = h + '<input type="file" id="bankFile" hidden>';
+  setBottom(`<button class="btn${c + r ? ' secondary' : ''}" id="bankPick">${c + r ? 'החלף קובץ' : 'בחר קובץ'}</button>${c + r ? '<button class="btn bad" id="bankDel">הסר</button>' : ''}`);
+  $('#bankPick').onclick = () => $('#bankFile').click();
+  $('#bankFile').onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    let qs; try { qs = parseBank(await f.text()); } catch (err) { e.target.value = ''; toast('הקובץ לא תקין, לא יובא כלום'); return; }
+    const before = getJ(BKEY);
+    setJ(BKEY, qs);
+    if ((getJ(BKEY) || []).length !== qs.length || getJ(BKEY)[0].id !== qs[0].id) { setJ(BKEY, before); toast('אין מספיק מקום בדפדפן לשמירת הקובץ'); return; }
+    applyBank(qs); toast(`נוספו ${qs.length} שאלות`); importView();
+  };
+  const del = $('#bankDel'); if (del) del.onclick = () => { if (!confirm('להסיר את השאלות הפרטיות מהמכשיר הזה?')) return; setJ(BKEY, null); applyBank(null); toast('השאלות הוסרו'); importView(); };
+}
+
 function newChapters() {
   setTop('פרקים חדשים', '#/'); setBottom('');
   let h = '<p class="muted small">חלקים שנוספו למבחן. השקעה קטנה – אבל כדאי להכיר.</p><div class="list">';
@@ -525,7 +569,7 @@ function wordPage(w) {
 /* ---------- router ---------- */
 const ROUTES = [
   [/^$/, home], [/^ch\/(\w+)$/, chapter], [/^theory\/([\w-]+)$/, theory], [/^quiz$/, quiz], [/^results$/, results],
-  [/^notebook$/, notebook], [/^vocab$/, vocabHome], [/^vocab\/session$/, vocabSession], [/^vocab\/w\/(.+)$/, wordPage], [/^new$/, newChapters],
+  [/^notebook$/, notebook], [/^vocab$/, vocabHome], [/^vocab\/session$/, vocabSession], [/^vocab\/w\/(.+)$/, wordPage], [/^new$/, newChapters], [/^import$/, importView],
 ];
 function render() {
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
