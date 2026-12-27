@@ -434,22 +434,41 @@ function notebook() {
   };
 }
 
+function storeBank(text) {
+  let qs; try { qs = parseBank(text); } catch (err) { toast('הקובץ לא תקין, לא יובא כלום'); return false; }
+  const before = getJ(BKEY);
+  setJ(BKEY, qs);
+  if ((getJ(BKEY) || []).length !== qs.length || getJ(BKEY)[0].id !== qs[0].id) { setJ(BKEY, before); toast('אין מספיק מקום בדפדפן לשמירת השאלות'); return false; }
+  applyBank(qs); toast(`נוספו ${qs.length} שאלות`); importView(); return true;
+}
+// Personal link: the published file is AES-GCM encrypted; the key exists only in the link's #fragment, which is never sent to a server
+async function unlock(key) {
+  history.replaceState(null, '', '#/import'); importView();
+  let text;
+  try {
+    const raw = Uint8Array.from(atob(key.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+    const res = await fetch('data/my-bank.bin'); if (!res.ok) throw new Error('net');
+    const buf = new Uint8Array(await res.arrayBuffer());
+    const k = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+    text = new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: buf.slice(0, 12) }, k, buf.slice(12)));
+  } catch (e) { toast('הקישור לא נפתח. בדוק שהעתקת את כולו ושיש אינטרנט'); return; }
+  storeBank(text);
+}
+
 function importView() {
   setTop('השאלות שלי', '#/');
   const c = bankCount('completion'), r = bankCount('restatement');
   let h = `<div class="card"><h4>${c + r ? `יש כאן ${c + r} שאלות פרטיות` : 'ייבוא שאלות מקובץ'}</h4><p class="muted">${c + r ? `השלמת משפטים: ${c} · ניסוח מחדש: ${r}. הן מופיעות בתוך הפרקים, גם תחת "🔒 השאלות שלי".` : 'בחר קובץ שאלות (<bdi>JSON</bdi>) מהמכשיר. השאלות יתווספו לפרקי התרגול.'}</p><p class="small muted">הקובץ נשמר רק בדפדפן הזה ולא נשלח לשום מקום. במכשיר או בדפדפן אחר צריך לייבא שוב.</p></div>`;
   if (c + r) h += `<div class="list">${c ? rowLink('#/ch/completion', '✍️', CHAPTERS.completion.name, `${c} שאלות שלי`) : ''}${r ? rowLink('#/ch/restatement', '🔁', CHAPTERS.restatement.name, `${r} שאלות שלי`) : ''}</div>`;
+  else h += '<div class="card"><h4>יש לך קישור אישי?</h4><input class="search" id="linkIn" dir="ltr" placeholder="הדבק כאן את הקישור"><button class="btn" id="linkGo" style="margin-top:.6rem">פתח את השאלות</button></div>';
   app.innerHTML = h + '<input type="file" id="bankFile" hidden>';
-  setBottom(`<button class="btn${c + r ? ' secondary' : ''}" id="bankPick">${c + r ? 'החלף קובץ' : 'בחר קובץ'}</button>${c + r ? '<button class="btn bad" id="bankDel">הסר</button>' : ''}`);
+  setBottom(`<button class="btn secondary" id="bankPick">${c + r ? 'החלף קובץ' : 'בחר קובץ'}</button>${c + r ? '<button class="btn bad" id="bankDel">הסר</button>' : ''}`);
   $('#bankPick').onclick = () => $('#bankFile').click();
   $('#bankFile').onchange = async e => {
     const f = e.target.files[0]; if (!f) return;
-    let qs; try { qs = parseBank(await f.text()); } catch (err) { e.target.value = ''; toast('הקובץ לא תקין, לא יובא כלום'); return; }
-    const before = getJ(BKEY);
-    setJ(BKEY, qs);
-    if ((getJ(BKEY) || []).length !== qs.length || getJ(BKEY)[0].id !== qs[0].id) { setJ(BKEY, before); toast('אין מספיק מקום בדפדפן לשמירת הקובץ'); return; }
-    applyBank(qs); toast(`נוספו ${qs.length} שאלות`); importView();
+    if (!storeBank(await f.text())) e.target.value = '';
   };
+  const go2 = $('#linkGo'); if (go2) go2.onclick = () => { const m = $('#linkIn').value.match(/#\/my\/([\w-]+)/); if (m) unlock(m[1]); else toast('זה לא הקישור האישי'); };
   const del = $('#bankDel'); if (del) del.onclick = () => { if (!confirm('להסיר את השאלות הפרטיות מהמכשיר הזה?')) return; setJ(BKEY, null); applyBank(null); toast('השאלות הוסרו'); importView(); };
 }
 
@@ -569,7 +588,7 @@ function wordPage(w) {
 /* ---------- router ---------- */
 const ROUTES = [
   [/^$/, home], [/^ch\/(\w+)$/, chapter], [/^theory\/([\w-]+)$/, theory], [/^quiz$/, quiz], [/^results$/, results],
-  [/^notebook$/, notebook], [/^vocab$/, vocabHome], [/^vocab\/session$/, vocabSession], [/^vocab\/w\/(.+)$/, wordPage], [/^new$/, newChapters], [/^import$/, importView],
+  [/^notebook$/, notebook], [/^vocab$/, vocabHome], [/^vocab\/session$/, vocabSession], [/^vocab\/w\/(.+)$/, wordPage], [/^new$/, newChapters], [/^import$/, importView], [/^my\/([\w-]+)$/, unlock],
 ];
 function render() {
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
