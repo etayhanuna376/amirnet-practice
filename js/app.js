@@ -55,18 +55,18 @@ const VOC_INTERVALS = [0, 1, 2, 4, 8, 16, 30];
 
 /* ---------- storage ---------- */
 const KEY = 'amirnet.v1', SKEY = 'amirnet.session', LKEY = 'amirnet.last';
-const fresh = () => ({ stats: {}, nb: {}, voc: {}, days: {}, set: { fs: 17 } });
+const fresh = () => ({ stats: {}, nb: {}, voc: {}, days: {}, myw: {}, set: { fs: 17 } });
 let S = (() => { try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) return Object.assign(fresh(), s); } catch (e) { } return fresh(); })();
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } };
 const getJ = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
 const setJ = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } };
 
 /* ---------- data ---------- */
-const D = { q: {}, byCh: {}, passages: {}, vocab: [], vmap: {} };
+const D = { q: {}, byCh: {}, passages: {}, vocab: [], vmap: {}, mine: [] };
 async function loadData() {
   const get = f => fetch(`data/${f}.json`, { cache: 'no-cache' }).then(r => r.json());
   const keys = Object.keys(CHAPTERS);
-  const [vocab, sim, ...files] = await Promise.all([get('vocab').catch(() => []), get('sim').catch(() => ({})), ...keys.map(k => get(CHAPTERS[k].file).catch(() => ({ questions: [] })))]);
+  const [vocab, sim, myw, ...files] = await Promise.all([get('vocab').catch(() => []), get('sim').catch(() => ({})), get('my-words').catch(() => ({ words: [] })), ...keys.map(k => get(CHAPTERS[k].file).catch(() => ({ questions: [] })))]);
   keys.forEach((ch, i) => {
     const f = files[i];
     (f.passages || []).forEach(p => D.passages[p.id] = p);
@@ -74,6 +74,13 @@ async function loadData() {
   });
   D.vocab = (vocab.words || vocab).map(v => Array.isArray(v) ? { w: v[0], pos: v[1], he: v[2], ex: v[3] } : v);
   D.vocab.forEach(v => D.vmap[v.w.toLowerCase()] = v);
+  // "my words": words from data/my-words.json (strings = existing words, arrays = new entries)
+  (myw.words || myw).forEach(e => {
+    const v = Array.isArray(e) ? { w: e[0], pos: e[1], he: e[2], ex: e[3] } : D.vmap[String(e).toLowerCase()];
+    if (!v) return;
+    if (!D.vmap[v.w.toLowerCase()]) { D.vocab.push(v); D.vmap[v.w.toLowerCase()] = v; }
+    D.mine.push(D.vmap[v.w.toLowerCase()].w);
+  });
   loadSim(sim);
   applyBank(getJ(BKEY));
 }
@@ -545,6 +552,8 @@ function vocStats() {
 }
 const boxDots = b => `<span class="box-dots">${[1, 2, 3, 4, 5, 6].map(i => `<i class="${(b || 0) >= i ? 'on' : ''}"></i>`).join('')}</span>`;
 let vocN = 20, vocQuery = '';
+const isMyWord = w => S.myw[w] === 1 || (S.myw[w] !== 0 && D.mine.includes(w));
+const myWords = () => D.vocab.filter(v => isMyWord(v.w));
 function vocabHome() {
   setTop('אוצר מילים', '#/');
   const vs = vocStats();
@@ -552,12 +561,13 @@ function vocabHome() {
   h += '<div class="card"><h4>כמה כרטיסיות?</h4><div class="chips">';
   [10, 20, 30, 50].forEach(n => h += `<button class="chip ${vocN === n ? 'on' : ''}" data-n="${n}">${n}</button>`);
   h += '</div><div class="small muted">קודם מילים שמגיע זמן החזרה שלהן, אחר כך מילים חדשות. מילה שסימנת "לא יודע" חוזרת פעם אחת בהמשך הסבב, ושוב מחר.</div></div>';
-  h += `<div class="list">${rowLink('#/theory/vocab', '📘', 'איך ללמוד מילים ביעילות', '')}</div>`;
+  const mw = myWords(), mwDue = mw.filter(v => !S.voc[v.w] || S.voc[v.w].due <= today()).length;
+  h += `<div class="list">${rowLink('#/vocab/mine', '⭐', 'מילים שלי לתרגול', `${mw.length} מילים${mwDue ? ` · ${mwDue} לתרגול עכשיו` : ''}`)}${rowLink('#/theory/vocab', '📘', 'איך ללמוד מילים ביעילות', '')}</div>`;
   h += `<div class="section-title">חיפוש במילון</div><input class="search" id="vq" dir="ltr" placeholder="search a word / חפש פירוש" value="${esc(vocQuery)}"><div class="card" id="vres" style="margin-top:.6rem"></div>`;
   app.innerHTML = h;
   setBottom(`<button class="btn" id="vStart">התחל (${Math.min(vocN, vs.total)} כרטיסיות)</button>`);
   app.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { vocN = +b.dataset.n; vocabHome(); });
-  $('#vStart').onclick = startVocab;
+  $('#vStart').onclick = () => startVocab();
   const vq = $('#vq');
   const list = () => {
     vocQuery = vq.value.trim().toLowerCase();
@@ -567,13 +577,13 @@ function vocabHome() {
   vq.oninput = list; list();
 }
 let V = null;
-function startVocab() {
-  const t = today();
-  const due = shuffle(D.vocab.filter(v => S.voc[v.w] && S.voc[v.w].due <= t)).sort((a, b) => S.voc[a.w].b - S.voc[b.w].b);
-  const fr = shuffle(D.vocab.filter(v => !S.voc[v.w]));
+function startVocab(pool) {
+  const P = Array.isArray(pool) ? pool : D.vocab; const t = today();
+  const due = shuffle(P.filter(v => S.voc[v.w] && S.voc[v.w].due <= t)).sort((a, b) => S.voc[a.w].b - S.voc[b.w].b);
+  const fr = shuffle(P.filter(v => !S.voc[v.w]));
   let q = [...due, ...fr];
-  if (q.length < vocN) q.push(...D.vocab.filter(v => !q.includes(v)).sort((a, b) => S.voc[a.w].due.localeCompare(S.voc[b.w].due)));
-  V = { q: q.slice(0, vocN).map(v => v.w), i: 0, flip: false, wait: false, known: 0, unknown: 0, again: {} };
+  if (q.length < vocN) q.push(...P.filter(v => !q.includes(v)).sort((a, b) => S.voc[a.w].due.localeCompare(S.voc[b.w].due)));
+  V = { q: q.slice(0, vocN).map(v => v.w), i: 0, flip: false, wait: false, known: 0, unknown: 0, again: {}, mine: P !== D.vocab };
   go('#/vocab/session');
 }
 function cardHTML(v, flipped) {
@@ -586,7 +596,7 @@ function vocabSession() {
     setTop('סיום כרטיסיות', '#/vocab', '');
     app.innerHTML = `<div class="card"><div class="score-big">${V.known}/${V.known + V.unknown}</div><div class="center muted">סימנת "יודע" (כולל חזרות בתוך הסשן)</div></div>`;
     setBottom('<button class="btn" id="again">עוד סבב</button><a class="btn secondary" href="#/vocab">חזרה</a>');
-    $('#again').onclick = startVocab; return;
+    $('#again').onclick = () => startVocab(V.mine ? myWords() : null); return;
   }
   const v = D.vmap[V.q[V.i].toLowerCase()];
   setTop('כרטיסיות', '#/vocab', `${V.i + 1}/${V.q.length}`);
@@ -612,13 +622,24 @@ function rateVocab(v, known) {
   nextCard();
 }
 function nextCard() { V.i++; V.flip = V.wait = false; vocabSession(); }
+function myWordsPage() {
+  setTop('מילים שלי לתרגול', '#/vocab');
+  const mw = myWords().slice().sort((a, b) => a.w.localeCompare(b.w));
+  let h = '<div class="card small muted">מילים קשות שאספת מהתרגולים. כרטיסיות מכאן מתרגלות רק אותן. להוספת מילה מהמילון: פתח אותה ולחץ ⭐.</div>';
+  h += `<div class="card">${mw.length ? mw.map(v => `<a class="word-row" href="#/vocab/w/${encodeURIComponent(v.w)}"><span class="w">${esc(v.w)} ${boxDots(S.voc[v.w] && S.voc[v.w].b)}</span><span class="m">${esc(v.he)}</span></a>`).join('') : '<div class="muted">עוד אין מילים</div>'}</div>`;
+  app.innerHTML = h;
+  if (!mw.length) return setBottom('<a class="btn secondary" href="#/vocab">חזרה</a>');
+  setBottom(`<button class="btn" id="mStart">תרגל את כולן (${mw.length})</button>`);
+  $('#mStart').onclick = () => { vocN = mw.length; startVocab(mw); };
+}
 function wordPage(w) {
   const v = D.vmap[w.toLowerCase()]; if (!v) return go('#/vocab');
   setTop(v.w, history.length > 1 ? null : '#/vocab');
   const b = $('#backBtn'); b.hidden = false; b.onclick = () => history.back();
   const st = S.voc[v.w];
   app.innerHTML = `${cardHTML(v, true)}<p class="center small muted">${st ? `שלב ${st.b}/6 ${boxDots(st.b)} · חזרה הבאה: ${st.due}` : 'עוד לא תורגלה בכרטיסיות'}</p>`;
-  setBottom('<button class="btn bad" id="dk">סמן "לא יודע"</button><button class="btn secondary" id="bk">חזרה</button>');
+  setBottom(`<button class="btn bad" id="dk">סמן "לא יודע"</button><button class="btn secondary" id="star">${isMyWord(v.w) ? '★ הסר ממילים שלי' : '☆ הוסף למילים שלי'}</button><button class="btn secondary" id="bk">חזרה</button>`);
+  $('#star').onclick = () => { const on = !isMyWord(v.w); S.myw[v.w] = on ? 1 : 0; save(); toast(on ? 'נוספה למילים שלי' : 'הוסרה ממילים שלי'); wordPage(w); };
   $('#dk').onclick = () => { S.voc[v.w] = { b: 0, due: today(), n: ((st && st.n) || 0) + 1 }; save(); toast('המילה תחזור בכרטיסיות'); wordPage(w); };
   $('#bk').onclick = () => history.back();
 }
@@ -626,7 +647,7 @@ function wordPage(w) {
 /* ---------- router ---------- */
 const ROUTES = [
   [/^$/, home], [/^ch\/(\w+)$/, chapter], [/^theory\/([\w-]+)$/, theory], [/^quiz$/, quiz], [/^results$/, results],
-  [/^notebook$/, notebook], [/^vocab$/, vocabHome], [/^vocab\/session$/, vocabSession], [/^vocab\/w\/(.+)$/, wordPage], [/^new$/, newChapters], [/^import$/, importView], [/^my\/([\w-]+)$/, unlock],
+  [/^notebook$/, notebook], [/^vocab$/, vocabHome], [/^vocab\/session$/, vocabSession], [/^vocab\/mine$/, myWordsPage], [/^vocab\/w\/(.+)$/, wordPage], [/^new$/, newChapters], [/^import$/, importView], [/^my\/([\w-]+)$/, unlock],
   [/^sim$/, simHome], [/^exam$/, exam], [/^simres\/(\d+)$/, simResults],
 ];
 function render() {

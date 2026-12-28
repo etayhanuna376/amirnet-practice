@@ -1,0 +1,27 @@
+{
+  "note": "מילים שלי לתרגול. מחרוזת = מילה שכבר קיימת ב-vocab.json; מערך = מילה חדשה [מילה, חלק דיבר, פירוש, משפט דוגמה].",
+  "words": [
+    ["equivocal", "adj.", "עמום, דו-משמעי, מתחמק", "The senator's equivocal answer left everyone unsure of her position."],
+    "lucid",
+    ["succinct", "adj.", "תמציתי", "Her summary was succinct: three sentences covered everything."],
+    ["vehement", "adj.", "נלהב, נמרץ, חריף", "He was vehement in his opposition to the new law."],
+    ["gratuitous", "adj.", "לא מוצדק, מיותר", "The film was criticized for its gratuitous violence."],
+    "meticulous",
+    ["substantiated", "adj.", "מבוסס, מגובה בראיות", "The claims were never substantiated by any evidence."],
+    "mitigate",
+    "exacerbate",
+    "corroborate",
+    ["emulate", "v.", "לחקות (מתוך הערצה), לנסות להשתוות ל-", "Young players often emulate their sports heroes."],
+    ["parsimonious", "adj.", "קמצן", "The parsimonious landlord refused to repair the heating."],
+    ["magnanimous", "adj.", "נדיב, רחב לב", "In a magnanimous gesture, the winner praised his rival."],
+    "candid",
+    "circumstantial",
+    ["incontrovertible", "adj.", "שאין להפריך, ודאי", "The DNA test provided incontrovertible proof."],
+    "conclusive",
+    ["dispel", "v.", "להפיג, לפזר (ספקות, פחדים)", "The report dispelled fears of a recession."],
+    ["allay", "v.", "להרגיע, להפיג (חשש)", "The doctor tried to allay the patient's fears."],
+    "aggravate",
+    ["enamored of", "adj.", "מאוהב ב-, מוקסם מ-", "She was enamored of the city from her first visit."],
+    ["discern", "v.", "להבחין, לזהות, להבין", "It was hard to discern any pattern in the data."]
+  ]
+}
