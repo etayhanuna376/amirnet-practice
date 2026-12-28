@@ -2203,6 +2203,450 @@
      "קנס"
     ]
    ]
+  },
+  {
+   "id": "sc-h01",
+   "subtype": "context",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "The senator's speech was so ______ that even her staunchest supporters struggled to discern what policy she was actually advocating.",
+   "options": [
+    "lucid",
+    "equivocal",
+    "succinct",
+    "vehement"
+   ],
+   "answer": 1,
+   "explanations": [
+    "lucid = בהיר, צלול. ההפך: אם הנאום היה בהיר, התומכים לא היו מתקשים להבין.",
+    "רמז: struggled to discern (התקשו להבין) + even her staunchest supporters (אפילו התומכים הנלהבים) → הנאום לא היה ברור. equivocal = עמום, דו-משמעי, מתחמק.",
+    "succinct = תמציתי. קיצור לא גורם לכך שלא מבינים מה המדיניות.",
+    "vehement = נלהב, חריף. התלהבות לא מונעת מהקהל להבין את המסר."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "wrong_meaning",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "equivocal",
+     "עמום, דו-משמעי"
+    ],
+    [
+     "discern",
+     "להבחין, להבין"
+    ],
+    [
+     "staunch",
+     "נאמן, נלהב"
+    ],
+    [
+     "advocate",
+     "לתמוך, לקדם"
+    ]
+   ]
+  },
+  {
+   "id": "sc-h02",
+   "subtype": "contrast",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "Far from being ______, the professor's criticism was carefully reasoned and backed by extensive evidence.",
+   "options": [
+    "meticulous",
+    "gratuitous",
+    "substantiated",
+    "prudent"
+   ],
+   "answer": 1,
+   "explanations": [
+    "meticulous = קפדני. זו כמעט מילה נרדפת ל-carefully reasoned, אבל Far from הופך את הכיוון.",
+    "רמז: Far from being = רחוק מלהיות, כלומר ההפך ממה שבא אחר כך. הביקורת מנומקת ומבוססת → החסר הוא 'לא מוצדק': gratuitous.",
+    "substantiated = מבוסס. זה בדיוק מה שהביקורת כן הייתה, ולכן לא מתאים אחרי Far from.",
+    "prudent = נבון, זהיר. גם תכונה חיובית שמתאימה לביקורת מנומקת, אין ניגוד."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "opposite",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "gratuitous",
+     "לא מוצדק, מיותר"
+    ],
+    [
+     "meticulous",
+     "קפדני"
+    ],
+    [
+     "substantiated",
+     "מבוסס"
+    ],
+    [
+     "far from",
+     "רחוק מלהיות, ההפך מ-"
+    ]
+   ]
+  },
+  {
+   "id": "sc-h03",
+   "subtype": "contrast",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "The new regulations were intended to ______ the environmental damage caused by mining, but critics argue they merely postponed it.",
+   "options": [
+    "exacerbate",
+    "mitigate",
+    "corroborate",
+    "emulate"
+   ],
+   "answer": 1,
+   "explanations": [
+    "exacerbate = להחמיר. תקנות לא נועדו להחמיר נזק.",
+    "הכוונה הייתה חיובית (להפחית את הנזק), וה-but מראה שבפועל רק דחו אותו. mitigate = למתן, להקל.",
+    "corroborate = לאשש (עדות, טענה). לא עושים את זה לנזק.",
+    "emulate = לחקות. לא מתאים לנזק."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "wrong_meaning",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "mitigate",
+     "למתן, להקל"
+    ],
+    [
+     "exacerbate",
+     "להחמיר"
+    ],
+    [
+     "corroborate",
+     "לאשש"
+    ],
+    [
+     "emulate",
+     "לחקות"
+    ]
+   ]
+  },
+  {
+   "id": "sc-h04",
+   "subtype": "contrast",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "Despite his reputation for being ______, the CEO anonymously donated most of his fortune to charity.",
+   "options": [
+    "parsimonious",
+    "magnanimous",
+    "candid",
+    "diligent"
+   ],
+   "answer": 0,
+   "explanations": [
+    "רמז: Despite = ניגוד. הוא תרם את רוב הונו, אז המוניטין היה הפוך מנדיבות. parsimonious = קמצן.",
+    "magnanimous = נדיב. מתאים לתרומה, אבל אז אין ניגוד, ו-Despite דורש ניגוד. המסיח הקלאסי.",
+    "candid = גלוי לב. אין קשר בין כנות לתרומה, וגם אין ניגוד.",
+    "diligent = חרוץ. לא סותר תרומה."
+   ],
+   "traps": [
+    null,
+    "wrong_logic",
+    "wrong_meaning",
+    "wrong_logic"
+   ],
+   "kw": [
+    [
+     "parsimonious",
+     "קמצן"
+    ],
+    [
+     "magnanimous",
+     "נדיב, רחב לב"
+    ],
+    [
+     "candid",
+     "כן, גלוי"
+    ],
+    [
+     "diligent",
+     "חרוץ"
+    ]
+   ]
+  },
+  {
+   "id": "sc-h05",
+   "subtype": "cause",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "The evidence against the defendant was largely ______; no witness had actually seen him at the scene.",
+   "options": [
+    "conclusive",
+    "circumstantial",
+    "incontrovertible",
+    "contemporaneous"
+   ],
+   "answer": 1,
+   "explanations": [
+    "conclusive = חד-משמעי, מכריע. ההפך: אין אף עד ישיר.",
+    "החלק השני מסביר: אף עד לא ראה אותו → אין ראיה ישירה. circumstantial = נסיבתי.",
+    "incontrovertible = שאין להפריך. ההפך: ראיות ללא עד ישיר הן חלשות יותר.",
+    "contemporaneous = בן אותה תקופה, באותו זמן. לא אומר כלום על חוזק הראיות."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "opposite",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "circumstantial",
+     "נסיבתי"
+    ],
+    [
+     "incontrovertible",
+     "שאין להפריך"
+    ],
+    [
+     "conclusive",
+     "חד-משמעי"
+    ],
+    [
+     "defendant",
+     "נאשם"
+    ]
+   ]
+  },
+  {
+   "id": "sc-h06",
+   "subtype": "contrast",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "Scientists were initially ______ the startling results, but repeated experiments eventually ______ their doubts.",
+   "options": [
+    "skeptical of / dispelled",
+    "enamored of / reinforced",
+    "wary of / aggravated",
+    "convinced by / allayed"
+   ],
+   "answer": 0,
+   "explanations": [
+    "their doubts = היו להם ספקות → בהתחלה skeptical (ספקנים). but + ניסויים חוזרים → הספקות נעלמו: dispelled = הפיגו.",
+    "enamored of = מאוהבים ב-. סותר את doubts. וגם reinforced (חיזקו) לא מתאים ל-but.",
+    "wary of = חשדנים כלפי, מתאים לחסר הראשון. אבל aggravated (החמירו) את הספקות לא יוצר ניגוד עם but.",
+    "allayed (הרגיעו) מתאים לחסר השני, אבל convinced by סותר את המילה doubts. מספיק חסר אחד שגוי כדי לפסול."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "wrong_logic",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "skeptical",
+     "ספקן"
+    ],
+    [
+     "dispel",
+     "להפיג, לפזר"
+    ],
+    [
+     "allay",
+     "להרגיע (חשש)"
+    ],
+    [
+     "enamored of",
+     "מאוהב ב-"
+    ],
+    [
+     "wary",
+     "חשדן, זהיר"
+    ]
+   ]
+  },
+  {
+   "id": "sc-h07",
+   "subtype": "cause",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "The professor's lectures were so ______ that students often left the hall more confused than when they had entered.",
+   "options": [
+    "lucid",
+    "abstruse",
+    "engaging",
+    "concise"
+   ],
+   "answer": 1,
+   "explanations": [
+    "lucid = בהיר. ההפך: הרצאה בהירה לא מבלבלת.",
+    "so ___ that = כל כך ___ ש... (תוצאה). התוצאה: הסטודנטים יצאו מבולבלים יותר → abstruse = מופשט וקשה להבנה.",
+    "engaging = מרתק. הרצאה מרתקת לא מבלבלת.",
+    "concise = תמציתי. קיצור לא גורם לבלבול."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "wrong_meaning",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "abstruse",
+     "סתום, קשה להבנה"
+    ],
+    [
+     "lucid",
+     "בהיר"
+    ],
+    [
+     "concise",
+     "תמציתי"
+    ],
+    [
+     "engaging",
+     "מרתק"
+    ]
+   ]
+  },
+  {
+   "id": "sc-h08",
+   "subtype": "contrast",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "Rather than ______ the conflict, the mediator's intervention only served to inflame tensions further.",
+   "options": [
+    "defusing",
+    "provoking",
+    "prolonging",
+    "documenting"
+   ],
+   "answer": 0,
+   "explanations": [
+    "Rather than = במקום. ההתערבות הלהיטה את המתיחות, ובמקום מה? ההפך של להלהיט: defuse = לנטרל, להרגיע (כמו לנטרל פצצה).",
+    "provoking = לעורר, להתסיס. זה בדיוק מה שקרה (inflame), אז אין ניגוד עם Rather than.",
+    "prolonging = להאריך. לא ההפך של להלהיט, ולכן אין ניגוד ברור.",
+    "documenting = לתעד. אין קשר לוגי."
+   ],
+   "traps": [
+    null,
+    "wrong_logic",
+    "wrong_logic",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "defuse",
+     "לנטרל, להרגיע"
+    ],
+    [
+     "inflame",
+     "להלהיט, להבעיר"
+    ],
+    [
+     "mediator",
+     "מתווך"
+    ],
+    [
+     "provoke",
+     "לעורר, להתגרות"
+    ]
+   ]
+  },
+  {
+   "id": "sc-h09",
+   "subtype": "context",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "The politician's ______ remarks, which seemed designed to stir up anger among his supporters, were condemned by leaders of all parties.",
+   "options": [
+    "conciliatory",
+    "inflammatory",
+    "innocuous",
+    "tentative"
+   ],
+   "answer": 1,
+   "explanations": [
+    "conciliatory = מפייס. ההפך: הדברים נועדו לעורר כעס.",
+    "ההגדרה בתוך המשפט: designed to stir up anger (נועדו לעורר כעס) → inflammatory = מסית, מלבה יצרים.",
+    "innocuous = תמים, לא מזיק. לא היו מגנים דברים תמימים.",
+    "tentative = מהוסס. מהוססות לא מעוררת כעס."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "opposite",
+    "wrong_meaning"
+   ],
+   "kw": [
+    [
+     "inflammatory",
+     "מסית, מלבה יצרים"
+    ],
+    [
+     "conciliatory",
+     "מפייס"
+    ],
+    [
+     "innocuous",
+     "תמים, לא מזיק"
+    ],
+    [
+     "condemn",
+     "לגנות"
+    ]
+   ]
+  },
+  {
+   "id": "sc-h10",
+   "subtype": "context",
+   "difficulty": 5,
+   "hardVocab": true,
+   "question": "Scientists warn that some effects of climate change may soon become ______, meaning that no amount of effort will be able to reverse them.",
+   "options": [
+    "tentative",
+    "irrevocable",
+    "sporadic",
+    "benign"
+   ],
+   "answer": 1,
+   "explanations": [
+    "tentative = זמני, מהוסס. ההפך ממשהו שאי אפשר לבטל.",
+    "meaning that = כלומר, ההגדרה באה מיד: אי אפשר להפוך אותן → irrevocable = בלתי הפיך, סופי.",
+    "sporadic = ספורדי, מזדמן. לא קשור להפיכות.",
+    "benign = לא מזיק. לא מתאים לאזהרה."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "wrong_meaning",
+    "tone"
+   ],
+   "kw": [
+    [
+     "irrevocable",
+     "בלתי הפיך"
+    ],
+    [
+     "sporadic",
+     "ספורדי, לא סדיר"
+    ],
+    [
+     "benign",
+     "לא מזיק, שפיר"
+    ],
+    [
+     "tentative",
+     "זמני, מהוסס"
+    ]
+   ]
   }
  ]
 }

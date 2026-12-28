@@ -194,6 +194,8 @@ function home() {
   h += `<div class="list">${rowLink(sim ? '#/exam' : '#/sim', '⏱️', 'סימולציה מלאה', sim ? `סימולציה ${sim.sim} פתוחה, השעון רץ. לחץ כדי להמשיך` : `2 מבחנים עם שעון והקראה${simDone ? ` · סיימת ${simDone}/2` : ''}`)}</div>`;
   h += '<div class="section-title">פרקים</div><div class="list">';
   MAIN.forEach(ch => { const s = chStats(ch); h += rowLink(`#/ch/${ch}`, CHAPTERS[ch].icon, CHAPTERS[ch].name, `${s.seen}/${s.total} שאלות נענו`, pctBadge(s.pct)); });
+  const hp = hardPool('both', 'all'), hs = hp.filter(q => S.stats[q.id]).length;
+  h += rowLink('#/hard', '🔥', 'סופר קשה', `השלמה + ניסוח מחדש עם מילים קשות · ${hs}/${hp.length} נענו`);
   const vs = vocStats();
   h += rowLink('#/vocab', '🗂️', 'אוצר מילים', `${vs.known}/${vs.total} מילים ידועות${vs.due ? ` · ${vs.due} לחזרה היום` : ''}`);
   h += '</div><div class="section-title">עוד</div><div class="list">';
@@ -208,6 +210,31 @@ function home() {
 }
 
 const pickState = {};
+/* ---------- "super hard": hardest completion + restatement questions, both banks ---------- */
+const hardPool = (sec, lvl) => ['completion', 'restatement'].filter(ch => sec === 'both' || sec === ch)
+  .flatMap(ch => (D.byCh[ch] || []).filter(q => !simReserved(q.id) && (lvl === 'vocab' ? q.hardVocab : q.difficulty >= 4)));
+const hardSt = { sec: 'both', lvl: 'all', n: 10 };
+function hardPage() {
+  setTop('🔥 סופר קשה', '#/');
+  const st = hardSt, pool = hardPool(st.sec, st.lvl);
+  const unseen = pool.filter(q => !S.stats[q.id]).length, wrong = pool.filter(q => S.stats[q.id] && !S.stats[q.id].last).length;
+  const chip = (k, v, label, cnt) => `<button class="chip ${st[k] === v ? 'on' : ''}" data-${k}="${v}">${label}${cnt != null ? `<span class="cnt">${cnt}</span>` : ''}</button>`;
+  let h = '<div class="card small">השאלות הכי קשות משני הפרקים. רובן נשענות על מילה קשה שאולי לא תכיר. <b>המטרה: לפתור גם בלי להכיר את המילה.</b><br>1. סמן את מילת הקישור (despite, far from, rather than...).<br>2. השלם בעצמך מילה בעברית, או בנה את שלד המשפט.<br>3. פסול תשובות שמוסיפות מידע או הופכות כיוון.</div>';
+  h += '<div class="card"><h4>פרק</h4><div class="chips">';
+  h += chip('sec', 'both', 'שניהם', hardPool('both', st.lvl).length) + chip('sec', 'completion', 'השלמת משפטים', hardPool('completion', st.lvl).length) + chip('sec', 'restatement', 'ניסוח מחדש', hardPool('restatement', st.lvl).length);
+  h += '</div><h4>סוג קושי</h4><div class="chips">';
+  h += chip('lvl', 'all', 'הכל (מילים + מבנה)', hardPool(st.sec, 'all').length) + chip('lvl', 'vocab', 'מילים קשות בלבד', hardPool(st.sec, 'vocab').length);
+  h += '</div><h4>מספר שאלות</h4><div class="chips">';
+  [5, 10, 20].forEach(n => h += chip('n', n, String(n)));
+  h += `</div><div class="small muted">במאגר: ${pool.length} · לא נראו: ${unseen} · שגויות אחרונות: ${wrong}</div></div>`;
+  h += `<div class="list">${rowLink('#/vocab/mine', '⭐', 'מילים שלי לתרגול', 'המילים הקשות מהתרגולים')}${rowLink('#/theory/traps', '🪤', 'מילון המלכודות', '')}</div>`;
+  app.innerHTML = h;
+  setBottom(`<button class="btn" id="startBtn" ${pool.length ? '' : 'disabled'}>התחל (${Math.min(st.n, pool.length)})</button>`);
+  app.querySelectorAll('[data-sec]').forEach(b => b.onclick = () => { st.sec = b.dataset.sec; hardPage(); });
+  app.querySelectorAll('[data-lvl]').forEach(b => b.onclick = () => { st.lvl = b.dataset.lvl; hardPage(); });
+  app.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { st.n = +b.dataset.n; hardPage(); });
+  $('#startBtn').onclick = () => startSession(pick(pool, st.n, false), 'סופר קשה', '#/hard');
+}
 function chapter(ch) {
   const C = CHAPTERS[ch]; if (!C) return go('#/');
   setTop(C.name, C.isNew ? '#/new' : '#/');
@@ -647,7 +674,7 @@ function wordPage(w) {
 /* ---------- router ---------- */
 const ROUTES = [
   [/^$/, home], [/^ch\/(\w+)$/, chapter], [/^theory\/([\w-]+)$/, theory], [/^quiz$/, quiz], [/^results$/, results],
-  [/^notebook$/, notebook], [/^vocab$/, vocabHome], [/^vocab\/session$/, vocabSession], [/^vocab\/mine$/, myWordsPage], [/^vocab\/w\/(.+)$/, wordPage], [/^new$/, newChapters], [/^import$/, importView], [/^my\/([\w-]+)$/, unlock],
+  [/^notebook$/, notebook], [/^vocab$/, vocabHome], [/^vocab\/session$/, vocabSession], [/^vocab\/mine$/, myWordsPage], [/^hard$/, hardPage], [/^vocab\/w\/(.+)$/, wordPage], [/^new$/, newChapters], [/^import$/, importView], [/^my\/([\w-]+)$/, unlock],
   [/^sim$/, simHome], [/^exam$/, exam], [/^simres\/(\d+)$/, simResults],
 ];
 function render() {

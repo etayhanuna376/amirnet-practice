@@ -1761,6 +1761,430 @@
      "המפלגה השלטת"
     ]
    ]
+  },
+  {
+   "id": "rs-h01",
+   "subtype": "contrast",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "The committee's decision, though ostensibly based on budgetary concerns, was widely believed to be politically motivated.",
+   "options": [
+    "Although the committee claimed its decision was financial, many people thought politics was the real reason.",
+    "Many believed the committee's decision was based on budgetary concerns rather than politics.",
+    "The committee openly admitted that its decision was motivated by both financial and political concerns.",
+    "Because of budget cuts, the committee was forced to make a decision that turned out to be politically unpopular."
+   ],
+   "answer": 0,
+   "explanations": [
+    "ostensibly = לכאורה, לפי מה שנטען. שלד: לכאורה תקציבי, אבל רבים האמינו שהסיבה פוליטית. claimed = ostensibly, the real reason = politically motivated.",
+    "הפוך: לפי המקור רבים האמינו שהסיבה פוליטית, לא תקציבית.",
+    "מוסיף מידע: במקור הוועדה לא הודתה בשום דבר, זו אמונה של אנשים אחרים.",
+    "מוסיף סיבה (קיצוצים) ותוצאה (לא פופולרי) שלא נאמרו. במקור politically motivated = מניע פוליטי, לא 'לא פופולרי'."
+   ],
+   "traps": [
+    null,
+    "opposite",
+    "added_info",
+    "added_info"
+   ],
+   "kw": [
+    [
+     "ostensibly",
+     "לכאורה"
+    ],
+    [
+     "budgetary",
+     "תקציבי"
+    ],
+    [
+     "motivated",
+     "מונע, בעל מניע"
+    ]
+   ]
+  },
+  {
+   "id": "rs-h02",
+   "subtype": "degree",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "Rarely has a scientific theory been so thoroughly vindicated by subsequent discoveries as was Wegener's theory of continental drift.",
+   "options": [
+    "Wegener's theory was rarely accepted by scientists, despite later discoveries supporting it.",
+    "Few scientific theories have been proven correct by later findings to the extent that Wegener's theory was.",
+    "Later discoveries showed that Wegener's theory, like most scientific theories, was only partly correct.",
+    "Wegener's theory was one of the few theories that led directly to new discoveries."
+   ],
+   "answer": 1,
+   "explanations": [
+    "מלכודת המילה rarely: במקור rarely מתייחס לתאוריות אחרות, לא לקבלת התאוריה של וגנר.",
+    "Rarely has... so... as = לעיתים רחוקות תאוריה הוצדקה כל כך כמו. vindicated = הוצדקה, הוכחה כנכונה; subsequent = מאוחר יותר. Few theories... to the extent = אותו רעיון.",
+    "הפוך: thoroughly vindicated = הוכחה לגמרי, לא 'רק חלקית'.",
+    "היפוך סיבה ותוצאה: במקור התגליות הוכיחו את התאוריה, לא התאוריה הובילה לתגליות."
+   ],
+   "traps": [
+    "keyword",
+    null,
+    "opposite",
+    "reversed_cause"
+   ],
+   "kw": [
+    [
+     "vindicate",
+     "להצדיק, להוכיח שצדק"
+    ],
+    [
+     "subsequent",
+     "מאוחר יותר, שבא אחרי"
+    ],
+    [
+     "thoroughly",
+     "לגמרי, ביסודיות"
+    ]
+   ]
+  },
+  {
+   "id": "rs-h03",
+   "subtype": "degree",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "The author's latest novel is hardly the masterpiece that critics have made it out to be.",
+   "options": [
+    "Critics have not yet acknowledged that the author's latest novel is a masterpiece.",
+    "According to critics, the author's latest novel is barely better than his earlier ones.",
+    "The author's latest novel is far from being as excellent as critics claim it is.",
+    "Critics find it hard to decide whether the novel is a masterpiece."
+   ],
+   "answer": 2,
+   "explanations": [
+    "הפוך: במקור המבקרים כן טוענים שזו יצירת מופת. הכותב הוא שחולק עליהם.",
+    "החלפת תפקידים ומוסיף השוואה לספרים קודמים שלא קיימת. hardly כאן = כלל לא, לא 'בקושי טוב יותר'.",
+    "hardly = כמעט לא, כלל לא; make it out to be = לטעון שמשהו הוא. כלומר הספר רחוק מלהיות מה שהמבקרים טוענים. far from = hardly, claim = made it out to be.",
+    "מלכודת המילה hard: hardly לא קשור לקושי להחליט."
+   ],
+   "traps": [
+    "opposite",
+    "roles",
+    null,
+    "similar_form"
+   ],
+   "kw": [
+    [
+     "hardly",
+     "כמעט לא, כלל לא"
+    ],
+    [
+     "make it out to be",
+     "לטעון, להציג כ-"
+    ],
+    [
+     "masterpiece",
+     "יצירת מופת"
+    ]
+   ]
+  },
+  {
+   "id": "rs-h04",
+   "subtype": "condition",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "Had the engineers heeded the early warnings about the bridge's structural flaws, the collapse might have been averted.",
+   "options": [
+    "The engineers ignored the warnings, and as a result the bridge collapsed despite their efforts.",
+    "If the engineers had paid attention to the initial warnings about the bridge's weaknesses, the collapse could perhaps have been prevented.",
+    "The early warnings about the bridge were inaccurate, so the engineers could not have prevented the collapse.",
+    "Even though the engineers listened to the warnings, they were unable to prevent the bridge from collapsing."
+   ],
+   "answer": 1,
+   "explanations": [
+    "קרוב, אבל הופך 'might have' (אולי) לוודאות as a result, ומוסיף despite their efforts, שלא נאמר.",
+    "Had... = If... had (תנאי שלא התקיים). heed = לשים לב, להתחשב; avert = למנוע. might = could perhaps שומר על מידת הוודאות.",
+    "מוסיף מידע: במקור לא נאמר שהאזהרות היו שגויות, וההפך: אם היו מקשיבים אולי היה נמנע.",
+    "הפוך: במקור הם לא הקשיבו (Had they heeded = אילו הקשיבו)."
+   ],
+   "traps": [
+    "certainty",
+    null,
+    "added_info",
+    "negation"
+   ],
+   "kw": [
+    [
+     "heed",
+     "לשים לב, להתחשב ב-"
+    ],
+    [
+     "avert",
+     "למנוע"
+    ],
+    [
+     "flaw",
+     "פגם"
+    ],
+    [
+     "structural",
+     "מבני"
+    ]
+   ]
+  },
+  {
+   "id": "rs-h05",
+   "subtype": "degree",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "The scale of the destruction caused by the earthquake was unfathomable to those who had not witnessed it firsthand.",
+   "options": [
+    "Those who witnessed the earthquake firsthand were unable to describe the scale of the destruction.",
+    "The destruction caused by the earthquake was far greater than experts had predicted.",
+    "People who had not seen the earthquake's destruction for themselves could not imagine how great it was.",
+    "Only people who had seen the destruction themselves could believe that an earthquake had caused it."
+   ],
+   "answer": 2,
+   "explanations": [
+    "החלפת תפקידים: במקור אלה שלא ראו לא יכלו לתפוס, וכאן אלה שכן ראו לא יכלו לתאר.",
+    "מוסיף מידע: אין במקור תחזית של מומחים. מלכודת: נשמע הגיוני, אבל זה בדיוק 'מוסיף מידע' כמו בשאלה שנפלת בה.",
+    "unfathomable = שלא ניתן לתפוס, לדמיין (fathom = להבין עד הסוף). firsthand = במו עיניהם = for themselves.",
+    "עיוות: במקור לא היה ספק שרעידת האדמה גרמה להרס, השאלה היא היקף ההרס."
+   ],
+   "traps": [
+    "roles",
+    "added_info",
+    null,
+    "distortion"
+   ],
+   "kw": [
+    [
+     "unfathomable",
+     "שלא ניתן לתפוס או לדמיין"
+    ],
+    [
+     "fathom",
+     "לרדת לעומק, להבין"
+    ],
+    [
+     "firsthand",
+     "ממקור ראשון, במו עיניו"
+    ],
+    [
+     "witness",
+     "לחזות ב-, להיות עד"
+    ]
+   ]
+  },
+  {
+   "id": "rs-h06",
+   "subtype": "cause",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "The government accused foreign agents of fomenting unrest among the country's workers.",
+   "options": [
+    "According to the government, foreign agents were trying to calm the workers' anger.",
+    "The government claimed that foreign agents were stirring up discontent among the workers.",
+    "Foreign agents accused the government of causing the workers to strike.",
+    "The government blamed the workers' unrest on foreign economic policies."
+   ],
+   "answer": 1,
+   "explanations": [
+    "הפוך: foment = ללבות, להסית, לא להרגיע. אם לא מכירים: accused (האשימה) מרמז שהסוכנים עשו משהו רע.",
+    "foment = ללבות, לעורר (מהומות); unrest = אי-שקט. stir up discontent = אותו רעיון.",
+    "החלפת תפקידים: במקור הממשלה מאשימה את הסוכנים.",
+    "עיוות: במקור סוכנים זרים (אנשים), לא מדיניות כלכלית זרה."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "roles",
+    "distortion"
+   ],
+   "kw": [
+    [
+     "foment",
+     "ללבות, להסית"
+    ],
+    [
+     "unrest",
+     "אי-שקט, מהומות"
+    ],
+    [
+     "accuse of",
+     "להאשים ב-"
+    ],
+    [
+     "discontent",
+     "חוסר שביעות רצון"
+    ]
+   ]
+  },
+  {
+   "id": "rs-h07",
+   "subtype": "comparison",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "The city's architectural splendor is rivalled only by the richness of its culinary tradition.",
+   "options": [
+    "The city's architecture is more impressive than its food.",
+    "Apart from its cuisine, nothing in the city is as impressive as its architecture.",
+    "The city's food and architecture compete for the attention of tourists.",
+    "The city is famous for its architecture, but its cuisine is rather ordinary."
+   ],
+   "answer": 1,
+   "explanations": [
+    "שינוי השוואה: rivalled by = מתחרה בו, שווה לו. במקור הם בערך שווים, לא שהארכיטקטורה עדיפה.",
+    "rivalled only by = רק דבר אחד משתווה לו. כלומר חוץ מהמטבח, שום דבר בעיר לא מרשים כמו הארכיטקטורה. splendor = הדר; culinary = קולינרי, של אוכל.",
+    "פירוש מילולי של rival (מתחרה) ומוסיף תיירים שלא הוזכרו.",
+    "הפוך: במקור המטבח עשיר מאוד (richness), לא רגיל."
+   ],
+   "traps": [
+    "quantifier",
+    null,
+    "literal",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "rivalled only by",
+     "רק X משתווה לו"
+    ],
+    [
+     "splendor",
+     "הדר, פאר"
+    ],
+    [
+     "culinary",
+     "קולינרי, של בישול"
+    ],
+    [
+     "cuisine",
+     "מטבח (סגנון בישול)"
+    ]
+   ]
+  },
+  {
+   "id": "rs-h08",
+   "subtype": "contrast",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "Notwithstanding the minister's assurances, the public remained apprehensive about the safety of the new reactor.",
+   "options": [
+    "Because the minister had reassured them, the public stopped worrying about the reactor.",
+    "The public was concerned about the reactor, so the minister tried to reassure them.",
+    "In spite of the minister's promises, people continued to feel anxious about whether the new reactor was safe.",
+    "The minister was worried that the public would not accept the new reactor."
+   ],
+   "answer": 2,
+   "explanations": [
+    "הפוך: notwithstanding = למרות, ולכן הציבור המשיך לדאוג. וגם Because הופך ניגוד לסיבה.",
+    "מוסיף קשר סיבתי: במקור לא נאמר שהשר הרגיע בגלל הדאגה. המקור מדגיש ניגוד, לא סיבה ותוצאה.",
+    "Notwithstanding = In spite of; assurances = הבטחות; remained apprehensive = continued to feel anxious.",
+    "החלפת תפקידים: במקור הציבור חושש, לא השר."
+   ],
+   "traps": [
+    "opposite",
+    "reversed_cause",
+    null,
+    "roles"
+   ],
+   "kw": [
+    [
+     "notwithstanding",
+     "למרות"
+    ],
+    [
+     "apprehensive",
+     "חושש, מודאג"
+    ],
+    [
+     "assurance",
+     "הבטחה, הרגעה"
+    ],
+    [
+     "reactor",
+     "כור"
+    ]
+   ]
+  },
+  {
+   "id": "rs-h09",
+   "subtype": "condition",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "To ignore the committee's recommendations now would be tantamount to admitting that the entire inquiry had been a waste of time.",
+   "options": [
+    "The committee admitted that its inquiry had been a waste of time.",
+    "Ignoring the committee's recommendations at this point would amount to an admission that the whole investigation was pointless.",
+    "If the committee's recommendations are ignored, a new inquiry will have to be held.",
+    "The recommendations were ignored because the inquiry had taken too much time."
+   ],
+   "answer": 1,
+   "explanations": [
+    "הופך היפותזה לעובדה: במקור would be (היה שקול ל-), אף אחד לא הודה בפועל.",
+    "tantamount to = שקול ל-, כמוהו כ- = amount to. inquiry = investigation, waste of time = pointless.",
+    "מוסיף מידע: חקירה חדשה לא הוזכרה.",
+    "הופך היפותזה לעובדה בעבר (were ignored) ומוסיף סיבה (לקח יותר מדי זמן)."
+   ],
+   "traps": [
+    "certainty",
+    null,
+    "added_info",
+    "time_change"
+   ],
+   "kw": [
+    [
+     "tantamount to",
+     "שקול ל-, כמוהו כ-"
+    ],
+    [
+     "inquiry",
+     "חקירה, ועדת חקירה"
+    ],
+    [
+     "amount to",
+     "להיות שווה ערך ל-"
+    ]
+   ]
+  },
+  {
+   "id": "rs-h10",
+   "subtype": "contrast",
+   "difficulty": 5,
+   "hardVocab": true,
+   "sentence": "Scientists are only beginning to fathom the intricate mechanisms by which the brain consolidates memories during sleep.",
+   "options": [
+    "Scientists have recently discovered that the brain stores memories only while we sleep.",
+    "The way the brain strengthens memories during sleep is so complex that scientists have stopped studying it.",
+    "Scientists have long understood how the brain organizes memories while we sleep.",
+    "Researchers have just started to understand the complex processes through which the brain reinforces memories while we sleep."
+   ],
+   "answer": 3,
+   "explanations": [
+    "מוסיף מידע וקיצוני: only while we sleep לא נאמר. במקור only מתייחס ל'רק מתחילים'.",
+    "מוסיף מידע: אף אחד לא הפסיק לחקור, ההפך, רק מתחילים להבין.",
+    "שינוי זמן: have long understood (מבינים מזמן) הוא ההפך מ-only beginning (רק מתחילים).",
+    "fathom = להבין לעומק; intricate = מורכב, מסובך; consolidate = לגבש, לחזק. only beginning = just started."
+   ],
+   "traps": [
+    "extreme",
+    "added_info",
+    "time_change",
+    null
+   ],
+   "kw": [
+    [
+     "fathom",
+     "להבין לעומק"
+    ],
+    [
+     "intricate",
+     "מורכב, סבוך"
+    ],
+    [
+     "consolidate",
+     "לגבש, לחזק"
+    ],
+    [
+     "mechanism",
+     "מנגנון"
+    ]
+   ]
   }
  ]
 }
