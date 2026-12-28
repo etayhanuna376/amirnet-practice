@@ -1,0 +1,56 @@
+{
+  "sims": [
+    { "id": 1, "sections": [
+      { "type": "completion", "ids": ["my-sc-01-7", "my-sc-04-7", "my-sc-09-7", "my-sc-15-7"] },
+      { "type": "completion", "ids": ["my-sc-01-8", "my-sc-05-7", "my-sc-08-8", "my-sc-14-8"] },
+      { "type": "reading", "ids": ["my-rc-13-q1", "my-rc-13-q2", "my-rc-13-q3", "my-rc-13-q4", "my-rc-13-q5"] },
+      { "type": "restatement", "ids": ["my-rs-03-4", "my-rs-12-4", "my-rs-16-4"] },
+      { "type": "restatement", "ids": ["my-rs-09-4", "my-rs-10-4", "my-rs-20-4"] },
+      { "type": "completion", "ids": ["my-sc-09-8", "my-sc-06-8", "my-sc-14-7", "my-sc-18-7"] },
+      { "type": "grammar", "exp": true, "ids": ["gx-01", "gx-02", "gx-03", "gx-04"] },
+      { "type": "typed", "exp": true, "ids": ["wx-01", "wx-02", "wx-03", "wx-04"] }
+    ] },
+    { "id": 2, "sections": [
+      { "type": "completion", "ids": ["my-sc-03-8", "my-sc-16-7", "my-sc-07-7", "my-sc-12-7"] },
+      { "type": "completion", "ids": ["my-sc-13-7", "my-sc-08-7", "my-sc-05-8", "my-sc-17-7"] },
+      { "type": "reading", "ids": ["my-rc-03-q1", "my-rc-03-q2", "my-rc-03-q3", "my-rc-03-q4", "my-rc-03-q5"] },
+      { "type": "restatement", "ids": ["my-rs-07-4", "my-rs-14-4", "my-rs-01-4"] },
+      { "type": "restatement", "ids": ["my-rs-05-4", "my-rs-15-4", "my-rs-18-4"] },
+      { "type": "completion", "ids": ["my-sc-18-8", "my-sc-13-8", "my-sc-17-8", "my-sc-19-7"] },
+      { "type": "listening", "exp": true, "ids": ["lx-01", "lx-02", "lx-03", "lx-04"] },
+      { "type": "grammar", "exp": true, "ids": ["gx-05", "gx-06", "gx-07", "gx-08"] }
+    ] }
+  ],
+  "questions": [
+    { "id": "gx-01", "chapter": "grammar", "subtype": "passive", "question": "The bridge ______ before the winter storms begin.", "options": ["must be repaired", "must repairing", "has to repair", "needs repaired"], "answer": 0,
+      "explanations": ["הגשר לא מתקן, אלא מתוקן. אחרי must בסביל: must be + V3.", "אחרי must בא פועל בצורת הבסיס, לא ing.", "פעיל: המשמעות היא שהגשר צריך לתקן משהו.", "needs דורש to be repaired או repairing."], "traps": [null, "grammar", "roles", "grammar"], "kw": [["repair", "לתקן"]] },
+    { "id": "gx-02", "chapter": "grammar", "subtype": "clauses", "question": "Hardly ______ when the fire alarm went off.", "options": ["the lecture had begun", "had the lecture begun", "the lecture has begun", "did the lecture began"], "answer": 1,
+      "explanations": ["אחרי Hardly בתחילת משפט חייבים היפוך: עוזר לפני הנושא.", "Hardly + had + נושא + V3 ... when: \"ההרצאה רק התחילה כש...\".", "אין היפוך, וגם has לא מתאים לאירוע שקדם לעבר.", "אחרי did הפועל חוזר לצורת הבסיס (begin), וכאן צריך past perfect."], "traps": ["grammar", null, "time_change", "grammar"], "kw": [["hardly", "בקושי / רק מה ש..."]] },
+    { "id": "gx-03", "chapter": "grammar", "subtype": "clauses", "question": "Scientists are still not sure ______ such long distances without getting lost.", "options": ["how do birds travel", "how birds are travel", "how birds travel", "how travelling birds"], "answer": 2,
+      "explanations": ["בשאלה עקיפה אין היפוך ואין do.", "אי אפשר לשלב are עם פועל בצורת הבסיס.", "שאלה עקיפה: מילת שאלה + נושא + פועל, כמו במשפט רגיל.", "חסר פועל בחלק הזה של המשפט."], "traps": ["grammar", "grammar", null, "grammar"], "kw": [["distance", "מרחק"]] },
+    { "id": "gx-04", "chapter": "grammar", "subtype": "clauses", "question": "The museum, ______ more than a century ago, attracts thousands of visitors a year.", "options": ["it was founded", "which founded", "was founded", "founded"], "answer": 3,
+      "explanations": ["it פותח משפט חדש, ואי אפשר להכניס אותו בין פסיקים בלי מילת קישור.", "פעיל: המוזיאון לא ייסד משהו. צריך which was founded.", "חסר which. למשפט כבר יש פועל ראשי: attracts.", "קיצור של which was founded: \"שנוסד לפני יותר ממאה שנה\"."], "traps": ["grammar", "roles", "grammar", null], "kw": [["found (founded)", "לייסד"]] },
+    { "id": "gx-05", "chapter": "grammar", "subtype": "conditional", "question": "If the company had invested in training, it ______ so many skilled workers.", "options": ["will not lose", "had not lost", "would not have lost", "does not lose"], "answer": 2,
+      "explanations": ["עתיד מתאים לתנאי אמיתי (If + present).", "had + V3 בא רק בחלק של ה-If.", "תנאי שלישי: If + had V3, ובחלק השני would have + V3.", "הווה לא מתאים לתנאי על העבר."], "traps": ["condition", "grammar", null, "time_change"], "kw": [["invest", "להשקיע"], ["skilled", "מיומן"]] },
+    { "id": "gx-06", "chapter": "grammar", "subtype": "connectors", "question": "The new drug is ______ the one currently used in most hospitals.", "options": ["far more effective than", "much effective than", "the most effective from", "as more effective as"], "answer": 0,
+      "explanations": ["השוואה בין שניים: more + תואר + than. המילה far מחזקת (\"הרבה יותר\").", "חסר more: צריך much more effective than.", "the most משמש להשוואה בין רבים, ואחריו בא of או in ולא from.", "as...as בא עם תואר רגיל, בלי more."], "traps": [null, "grammar", "grammar", "grammar"], "kw": [["currently", "כיום"]] },
+    { "id": "gx-07", "chapter": "grammar", "subtype": "clauses", "question": "______ the instructions carefully, the technician was able to repair the machine within an hour.", "options": ["To have read him", "Having read", "Been reading", "He had read"], "answer": 1,
+      "explanations": ["him מיותר, ו-To have read לא מביע \"אחרי שקרא\".", "Having + V3 = \"אחרי שקרא\". הנושא (the technician) הוא זה שקרא.", "been לא יכול לפתוח את החלק הזה בלי having.", "שני משפטים מלאים לא מתחברים בפסיק בלבד."], "traps": ["grammar", null, "grammar", "grammar"], "kw": [["instructions", "הוראות"]] },
+    { "id": "gx-08", "chapter": "grammar", "subtype": "connectors", "question": "The report suggests that children who grow up with pets are ______ allergies later in life.", "options": ["less likely develop", "less likely developing", "unlikely they develop", "less likely to develop"], "answer": 3,
+      "explanations": ["חסר to: המבנה הוא likely to + פועל.", "אחרי likely בא to + צורת הבסיס, לא ing.", "אי אפשר להכניס כאן נושא נוסף (they).", "be (less) likely to + פועל = \"בעלי סיכוי (נמוך יותר) ל...\"."], "traps": ["grammar", "grammar", "grammar", null], "kw": [["likely to", "בעל סיכוי ל..."]] },
+
+    { "id": "wx-01", "type": "typed", "base": "decide", "question": "After weeks of debate, the committee finally reached a ______ about the new budget.", "accept": ["decision"], "explanation": "אחרי a צריך שם עצם. decide הופך ל-decision (עם s, לא d)." },
+    { "id": "wx-02", "type": "typed", "base": "danger", "question": "Swimming in this river can be extremely ______.", "accept": ["dangerous"], "explanation": "אחרי be + extremely צריך שם תואר: danger + ous." },
+    { "id": "wx-03", "type": "typed", "base": "wide", "question": "English is ______ spoken in the Netherlands, even among young children.", "accept": ["widely"], "explanation": "המילה מתארת את הפועל spoken, ולכן צריך תואר הפועל: wide + ly (ה-e נשארת)." },
+    { "id": "wx-04", "type": "typed", "base": "strong", "question": "The government took several steps to ______ ties with its neighbors.", "accept": ["strengthen"], "explanation": "אחרי to צריך פועל: strong הופך ל-strength ואז ל-strengthen (לחזק)." },
+
+    { "id": "lx-01", "type": "listening", "clip": "Many people believe that goldfish have a memory of only a few seconds. In fact, researchers have trained goldfish to come to a certain spot at feeding time, and the fish still remembered the signal several months later. These experiments show that the popular belief is", "question": "Choose the words that best continue the recording.", "options": ["widely accepted by scientists", "completely false", "only a few seconds long", "useful for training fish"], "answer": 1,
+      "explanations": ["הניסויים סותרים את האמונה, הם לא תומכים בה.", "הדגים זכרו אחרי חודשים, אז האמונה על זיכרון של שניות שגויה. In fact מסמן את הסתירה.", "\"כמה שניות\" מתאר את הזיכרון שמייחסים לדגים, לא את האמונה.", "אימון הדגים הוא חלק מהניסוי. האמונה עצמה לא עוזרת לו."], "traps": ["opposite", null, "keyword", "keyword"] },
+    { "id": "lx-02", "type": "listening", "clip": "Cities are usually warmer than the countryside around them. Concrete and asphalt absorb heat during the day and release it slowly at night, while trees and plants help cool the air. This is why some city governments are now trying to lower summer temperatures by", "question": "Choose the words that best continue the recording.", "options": ["building wider roads", "moving people to the countryside", "planting more trees", "turning off the lights at night"], "answer": 2,
+      "explanations": ["כבישים עשויים אספלט, שסופג חום. זה יחמם את העיר.", "האזור הכפרי הוזכר להשוואה, לא כפתרון.", "נאמר שעצים וצמחים מקררים את האוויר, ולכן זו הדרך להוריד טמפרטורה.", "תאורה לא הוזכרה."], "traps": ["opposite", "keyword", null, "not_mentioned"] },
+    { "id": "lx-03", "type": "listening", "clip": "When the first department stores opened in the nineteenth century, they offered something new: prices were fixed and clearly marked on every item. Before that, customers in most shops had to bargain with the seller. As a result, shopping in the new stores was faster, because customers no longer had to", "question": "Choose the words that best continue the recording.", "options": ["argue about the price", "pay for what they bought", "wait for the stores to open", "look at the price tags"], "answer": 0,
+      "explanations": ["bargain = להתמקח. כשהמחיר קבוע אין צורך להתווכח עליו.", "ברור שעדיין שילמו.", "שעות הפתיחה לא הוזכרו.", "הפוך: המחירים סומנו על כל פריט, אז דווקא הסתכלו עליהם."], "traps": [null, "wrong_logic", "not_mentioned", "opposite"] },
+    { "id": "lx-04", "type": "listening", "clip": "Coffee drinkers often say that they can't wake up without their morning cup. However, sleep experts advise waiting at least an hour after getting up, because the body naturally produces hormones that make us alert early in the morning. In other words, right after we wake up, coffee is", "question": "Choose the words that best continue the recording.", "options": ["the best way to become alert", "harmful to our sleep the next night", "more expensive than usual", "probably not really necessary"], "answer": 3,
+      "explanations": ["זו דעתם של שותי הקפה, והמומחים חולקים עליה.", "ההשפעה על הלילה הבא לא הוזכרה.", "המחיר לא הוזכר.", "הגוף מתעורר בעצמו בעזרת הורמונים, ולכן הקפה לא באמת נחוץ מיד אחרי הקימה."], "traps": ["opposite", "not_mentioned", "not_mentioned", null] }
+  ]
+}

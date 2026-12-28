@@ -66,7 +66,7 @@ const D = { q: {}, byCh: {}, passages: {}, vocab: [], vmap: {} };
 async function loadData() {
   const get = f => fetch(`data/${f}.json`, { cache: 'no-cache' }).then(r => r.json());
   const keys = Object.keys(CHAPTERS);
-  const [vocab, ...files] = await Promise.all([get('vocab').catch(() => []), ...keys.map(k => get(CHAPTERS[k].file).catch(() => ({ questions: [] })))]);
+  const [vocab, sim, ...files] = await Promise.all([get('vocab').catch(() => []), get('sim').catch(() => ({})), ...keys.map(k => get(CHAPTERS[k].file).catch(() => ({ questions: [] })))]);
   keys.forEach((ch, i) => {
     const f = files[i];
     (f.passages || []).forEach(p => D.passages[p.id] = p);
@@ -74,30 +74,42 @@ async function loadData() {
   });
   D.vocab = (vocab.words || vocab).map(v => Array.isArray(v) ? { w: v[0], pos: v[1], he: v[2], ex: v[3] } : v);
   D.vocab.forEach(v => D.vmap[v.w.toLowerCase()] = v);
+  loadSim(sim);
   applyBank(getJ(BKEY));
 }
 
 /* ---------- private questions: imported from the user's own file, kept only on this device ---------- */
 const BKEY = 'amirnet.private';
-const BANK_FIELD = { completion: 'question', restatement: 'sentence' };
-function parseBank(text) { // returns clean questions or throws
+const BANK_FIELD = { completion: 'question', restatement: 'sentence', reading: 'question' };
+function parseBank(text) { // returns clean { q: questions, p: passages } or throws
   const f = JSON.parse(text), str = x => typeof x === 'string' && x.trim() !== '';
   if (!f || f.type !== 'amirnet-private-bank' || !Array.isArray(f.questions) || !f.questions.length) throw new Error('format');
+  const passages = (Array.isArray(f.passages) ? f.passages : []).map(p => {
+    if (!/^my-[\w-]+$/.test(p.id) || !str(p.title) || !Array.isArray(p.paragraphs) || !p.paragraphs.length || !p.paragraphs.every(str)) throw new Error('passage');
+    return { id: p.id, title: p.title, paragraphs: p.paragraphs };
+  });
   const ids = new Set();
-  return f.questions.map(q => {
+  const questions = f.questions.map(q => {
     const field = BANK_FIELD[q.chapter];
-    const ok = field && /^my-[\w-]+$/.test(q.id) && !ids.has(q.id) && str(q[field]) && [q.options, q.explanations].every(a => Array.isArray(a) && a.length === 4 && a.every(str)) && [0, 1, 2, 3].includes(q.answer);
+    const ok = field && /^my-[\w-]+$/.test(q.id) && !ids.has(q.id) && str(q[field]) && [q.options, q.explanations].every(a => Array.isArray(a) && a.length === 4 && a.every(str)) && [0, 1, 2, 3].includes(q.answer)
+      && (q.chapter !== 'reading' || (passages.some(p => p.id === q.passageId) && SUBTYPES.reading[q.subtype]));
     if (!ok) throw new Error('question');
     ids.add(q.id);
-    return { id: q.id, chapter: q.chapter, subtype: 'book', [field]: q[field], options: q.options, answer: q.answer, explanations: q.explanations,
+    const extra = q.chapter !== 'reading' ? { subtype: 'book' } : { subtype: q.subtype, passageId: q.passageId, ...(q.highlight && str(q.highlight.text) ? { highlight: { p: +q.highlight.p, text: q.highlight.text } } : {}) };
+    return { id: q.id, chapter: q.chapter, ...extra, [field]: q[field], options: q.options, answer: q.answer, explanations: q.explanations,
       traps: [0, 1, 2, 3].map(i => (q.traps && TRAPS[q.traps[i]] ? q.traps[i] : null)), kw: (Array.isArray(q.kw) ? q.kw : []).filter(k => Array.isArray(k) && str(k[0]) && str(k[1])) };
   });
+  return { q: questions, p: passages };
 }
-function applyBank(qs) {
-  Object.keys(BANK_FIELD).forEach(ch => { D.byCh[ch] = D.byCh[ch].filter(q => { if (q.subtype === 'book') delete D.q[q.id]; return q.subtype !== 'book'; }); });
-  (Array.isArray(qs) ? qs : []).forEach(q => { if (!D.byCh[q.chapter]) return; D.q[q.id] = q; D.byCh[q.chapter].push(q); });
+const isMine = q => q.id.startsWith('my-');
+function applyBank(bank) {
+  const { q = [], p = [] } = Array.isArray(bank) ? { q: bank } : bank || {}; // older versions stored only the questions array
+  Object.keys(D.passages).forEach(id => { if (id.startsWith('my-')) delete D.passages[id]; });
+  Object.keys(BANK_FIELD).forEach(ch => { D.byCh[ch] = D.byCh[ch].filter(x => { if (isMine(x)) delete D.q[x.id]; return !isMine(x); }); });
+  p.forEach(x => D.passages[x.id] = x);
+  q.forEach(x => { if (!D.byCh[x.chapter]) return; D.q[x.id] = x; D.byCh[x.chapter].push(x); });
 }
-const bankCount = ch => (D.byCh[ch] || []).filter(q => q.subtype === 'book').length;
+const bankCount = ch => (D.byCh[ch] || []).filter(isMine).length;
 
 /* ---------- stats & notebook ---------- */
 function record(q, ok) {
@@ -169,8 +181,10 @@ function home() {
   const sess = getJ(SKEY);
   let h = '';
   if (sess && sess.i < sess.ids.length) h += `<div class="card"><div class="btn-row" style="align-items:center"><div><b>יש תרגול פתוח</b><div class="small muted">${esc(sess.title)} · ${sess.i + 1}/${sess.ids.length}</div></div><a class="btn" href="#/quiz" style="flex:0 0 auto;width:auto">המשך</a></div></div>`;
-  h += `<div class="card hero"><div class="big">${left > 0 ? `עוד ${left} ימים למבחן` : left === 0 ? 'היום המבחן – בהצלחה! 💪' : 'בהצלחה!'}</div>
+  h += `<div class="card hero"><div class="big">${left === 1 ? 'המבחן מחר' : left > 0 ? `עוד ${left} ימים למבחן` : left === 0 ? 'היום המבחן – בהצלחה! 💪' : 'בהצלחה!'}</div>
     <div class="muted">${d ? `היום: ${d.a} שאלות · ${Math.round(100 * d.c / d.a)}% הצלחה` : 'עוד לא תרגלת היום – אפילו 5 שאלות זה משהו.'}</div></div>`;
+  const sim = getJ(SIMKEY), simDone = Object.keys(getJ(SIMRES) || {}).length;
+  h += `<div class="list">${rowLink(sim ? '#/exam' : '#/sim', '⏱️', 'סימולציה מלאה', sim ? `סימולציה ${sim.sim} פתוחה, השעון רץ. לחץ כדי להמשיך` : `2 מבחנים עם שעון והקראה${simDone ? ` · סיימת ${simDone}/2` : ''}`)}</div>`;
   h += '<div class="section-title">פרקים</div><div class="list">';
   MAIN.forEach(ch => { const s = chStats(ch); h += rowLink(`#/ch/${ch}`, CHAPTERS[ch].icon, CHAPTERS[ch].name, `${s.seen}/${s.total} שאלות נענו`, pctBadge(s.pct)); });
   const vs = vocStats();
@@ -179,7 +193,7 @@ function home() {
   const nbn = Object.keys(S.nb).filter(id => D.q[id]).length;
   h += rowLink('#/notebook', '📕', 'מחברת טעויות', nbn ? `${nbn} שאלות לחזרה` : 'ריקה – כל הכבוד', nbn ? `<span class="pct low">${nbn}</span>` : undefined);
   h += rowLink('#/new', '🆕', 'פרקים חדשים', 'דקדוק בהקשר · בניית מילים · האזנה וכתיבה');
-  const mine = bankCount('completion') + bankCount('restatement');
+  const mine = Object.keys(BANK_FIELD).reduce((a, ch) => a + bankCount(ch), 0);
   h += rowLink('#/import', '🔒', 'השאלות שלי', mine ? `${mine} שאלות, רק במכשיר הזה` : 'ייבוא קובץ שאלות פרטי');
   h += rowLink('#/theory/traps', '🪤', 'מילון המלכודות', 'כל סוגי המסיחים במקום אחד');
   h += '</div><p class="center small muted" style="margin-top:1.5rem">ההתקדמות נשמרת במכשיר הזה בלבד.</p>';
@@ -191,7 +205,7 @@ function chapter(ch) {
   const C = CHAPTERS[ch]; if (!C) return go('#/');
   setTop(C.name, C.isNew ? '#/new' : '#/');
   const st = pickState[ch] || (pickState[ch] = { sub: 'mixed', n: 10 });
-  const qs = D.byCh[ch] || [];
+  const qs = (D.byCh[ch] || []).filter(q => !simReserved(q.id));
   const subsPresent = Object.keys(SUBTYPES[ch] || {}).filter(s => qs.some(q => q.subtype === s));
   if (st.sub !== 'mixed' && !subsPresent.includes(st.sub)) st.sub = 'mixed';
   const pool = st.sub === 'mixed' ? qs : qs.filter(q => q.subtype === st.sub);
@@ -231,9 +245,9 @@ function startSession(ids, title, back) {
   go('#/quiz');
 }
 
-function passageHTML(p, hl) {
+function passageHTML(p, hl, cls = '') {
   return `<div class="fs-ctl" dir="ltr"><button data-fs="-1" aria-label="הקטן גופן">A−</button><button data-fs="1" aria-label="הגדל גופן">A+</button></div>
-  <div class="card passage" dir="ltr" lang="en"><h3>${esc(p.title)}</h3>${p.paragraphs.map((t, i) => {
+  <div class="card passage${cls}" dir="ltr" lang="en">${p.title ? `<h3>${esc(p.title)}</h3>` : ''}${p.paragraphs.map((t, i) => {
     let body = esc(t);
     if (hl && hl.p === i + 1) body = body.replace(esc(hl.text), m => `<mark>${m}</mark>`);
     return `<p><span class="pn">(${i + 1})</span>${body}</p>`;
@@ -245,30 +259,45 @@ const TTS_CHAPTERS = ['completion', 'restatement'];
 const canRead = ch => 'speechSynthesis' in window && TTS_CHAPTERS.includes(ch);
 const TTS = (() => {
   const synth = window.speechSynthesis;
-  let last = '', timer = 0, mouseDown = false, touch = false, startXY = [0, 0], startT = 0, unlocked = false, cur = null;
-  const api = { dragged: false, stop };
-  if (!synth) { api.stop = () => { }; return api; }
+  let last = '', timer = 0, keep = 0, mouseDown = false, touch = false, startXY = [0, 0], startT = 0, unlocked = false, cur = null;
+  // manual: the exam screen, where marking only arms the Listen button (text) and onmark/onstate redraw it
+  const api = { dragged: false, stop, say, manual: false, text: '', speaking: false, onmark: null, onstate: null };
+  if (!synth) { api.stop = () => { }; api.say = () => { toast('הדפדפן הזה לא תומך בהקראה'); return false; }; return api; }
   function voice() {
     const en = synth.getVoices().filter(v => /^en\b/i.test(v.lang));
     const score = v => (/^en[-_]US/i.test(v.lang) ? 4 : 0) + (/natural|premium|enhanced/i.test(v.name) ? 3 : /google|samantha/i.test(v.name) ? 2 : 0) + (v.localService || navigator.onLine ? 0 : -9);
     return en.sort((a, b) => score(b) - score(a))[0];
   }
-  function stop() { clearTimeout(timer); last = ''; cur = null; synth.cancel(); }
-  function speak(text) {
+  const state = on => { api.speaking = on; if (api.onstate) api.onstate(); };
+  function stop() { clearTimeout(timer); last = ''; cur = null; synth.cancel(); state(false); }
+  // Long texts go sentence by sentence: some browsers cut off a single long utterance
+  function pieces(text) {
+    const out = [];
+    (text.match(/[^.?!]+[.?!]*["”']?\s*/g) || [text]).forEach(p => { const l = out.length - 1; if (l >= 0 && (out[l].length < 25 || out[l].length + p.length < 160)) out[l] += p; else out.push(p); });
+    return out;
+  }
+  function say(text, done) {
     const all = synth.getVoices(), v = voice();
-    if (all.length && !v) { toast('אין במכשיר הזה קול באנגלית להקראה'); return; }
+    if (all.length && !v) { toast('אין במכשיר הזה קול באנגלית להקראה'); return false; }
     synth.cancel();
-    const u = cur = new SpeechSynthesisUtterance(text); // kept in cur so it isn't garbage-collected mid-speech
-    u.lang = 'en-US'; if (v) { u.voice = v; u.lang = v.lang; }
-    u.rate = 0.95;
-    setTimeout(() => { if (cur === u) synth.speak(u); }, 60); // Chrome may drop a speak() right after cancel()
+    const us = cur = pieces(text).map(t => { // kept in cur so they aren't garbage-collected mid-speech
+      const u = new SpeechSynthesisUtterance(t);
+      u.lang = 'en-US'; if (v) { u.voice = v; u.lang = v.lang; }
+      u.rate = 0.95; return u;
+    });
+    us[us.length - 1].onend = () => { if (cur !== us) return; cur = null; state(false); if (done) done(); };
+    us.forEach(u => { u.onerror = () => { if (cur === us) { cur = null; state(false); } }; });
+    state(true);
+    setTimeout(() => { if (cur === us) us.forEach(u => synth.speak(u)); }, 60); // Chrome may drop a speak() right after cancel()
+    return true;
   }
   // The marked text inside the question card: whole words, no option numbers, a pause at the blank
   function marked() {
-    const sel = getSelection(), card = $('.card.tts');
-    if (!card || !sel.rangeCount || sel.isCollapsed || !sel.toString().trim()) return '';
+    const sel = getSelection();
+    if (!sel.rangeCount || sel.isCollapsed || !sel.toString().trim()) return '';
     const r = sel.getRangeAt(0).cloneRange(), box = document.createRange();
-    if (!r.intersectsNode(card)) return '';
+    const card = [...document.querySelectorAll('.card.tts')].find(c => r.intersectsNode(c));
+    if (!card) return '';
     box.selectNodeContents(card);
     if (r.compareBoundaryPoints(Range.START_TO_START, box) < 0) r.setStart(box.startContainer, box.startOffset);
     if (r.compareBoundaryPoints(Range.END_TO_END, box) > 0) r.setEnd(box.endContainer, box.endOffset);
@@ -276,8 +305,9 @@ const TTS = (() => {
     if (a.nodeType === 3) { let i = r.startOffset; if (W.test(a.data[i] || '')) while (i > 0 && W.test(a.data[i - 1])) i--; r.setStart(a, i); }
     if (b.nodeType === 3) { let i = r.endOffset; if (i > 0 && W.test(b.data[i - 1])) while (i < b.length && W.test(b.data[i])) i++; r.setEnd(b, i); }
     const f = document.createElement('div'); f.appendChild(r.cloneContents());
-    f.querySelectorAll('.num').forEach(n => n.remove());
-    f.querySelectorAll('.blank').forEach(n => n.replaceWith(' , '));
+    f.querySelectorAll('.num, .pn').forEach(n => n.remove());
+    f.querySelectorAll('.blank:not(.filled), input').forEach(n => n.replaceWith(' , '));
+    f.querySelectorAll('p').forEach(n => n.append(' '));
     f.querySelectorAll('.opt-t, .q-orig, .q-text').forEach(n => { if (n.textContent.trim() && !/[.?!]\s*$/.test(n.textContent)) n.append('.'); n.append(' '); });
     const text = f.textContent.replace(/\s+/g, ' ').trim();
     return /[A-Za-z]/.test(text) ? text : '';
@@ -285,9 +315,14 @@ const TTS = (() => {
   function update() {
     if (mouseDown) return;
     const text = marked();
+    if (api.manual) { // touch screens drop the marking when the button is tapped, so keep it for a moment
+      clearTimeout(keep);
+      if (text) { api.text = text; if (api.onmark) api.onmark(); } else keep = setTimeout(() => { api.text = ''; if (api.onmark) api.onmark(); }, 700);
+      return;
+    }
     if (text === last) return;
     if (!text) return stop();
-    last = text; speak(text);
+    last = text; say(text);
   }
   const later = ms => { clearTimeout(timer); timer = setTimeout(update, ms); };
   document.addEventListener('selectionchange', () => later(touch ? 500 : 30)); // touch: wait until the handles stop moving
@@ -374,8 +409,8 @@ function expBox(q, i, cls, title) {
 }
 function feedbackHTML(q, chosen) {
   const ok = chosen === q.answer;
-  let h = `<div class="fb ${ok ? 'ok' : 'bad'}">${ok ? '✓ נכון!' : '✗ לא נכון'}</div>`;
-  if (!ok) h += expBox(q, chosen, 'bad', 'למה מה שבחרת שגוי');
+  let h = `<div class="fb ${ok ? 'ok' : 'bad'}">${ok ? '✓ נכון!' : chosen == null ? '✗ לא ענית' : '✗ לא נכון'}</div>`;
+  if (!ok && chosen != null) h += expBox(q, chosen, 'bad', 'למה מה שבחרת שגוי');
   h += expBox(q, q.answer, 'ok', ok ? 'למה זו התשובה' : 'התשובה הנכונה');
   if (q.kw && q.kw.length) {
     h += '<div class="exp"><h4>מילים חשובות</h4><div class="kw-list">';
@@ -435,11 +470,11 @@ function notebook() {
 }
 
 function storeBank(text) {
-  let qs; try { qs = parseBank(text); } catch (err) { toast('הקובץ לא תקין, לא יובא כלום'); return false; }
+  let bank; try { bank = parseBank(text); } catch (err) { toast('הקובץ לא תקין, לא יובא כלום'); return false; }
   const before = getJ(BKEY);
-  setJ(BKEY, qs);
-  if ((getJ(BKEY) || []).length !== qs.length || getJ(BKEY)[0].id !== qs[0].id) { setJ(BKEY, before); toast('אין מספיק מקום בדפדפן לשמירת השאלות'); return false; }
-  applyBank(qs); toast(`נוספו ${qs.length} שאלות`); importView(); return true;
+  setJ(BKEY, bank);
+  if (localStorage.getItem(BKEY) !== JSON.stringify(bank)) { setJ(BKEY, before); toast('אין מספיק מקום בדפדפן לשמירת השאלות'); return false; }
+  applyBank(bank); toast(`נטענו ${bank.q.length} שאלות`); importView(); return true;
 }
 // Personal link: the published file is AES-GCM encrypted; the key exists only in the link's #fragment, which is never sent to a server
 async function unlock(key) {
@@ -455,20 +490,23 @@ async function unlock(key) {
   storeBank(text);
 }
 
+const linkBox = () => '<input class="search" id="linkIn" dir="ltr" placeholder="הדבק כאן את הקישור"><button class="btn" id="linkGo" style="margin-top:.6rem">פתח את השאלות</button>';
+const bindLink = () => { $('#linkGo').onclick = () => { const m = $('#linkIn').value.match(/#\/my\/([\w-]+)/); if (m) unlock(m[1]); else toast('זה לא הקישור האישי'); }; };
 function importView() {
   setTop('השאלות שלי', '#/');
-  const c = bankCount('completion'), r = bankCount('restatement');
-  let h = `<div class="card"><h4>${c + r ? `יש כאן ${c + r} שאלות פרטיות` : 'ייבוא שאלות מקובץ'}</h4><p class="muted">${c + r ? `השלמת משפטים: ${c} · ניסוח מחדש: ${r}. הן מופיעות בתוך הפרקים, גם תחת "🔒 השאלות שלי".` : 'בחר קובץ שאלות (<bdi>JSON</bdi>) מהמכשיר. השאלות יתווספו לפרקי התרגול.'}</p><p class="small muted">הקובץ נשמר רק בדפדפן הזה ולא נשלח לשום מקום. במכשיר או בדפדפן אחר צריך לייבא שוב.</p></div>`;
-  if (c + r) h += `<div class="list">${c ? rowLink('#/ch/completion', '✍️', CHAPTERS.completion.name, `${c} שאלות שלי`) : ''}${r ? rowLink('#/ch/restatement', '🔁', CHAPTERS.restatement.name, `${r} שאלות שלי`) : ''}</div>`;
-  else h += '<div class="card"><h4>יש לך קישור אישי?</h4><input class="search" id="linkIn" dir="ltr" placeholder="הדבק כאן את הקישור"><button class="btn" id="linkGo" style="margin-top:.6rem">פתח את השאלות</button></div>';
+  const c = bankCount('completion'), r = bankCount('restatement'), rd = bankCount('reading'), all = c + r + rd;
+  let h = `<div class="card"><h4>${all ? `יש כאן ${all} שאלות פרטיות` : 'ייבוא שאלות מקובץ'}</h4><p class="muted">${all ? `השלמת משפטים: ${c} · ניסוח מחדש: ${r} · הבנת הנקרא: ${rd}. הן מופיעות בתוך הפרקים.` : 'בחר קובץ שאלות (<bdi>JSON</bdi>) מהמכשיר. השאלות יתווספו לפרקי התרגול.'}</p><p class="small muted">הקובץ נשמר רק בדפדפן הזה ולא נשלח לשום מקום. במכשיר או בדפדפן אחר צריך לייבא שוב.</p></div>`;
+  if (rd) h += `<div class="list" style="margin-bottom:.6rem">${rowLink('#/sim', '⏱️', 'סימולציה מלאה', '2 מבחנים מהשאלות הקשות')}</div>`;
+  if (all) h += `<div class="list">${c ? rowLink('#/ch/completion', '✍️', CHAPTERS.completion.name, `${c} שאלות שלי`) : ''}${r ? rowLink('#/ch/restatement', '🔁', CHAPTERS.restatement.name, `${r} שאלות שלי`) : ''}</div>`;
+  h += `<div class="card" style="margin-top:.8rem"><h4>${all ? 'לעדכון השאלות מהקישור האישי' : 'יש לך קישור אישי?'}</h4>${linkBox()}</div>`;
   app.innerHTML = h + '<input type="file" id="bankFile" hidden>';
-  setBottom(`<button class="btn secondary" id="bankPick">${c + r ? 'החלף קובץ' : 'בחר קובץ'}</button>${c + r ? '<button class="btn bad" id="bankDel">הסר</button>' : ''}`);
+  setBottom(`<button class="btn secondary" id="bankPick">${all ? 'החלף קובץ' : 'בחר קובץ'}</button>${all ? '<button class="btn bad" id="bankDel">הסר</button>' : ''}`);
   $('#bankPick').onclick = () => $('#bankFile').click();
   $('#bankFile').onchange = async e => {
     const f = e.target.files[0]; if (!f) return;
     if (!storeBank(await f.text())) e.target.value = '';
   };
-  const go2 = $('#linkGo'); if (go2) go2.onclick = () => { const m = $('#linkIn').value.match(/#\/my\/([\w-]+)/); if (m) unlock(m[1]); else toast('זה לא הקישור האישי'); };
+  bindLink();
   const del = $('#bankDel'); if (del) del.onclick = () => { if (!confirm('להסיר את השאלות הפרטיות מהמכשיר הזה?')) return; setJ(BKEY, null); applyBank(null); toast('השאלות הוסרו'); importView(); };
 }
 
@@ -589,9 +627,11 @@ function wordPage(w) {
 const ROUTES = [
   [/^$/, home], [/^ch\/(\w+)$/, chapter], [/^theory\/([\w-]+)$/, theory], [/^quiz$/, quiz], [/^results$/, results],
   [/^notebook$/, notebook], [/^vocab$/, vocabHome], [/^vocab\/session$/, vocabSession], [/^vocab\/w\/(.+)$/, wordPage], [/^new$/, newChapters], [/^import$/, importView], [/^my\/([\w-]+)$/, unlock],
+  [/^sim$/, simHome], [/^exam$/, exam], [/^simres\/(\d+)$/, simResults],
 ];
 function render() {
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+  if (h !== 'exam') examLeave();
   for (const [re, fn] of ROUTES) { const m = h.match(re); if (m) { fn(...m.slice(1)); return; } }
   go('#/');
 }
