@@ -2185,6 +2185,468 @@
      "מנגנון"
     ]
    ]
+  },
+  {
+   "id": "rs-d01",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "Not unlike his predecessors, the new director, however sincere his commitment to reform may have appeared, proved unable to overcome the institution's entrenched resistance to change.",
+   "options": [
+    "Unlike the directors before him, the new director managed to overcome the institution's deep-rooted opposition to change.",
+    "Like those who held the position before him, the new director failed to defeat the institution's deep-rooted opposition to change, even though he seemed genuinely committed to reform.",
+    "Because he was not truly committed to reform, the new director, like his predecessors, could not overcome the institution's resistance.",
+    "The new director's sincere commitment to reform was the main reason the institution resisted change."
+   ],
+   "answer": 1,
+   "explanations": [
+    "שלילה כפולה: Not unlike = כמו (לא שונה מ-). כאן הפכו ל-Unlike, וגם הפכו את התוצאה (managed במקום proved unable).",
+    "1) ביטול שלילות: Not unlike = like. 2) פיצול: however sincere... may have appeared = גם אם נראה כן (ניגוד) | proved unable to overcome (−). 3) בעברית: כמו קודמיו, למרות שנראה מחויב, הוא לא הצליח. entrenched = מושרש = deep-rooted.",
+    "מוסיף סיבה (Because) והופך את הניגוד: במקור הוא נראה מחויב, לא נאמר שלא היה מחויב באמת.",
+    "היפוך סיבה ותוצאה: במקור ההתנגדות הייתה קיימת (entrenched), המחויבות שלו לא גרמה לה."
+   ],
+   "traps": [
+    "negation",
+    null,
+    "added_info",
+    "reversed_cause"
+   ],
+   "kw": [
+    [
+     "not unlike",
+     "כמו, דומה ל-"
+    ],
+    [
+     "predecessor",
+     "קודם בתפקיד"
+    ],
+    [
+     "entrenched",
+     "מושרש, מקובע"
+    ],
+    [
+     "however sincere",
+     "כן ככל שיהיה"
+    ]
+   ]
+  },
+  {
+   "id": "rs-d02",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "It is by no means uncommon for patients who seem to have made a full recovery to suffer a relapse, notwithstanding the apparent success of their initial treatment.",
+   "options": [
+    "Patients rarely suffer a relapse if their initial treatment appeared successful.",
+    "Because their first treatment seemed to succeed, many patients stop taking care of themselves and become ill again.",
+    "Even when the first treatment appears to have worked, it frequently happens that patients who seem fully recovered fall ill again.",
+    "It is uncommon for an initial treatment to be truly successful, so most patients relapse."
+   ],
+   "answer": 2,
+   "explanations": [
+    "היפוך שלילה: by no means uncommon = בכלל לא נדיר = נפוץ. rarely הוא ההפך.",
+    "מוסיף סיבה שלא קיימת במקור (הפסיקו לשמור על עצמם). notwithstanding = למרות, לא 'בגלל'.",
+    "1) by no means + uncommon = שתי שלילות מתבטלות → common, נפוץ. 2) פיצול: חולים שנראים מחלימים חוזרים לחלות (−) | notwithstanding = למרות שהטיפול נראה מוצלח (+). 3) בעברית: זה קורה הרבה, למרות שהטיפול נראה מוצלח. relapse = חזרה של מחלה.",
+    "עיוות וקיצון: במקור לא נאמר שהטיפול לא באמת הצליח, וגם לא 'רוב החולים'."
+   ],
+   "traps": [
+    "negation",
+    "added_info",
+    null,
+    "extreme"
+   ],
+   "kw": [
+    [
+     "by no means",
+     "בשום אופן לא"
+    ],
+    [
+     "relapse",
+     "הישנות מחלה, נסיגה"
+    ],
+    [
+     "notwithstanding",
+     "למרות"
+    ],
+    [
+     "apparent",
+     "נראה לעין, לכאורה"
+    ]
+   ]
+  },
+  {
+   "id": "rs-d03",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "Far from dismissing the concerns raised by local residents, the planning committee, albeit reluctantly, agreed to postpone construction until an independent assessment could be completed.",
+   "options": [
+    "The planning committee ignored the residents' concerns and went ahead with construction.",
+    "The committee was eager to delay construction because it shared the residents' concerns.",
+    "The residents agreed to postpone construction until the committee completed an independent assessment.",
+    "Although it was unwilling, the committee took the residents' worries seriously and agreed to delay building until an outside evaluation was finished."
+   ],
+   "answer": 3,
+   "explanations": [
+    "הפוך: Far from dismissing = רחוק מלבטל, כלומר התייחסה ברצינות. וגם הבנייה נדחתה.",
+    "reluctantly = בחוסר רצון, ההפך מ-eager. וגם מוסיף סיבה (because it shared) שלא נאמרה.",
+    "החלפת תפקידים: הוועדה הסכימה לדחות, לא התושבים.",
+    "1) Far from dismissing = ההפך מלבטל → התייחסה ברצינות (+). 2) albeit reluctantly = אם כי בחוסר רצון (ניגוד קטן בתוך המשפט). 3) בעברית: הוועדה, בלי חשק, הקשיבה לתושבים ודחתה את הבנייה עד לבדיקה חיצונית. albeit = although, independent assessment = outside evaluation."
+   ],
+   "traps": [
+    "opposite",
+    "added_info",
+    "roles",
+    null
+   ],
+   "kw": [
+    [
+     "far from",
+     "רחוק מ-, ההפך מ-"
+    ],
+    [
+     "dismiss",
+     "לבטל, לדחות"
+    ],
+    [
+     "albeit",
+     "אם כי"
+    ],
+    [
+     "reluctantly",
+     "בחוסר רצון"
+    ],
+    [
+     "postpone",
+     "לדחות (בזמן)"
+    ]
+   ]
+  },
+  {
+   "id": "rs-d04",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "Scarcely a single historian today would dispute that the treaty, though hailed at the time as a triumph of diplomacy, in fact sowed the seeds of the very conflict it was meant to prevent.",
+   "options": [
+    "Almost all historians now agree that the treaty, despite being celebrated as a diplomatic success when it was signed, actually helped cause the war it was supposed to avert.",
+    "Historians today are divided over whether the treaty caused the conflict or prevented it.",
+    "At the time it was signed, the treaty was criticized for creating the conditions for future conflict.",
+    "The treaty successfully prevented conflict, although few historians at the time recognized its importance."
+   ],
+   "answer": 0,
+   "explanations": [
+    "1) Scarcely a single... would dispute = כמעט אף אחד לא יחלוק → כמעט כולם מסכימים. 2) פיצול: though hailed at the time (+, אז) | in fact sowed the seeds of the conflict (−, באמת). 3) בעברית: כולם מסכימים שהאמנה, שנחגגה אז, בעצם גרמה לסכסוך. sow the seeds = לזרוע את הזרעים, avert = prevent.",
+    "שינוי כמות: Scarcely anyone would dispute = יש הסכמה כמעט מלאה, לא מחלוקת.",
+    "שינוי זמן: at the time האמנה נחגגה (hailed), הביקורת היא של היסטוריונים היום.",
+    "הפוך: לפי המקור האמנה גרמה לסכסוך, לא מנעה אותו."
+   ],
+   "traps": [
+    null,
+    "quantifier",
+    "time_change",
+    "opposite"
+   ],
+   "kw": [
+    [
+     "scarcely",
+     "כמעט לא"
+    ],
+    [
+     "dispute",
+     "לחלוק על, לערער"
+    ],
+    [
+     "hail",
+     "להלל, לקבל בתשואות"
+    ],
+    [
+     "sow the seeds of",
+     "לזרוע את זרעי-, לגרום בהדרגה"
+    ]
+   ]
+  },
+  {
+   "id": "rs-d05",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "Were it not for the meticulous, if somewhat tedious, work of the archive's volunteers, the documents, now considered invaluable, would have been irretrievably lost.",
+   "options": [
+    "Although the volunteers worked carefully, many valuable documents in the archive were lost forever.",
+    "It is thanks to the volunteers' careful, though rather dull, work that the documents, which are now seen as extremely valuable, were not lost for good.",
+    "The volunteers saved the documents, even though they were considered worthless at the time.",
+    "If the volunteers had worked more carefully, the documents would not have been lost."
+   ],
+   "answer": 1,
+   "explanations": [
+    "הפוך: Were it not for... would have been lost = בלי המתנדבים היו אובדים. כלומר בפועל הם לא אבדו.",
+    "1) Were it not for X = אלמלא X (תנאי לא אמיתי) → בזכות X. 2) פיצול: meticulous (+), if somewhat tedious = גם אם מייגעת (−, הסתייגות קטנה). 3) בעברית: בזכות העבודה הקפדנית והמשעממת של המתנדבים, המסמכים היקרים לא אבדו. irretrievably = לתמיד = for good.",
+    "מלכודת מילה: invaluable = יקר מפז (לא 'חסר ערך'!). in- כאן לא שולל. וגם שינוי זמן: now considered.",
+    "שינוי תנאי: במקור העבודה הייתה קפדנית והמסמכים ניצלו."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "similar_form",
+    "condition"
+   ],
+   "kw": [
+    [
+     "were it not for",
+     "אלמלא, אילולא"
+    ],
+    [
+     "invaluable",
+     "יקר מפז, שלא יסולא בפז"
+    ],
+    [
+     "tedious",
+     "מייגע, משעמם"
+    ],
+    [
+     "irretrievably",
+     "באופן שאין להשיבו"
+    ],
+    [
+     "meticulous",
+     "קפדני"
+    ]
+   ]
+  },
+  {
+   "id": "rs-d06",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "Much as the critics disparaged the playwright's early work for its convoluted plots, they could not but acknowledge the originality of its dialogue.",
+   "options": [
+    "The critics praised the playwright's early work, but they could not accept its unusual dialogue.",
+    "The critics were unable to recognize how original the dialogue was in the playwright's early plays.",
+    "Although the critics attacked the playwright's early plays for their overly complicated plots, they had no choice but to admit that the dialogue was original.",
+    "Because its dialogue was so original, the critics disapproved of the playwright's early work."
+   ],
+   "answer": 2,
+   "explanations": [
+    "הפוך בשני החלקים: disparaged = זלזלו (לא praised), ו-could not but acknowledge = נאלצו להכיר (לא 'לא קיבלו').",
+    "מלכודת שלילה: could not but = לא יכלו שלא = נאלצו. זה לא 'לא הצליחו'.",
+    "1) Much as = אף ש- (לא 'הרבה כמו'). could not but = לא יכלו שלא → נאלצו. 2) פיצול: זלזלו בעלילות (−) | נאלצו להודות במקוריות הדיאלוג (+). 3) בעברית: למרות שקטלו את העלילות, הודו שהדיאלוג מקורי. convoluted = מסובך.",
+    "מוסיף סיבה: במקור המקוריות היא החלק החיובי, לא סיבה לביקורת."
+   ],
+   "traps": [
+    "opposite",
+    "negation",
+    null,
+    "reversed_cause"
+   ],
+   "kw": [
+    [
+     "much as",
+     "אף ש-, למרות ש-"
+    ],
+    [
+     "disparage",
+     "לזלזל, להשמיץ"
+    ],
+    [
+     "could not but",
+     "לא יכלו שלא, נאלצו"
+    ],
+    [
+     "convoluted",
+     "מסובך, מפותל"
+    ]
+   ]
+  },
+  {
+   "id": "rs-d07",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "That the experiment failed to yield the anticipated results does not necessarily mean that the hypothesis underlying it was unfounded.",
+   "options": [
+    "The experiment did not produce the expected results, which proves that the hypothesis was wrong.",
+    "The hypothesis was unfounded, so the experiment did not produce the expected results.",
+    "Although the experiment produced the expected results, the hypothesis may still be wrong.",
+    "The fact that the experiment did not produce the expected outcome is not proof that the theory behind it was baseless."
+   ],
+   "answer": 3,
+   "explanations": [
+    "היפוך שלילה וודאות: does not necessarily mean = לא בהכרח אומר. proves הוא ההפך.",
+    "היפוך סיבה ותוצאה, והופך 'אולי' לעובדה: במקור לא נאמר שההשערה שגויה.",
+    "הפוך: במקור הניסוי נכשל (failed to yield).",
+    "1) שלוש שלילות: failed (−), does not necessarily (−), unfounded (−). אל תבטל אותן בבת אחת: מצא את השלד, 'כישלון ≠ הוכחה ש-X שגוי'. 2) That... = העובדה ש-. 3) בעברית: זה שהניסוי נכשל לא מוכיח שההשערה לא מבוססת. unfounded = baseless."
+   ],
+   "traps": [
+    "certainty",
+    "reversed_cause",
+    "opposite",
+    null
+   ],
+   "kw": [
+    [
+     "yield",
+     "להניב"
+    ],
+    [
+     "anticipated",
+     "צפוי"
+    ],
+    [
+     "underlying",
+     "שבבסיס"
+    ],
+    [
+     "unfounded",
+     "לא מבוסס, חסר יסוד"
+    ]
+   ]
+  },
+  {
+   "id": "rs-d08",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "Not until the drought had ravaged the region's crops for a third consecutive year did the government, hitherto indifferent, concede that emergency measures were warranted.",
+   "options": [
+    "The government, which had previously been unconcerned, admitted that emergency action was justified only after the drought had destroyed the region's crops for three years in a row.",
+    "The government took emergency measures immediately, before the drought could destroy the region's crops for a third year.",
+    "Because the government had been indifferent for three years, the drought destroyed the region's crops.",
+    "For three consecutive years the government insisted that emergency measures were needed, but nobody listened."
+   ],
+   "answer": 0,
+   "explanations": [
+    "1) Not until X did Y = רק אחרי X קרה Y (השלילה והמבנה ההפוך = 'רק אז'). 2) hitherto indifferent = עד אז אדיש (−) | concede = הודה (+). 3) בעברית: רק אחרי שלוש שנות בצורת הממשלה האדישה הודתה שצריך צעדי חירום. ravage = להחריב, warranted = מוצדק.",
+    "שינוי זמן: במקור הממשלה פעלה רק אחרי השנה השלישית, לא מיד.",
+    "מוסיף קשר סיבתי: האדישות לא גרמה לבצורת.",
+    "החלפת תפקידים והפוך: הממשלה הייתה אדישה, היא לא זו שדרשה צעדים."
+   ],
+   "traps": [
+    null,
+    "time_change",
+    "reversed_cause",
+    "roles"
+   ],
+   "kw": [
+    [
+     "not until",
+     "רק כאשר, לא לפני ש-"
+    ],
+    [
+     "ravage",
+     "להחריב, להשמיד"
+    ],
+    [
+     "hitherto",
+     "עד כה, עד אז"
+    ],
+    [
+     "concede",
+     "להודות (בעל כורחו)"
+    ],
+    [
+     "warranted",
+     "מוצדק"
+    ]
+   ]
+  },
+  {
+   "id": "rs-d09",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "Unlike many of her contemporaries, who regarded science as incompatible with faith, the philosopher maintained that the two were not mutually exclusive.",
+   "options": [
+    "Like many thinkers of her time, the philosopher believed that science and religion could not exist together.",
+    "The philosopher argued that science and religion can coexist, a view that differed from that of many people of her era.",
+    "Many of the philosopher's contemporaries believed that she had rejected religion in favor of science.",
+    "The philosopher claimed that science and faith are essentially identical, unlike her contemporaries."
+   ],
+   "answer": 1,
+   "explanations": [
+    "הפוך: Unlike = בניגוד ל-, והיא חשבה שהם כן יכולים לדור יחד.",
+    "1) not mutually exclusive = לא מוציאים זה את זה → יכולים להתקיים יחד. 2) פיצול: בני דורה: מדע ≠ אמונה (−) | Unlike → היא: אפשר שניהם (+). 3) בעברית: בניגוד לרבים בזמנה, היא טענה שמדע ואמונה מתיישבים. incompatible = לא מתיישב, contemporaries = בני אותה תקופה.",
+    "עיוות: אף אחד לא טען שהיא דחתה את הדת.",
+    "קיצוני: 'לא סותרים' זה לא 'זהים'."
+   ],
+   "traps": [
+    "opposite",
+    null,
+    "distortion",
+    "extreme"
+   ],
+   "kw": [
+    [
+     "contemporaries",
+     "בני אותה תקופה"
+    ],
+    [
+     "incompatible",
+     "לא מתיישב, סותר"
+    ],
+    [
+     "mutually exclusive",
+     "מוציאים זה את זה"
+    ],
+    [
+     "maintain",
+     "לטעון, לעמוד על כך"
+    ]
+   ]
+  },
+  {
+   "id": "rs-d10",
+   "subtype": "double",
+   "difficulty": 5,
+   "hardVocab": true,
+   "doubleLogic": true,
+   "sentence": "Hardly anyone who has read the report could fail to be struck by how little, despite years of costly reforms, the education system has actually improved.",
+   "options": [
+    "Few people who read the report noticed that the education system had hardly improved.",
+    "The report shows that years of expensive reforms have greatly improved the education system.",
+    "Because the reforms were so costly, the report's readers were surprised at how much the system had improved.",
+    "Almost everyone who reads the report is likely to be surprised at how small the improvement in the education system has been, in spite of years of expensive reforms."
+   ],
+   "answer": 3,
+   "explanations": [
+    "היפוך שלילה: Hardly anyone could fail = כמעט אף אחד לא יכול שלא → כמעט כולם. Few people noticed הוא ההפך.",
+    "הפוך: how little has improved = כמה מעט השתפר, לא greatly.",
+    "מוסיף סיבה (Because) והופך: מופתעים מכמה מעט השתפר, לא כמה הרבה.",
+    "1) Hardly anyone + fail = שתי שלילות → כמעט כולם. 2) פיצול: despite years of costly reforms (+ השקעה) | how little improved (− תוצאה). 3) בעברית: כמעט כל מי שקורא מופתע שלמרות רפורמות יקרות המערכת כמעט לא השתפרה. be struck by = להיות מופתע/נדהם מ-."
+   ],
+   "traps": [
+    "negation",
+    "opposite",
+    "added_info",
+    null
+   ],
+   "kw": [
+    [
+     "hardly anyone",
+     "כמעט אף אחד"
+    ],
+    [
+     "fail to",
+     "לא להצליח ל-, לא ל-"
+    ],
+    [
+     "be struck by",
+     "להתרשם עמוקות, להיות מופתע מ-"
+    ],
+    [
+     "costly",
+     "יקר"
+    ]
+   ]
   }
  ]
 }

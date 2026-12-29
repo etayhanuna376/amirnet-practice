@@ -27,7 +27,7 @@ const MAIN = ['reading', 'completion', 'restatement'];
 const SUBTYPES = {
   reading: { title: 'כותרת / רעיון מרכזי', purpose: 'מטרת הקטע / הפסקה', inference: 'הסקת מסקנות', detail: 'פרט (according to the passage)', attitude: 'עמדת הכותב / טון', vocab: 'מילה בהקשר', not_mentioned: 'מה לא מוזכר (NOT)' },
   completion: { contrast: 'ניגוד', cause: 'סיבה ותוצאה', addition: 'הוספה / חיזוק', context: 'הגדרה מתוך ההקשר', book: '🔒 השאלות שלי' },
-  restatement: { cause: 'סיבה ותוצאה', contrast: 'ניגוד / ויתור', condition: 'תנאי', degree: 'כמתים ודרגה', comparison: 'השוואה', time: 'זמן ורצף', voice: 'סביל / מי עשה מה', book: '🔒 השאלות שלי' },
+  restatement: { cause: 'סיבה ותוצאה', contrast: 'ניגוד / ויתור', condition: 'תנאי', degree: 'כמתים ודרגה', comparison: 'השוואה', time: 'זמן ורצף', voice: 'סביל / מי עשה מה', double: 'ניגוד / שלילה כפולים', book: '🔒 השאלות שלי' },
   grammar: { tense: 'זמנים', conditional: 'משפטי תנאי', passive: 'סביל', clauses: 'משפטים מורכבים', connectors: 'מילות קישור ומבנה' },
   wordform: { noun: 'שם עצם', verb: 'פועל', adjective: 'שם תואר', adverb: 'תואר הפועל' },
 };
@@ -212,7 +212,7 @@ function home() {
 const pickState = {};
 /* ---------- "super hard": hardest completion + restatement questions, both banks ---------- */
 const hardPool = (sec, lvl) => ['completion', 'restatement'].filter(ch => sec === 'both' || sec === ch)
-  .flatMap(ch => (D.byCh[ch] || []).filter(q => !simReserved(q.id) && (lvl === 'vocab' ? q.hardVocab : q.difficulty >= 4)));
+  .flatMap(ch => (D.byCh[ch] || []).filter(q => !simReserved(q.id) && (lvl === 'double' ? q.doubleLogic : lvl === 'vocab' ? q.hardVocab : q.difficulty >= 4)));
 const hardSt = { sec: 'both', lvl: 'all', n: 10 };
 function hardPage() {
   setTop('🔥 סופר קשה', '#/');
@@ -223,7 +223,8 @@ function hardPage() {
   h += '<div class="card"><h4>פרק</h4><div class="chips">';
   h += chip('sec', 'both', 'שניהם', hardPool('both', st.lvl).length) + chip('sec', 'completion', 'השלמת משפטים', hardPool('completion', st.lvl).length) + chip('sec', 'restatement', 'ניסוח מחדש', hardPool('restatement', st.lvl).length);
   h += '</div><h4>סוג קושי</h4><div class="chips">';
-  h += chip('lvl', 'all', 'הכל (מילים + מבנה)', hardPool(st.sec, 'all').length) + chip('lvl', 'vocab', 'מילים קשות בלבד', hardPool(st.sec, 'vocab').length);
+  h += chip('lvl', 'all', 'הכל (מילים + מבנה)', hardPool(st.sec, 'all').length) + chip('lvl', 'vocab', 'מילים קשות בלבד', hardPool(st.sec, 'vocab').length) + chip('lvl', 'double', 'ניגוד / שלילה כפולים', hardPool(st.sec, 'double').length);
+  if (st.lvl === 'double') h += '<div class="small" style="margin-top:.5rem">משפטים ארוכים עם שתי שלילות או שני ניגודים ומילים קשות. לפני התשובות: <b>1.</b> בטל שלילות כפולות (not un-, hardly...fail). <b>2.</b> פצל במילת הניגוד וסמן כל חצי + או −. <b>3.</b> סכם במשפט קצר בעברית. <b>4.</b> פסול תשובה שהופכת סימן או מוסיפה because.</div>';
   h += '</div><h4>מספר שאלות</h4><div class="chips">';
   [5, 10, 20].forEach(n => h += chip('n', n, String(n)));
   h += `</div><div class="small muted">במאגר: ${pool.length} · לא נראו: ${unseen} · שגויות אחרונות: ${wrong}</div></div>`;
